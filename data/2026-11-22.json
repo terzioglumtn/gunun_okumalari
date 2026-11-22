@@ -1,0 +1,635 @@
+{
+ "date": "2026-11-22",
+ "issue_no": 5,
+ "generated_at": "2026-11-22T04:55:52.714162+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "14fe0078",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "meziantou.net",
+   "via": "Morning Dew",
+   "url": "https://www.meziantou.net/diagnosing-thread-pool-starvation-from-a-dotnet-dump-with-an-ai-agent.htm",
+   "title_orig": "Diagnosing thread pool starvation from a .NET dump with an AI agent",
+   "title_tr": "Thread pool starvation'ı .NET dump'ından bir AI ajanıyla teşhis etmek",
+   "summary_tr": "Yazı, async çağrıları .Result ile bekleyen 500 iş öğesinin thread pool'u tıkadığı bir örnek uygulamayı ele alıyor. dotnet-counters çıktısında CPU boşta iken havuzun sürekli yeni thread eklediği görülüyor. dotnet-dump'taki threadpool ve parallelstacks komutları, 184 worker thread'in hepsinin Task bekleyerek bloke olduğunu gösteriyor. Ajanın, sayaç değerlerinin mutlak değil aralık farkı (delta) olduğunu bilmesi sonucu belirliyor.",
+   "why_tr": "Sync-over-async kaynaklı yavaşlamaları profiler olmadan, sayaç zaman çizgisi ve dump ile hızlıca teşhis etmenin yolunu gösteriyor.",
+   "published": "2026-11-20T11:58:16+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "8786b22c",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "betanews.com",
+   "via": "Morning Dew",
+   "url": "https://betanews.com/article/gpt-6-2-astra-api-pricing/",
+   "title_orig": "OpenAI cuts GPT-6.2 Astra API prices 20% as Sol takes on everyday work",
+   "title_tr": "OpenAI, GPT-6.2 Astra API fiyatlarını %20 düşürdü; Sol günlük işler için geldi",
+   "summary_tr": "OpenAI, 17 Kasım'da GPT-6.2 Astra ve GPT-6.2 Sol modellerini yayımladı. Astra'nın API fiyatı milyon token başına 8 dolar girdi ve 40 dolar çıktıya indi. Sol'un fiyatı önceki sürümle aynı kaldı. Performans rakamlarının çoğu OpenAI'ın veya müşterilerinin kendi testlerinden geliyor. Bağımsız Artificial Analysis, Astra'ya Claude Fable 5.2'nin gerisinde 62 puan verdi ve kodlamada GPT-6 Astra'ya göre artış görmedi. Siber güvenlikte iki model de Critical seviyesinde sınıflandırıldı ve daha sıkı korumalarla sunuldu.",
+   "why_tr": "Model seçimi ve maliyet planlaması yapan mühendisler için fiyat değişikliği ile bağımsız ölçümler arasındaki farkı görmek faydalı.",
+   "published": "2026-11-20T11:58:16+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "9aee24b0",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "infoq.com",
+   "via": "Morning Dew",
+   "url": "https://www.infoq.com/news/2026/11/healthy-code-AI-tokens/",
+   "title_orig": "Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens",
+   "title_tr": "Sağlıklı kod, yapay zekayla daha az token harcayarak üretilir",
+   "summary_tr": "Adam Tornhill'in GOTO Copenhagen konuşmasına göre ajan tabanlı yapay zeka başlangıçta hızı artırıyor, ancak kod karmaşıklığı büyüdükçe kazanç aylar içinde eriyor. Sağlıklı kodda LLM'ler daha iyi çalışıyor ve yaklaşık %40-45 daha az token gerekiyor. Code health verisi sağlayan bir MCP eklendiğinde ajanın refactoring başarısı %90-100'e çıkıyor. Linting, kapsam, mutasyon testi gibi korumaların ajanlara otomatik sunulması öneriliyor.",
+   "why_tr": "Ajanla kod üreten ekipler için kod sağlığının hem hız hem token maliyeti üzerindeki etkisini gösteriyor.",
+   "published": "2026-11-20T11:58:16+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "9c34ba5a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "brunocapuano.wordpress.com",
+   "via": "Morning Dew",
+   "url": "https://brunocapuano.wordpress.com/2026/11/19/foundry-local-0-5-0-native-sessions-behind-your-net-agent/",
+   "title_orig": "Foundry Local 0.5.0: native sessions behind your .NET agent",
+   "title_tr": "Foundry Local 0.5.0: .NET ajanınızın arkasında yerel oturumlar",
+   "summary_tr": "ElBruno.MAF.FoundryLocal.Adapter 0.5.0, sohbet, streaming ve embedding işlemlerini kullanımdan kalkan OpenAI uyumlu istemci yerine yerel Foundry Local SDK oturumlarına taşıyor. Çıkarım süreç içinde ChatSession ile yapılıyor ve REST sunucusu gerekmiyor. IChatClient kullanan mevcut kod korunuyor. Yükseltme notlarında token sayısı için ChatResponse.Usage kullanımı ve RequireSpecific'in açıkça hata vermesi belirtiliyor. Yazının devamı abonelik duvarının arkasında olduğundan kaynak metin kısmen yetersiz.",
+   "why_tr": "IChatClient ile yerel modeller kullanan .NET geliştiricileri için sunucusuz, süreç içi çalışma ve geçiş notları içeriyor.",
+   "published": "2026-11-20T11:58:16+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "ae9dfbfd",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "docker.com",
+   "via": "Morning Dew",
+   "url": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/",
+   "title_orig": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
+   "title_tr": "Docker, Java4Shell ve NGINX HTTP/2 açıklarını Docker Hardened Images ile yamaladı",
+   "summary_tr": "Java4Shell (CVE-2026-114938), HotSpot JVM'nin AVX-512 tabanlı Base64 çözme rutininde heap tamponunun dışına yazmaya yol açan bir bellek bozulması açığı. Docker, düzeltilmiş Corretto, SapMachine, Zulu ve NGINX imajlarını yayımladı; Temurin, Adoptium'un derlemelerini bekliyor. Yazı, ana makinenin etkilenip etkilenmediğini kontrol etme yollarını ve düzeltilmiş çalışma zamanı gelene kadar geçici bir bayrakla önlem almayı anlatıyor. Metin sonu kesik olduğundan bayrağın ayrıntıları kaynakta yetersiz.",
+   "why_tr": "Java çalışma zamanı içeren konteyner imajlarını işleten ekiplerin hangi imajların yama beklediğini ve nasıl kontrol edeceğini bilmesi gerekiyor.",
+   "published": "2026-11-20T11:58:16+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "4cb2fb02",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+   "title_orig": "RCE in Gnupg",
+   "title_tr": "GPGME'de kritik double free açığı (CVE-2026-129975)",
+   "summary_tr": "GPGME 2.3.1, çok uzun bir kullanıcı kimliği içeren hazırlanmış OpenPGP anahtarıyla tetiklenebilen bir double free hatasını düzeltiyor. Hata, durum satırı ve anahtar listesi okuyan fonksiyonlarda yeniden tahsis edilen tamponun işaretçisinin geç kaydedilmesinden kaynaklanıyor. Veri sızdırılabiliyor, uzaktan kod çalıştırma ihtimali dışlanamıyor. Gpg4win 5.1.2 gibi sürümler de yayımlandı; güncellenemeyen yapılar için yama öneriliyor.",
+   "why_tr": "GPGME'yi paylaşımlı veya statik kütüphane olarak kullanan mail istemcileri ve diğer yazılımlar hızlı güncelleme gerektiriyor.",
+   "published": "2026-11-21T08:32:58+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "a34f45a7",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://linebender.org/blog/next-100-guis/",
+   "title_orig": "Advice for the next 100 Rust GUIs",
+   "title_tr": "Önümüzdeki 100 Rust GUI için tavsiyeler",
+   "summary_tr": "Yazar, 2022 tarihli yazısının devamında Rust GUI ekosistemindeki gelişmeleri değerlendiriyor. Yapay zeka nedeniyle ilginin arttığını, Zed'in GPUI'sinin öne çıktığını ve metin yerleşimi için Parley ile erişilebilirlik için AccessKit'in sağlam altyapı haline geldiğini söylüyor. Mobilde yerel arayüz kullanıp iş mantığını Rust'ta yazmayı uygulanabilir yol olarak görüyor. Metin sistem compositor'ı tartışması sırasında kesildiği için yazının tamamı kaynakta yok.",
+   "why_tr": "Rust ile masaüstü veya mobil arayüz düşünen mühendislere araç seçimi ve ekosistem durumu hakkında bir bakış sunuyor.",
+   "published": "2026-11-21T21:17:53+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "381fd495",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/elowenveil9067/europe-us-marketplace-reminder-system-under-load-delayed-jobs-cron-postgres-nodejs-5526",
+   "title_orig": "Europe-US Marketplace Reminder System Under Load (Delayed Jobs, Cron, Postgres, Node.js)",
+   "title_tr": "Avrupa-ABD pazaryeri hatırlatma sistemi: gecikmeli işler, cron ve Postgres",
+   "summary_tr": "Yazı, hatırlatmaların Postgres'te kalıcı iş verisi olarak tutulmasını, cron'un yalnızca tarayıcıyı uyandırmak için kullanılmasını önerir. İşler lease ile talep edilir, durumlar pending, leased, sent ve dead olarak açıkça tutulur ve idempotency anahtarı iş olayına bağlanır. Gerçek exactly-once teslimatın olmadığı, bu yüzden yeniden denemelerde tekrar kontrolü gerektiği vurgulanıyor. Gecikmeli kuyruklar, yüksek hacim ve sıkı zamanlama için alternatif olarak anlatılıyor; metin sonu kesik.",
+   "why_tr": "Hatırlatma ve zamanlanmış iş sistemlerinde tekrar gönderim ve kayıp riskini veritabanı tasarımıyla yönetmek için pratik bir çerçeve sunuyor.",
+   "published": "2026-11-22T04:49:08+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "38162806",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+   "title_orig": "Data Processing Incidents on Inference Providers",
+   "title_tr": "Çıkarım sağlayıcılarında veri işleme olayları",
+   "summary_tr": "OpenRouter, bazı çıkarım sağlayıcılarının verilerinin ele geçirildiğine veya veri politikalarına uymadıklarına dair araştırmacı raporlarını duyuruyor. OpenRouter'ın kendisinde ihlal veya yetkisiz erişim görülmediği belirtiliyor. Etkilenen kullanıcılara sağlayıcı duyurusu olsun olmasın bildirim yapılmış. Alınan önlemlerin ayrıntısı kaynak metinde yok, kaynak metin yetersiz.",
+   "why_tr": "Üçüncü taraf model sağlayıcılarına veri gönderen ekipler için sağlayıcı veri politikası denetiminin risk konusu olduğunu hatırlatıyor.",
+   "published": "2026-11-22T02:14:14+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "d9a65073",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 4,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "title_orig": "ag-ui-protocol/ag-ui",
+   "title_tr": "ag-ui-protocol/ag-ui",
+   "summary_tr": "AG-UI, AI ajanlarını kullanıcı arayüzlerine bağlayan açık ve olay tabanlı bir protokol. Ajan, tipli olayları çift yönlü bir akışla yayınlıyor ve herhangi bir istemci bunları çizebiliyor. 1.0 sürümünde şema donduruldu; TypeScript, Python ve .NET SDK'ları bu şemadan üretiliyor. Protokol HTTP+SSE ve Protobuf bağlamalarını destekliyor, MCP ve A2A ile birlikte kullanılabiliyor.",
+   "why_tr": "Ajan arayüzleri geliştiren mühendisler için framework'e bağımlı olmayan bir akış standardı sunuyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "b3e7a805",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/orta-gucler-ve-yapay-zeka-rekabeti",
+   "title_orig": "Orta Güçler ve Yapay Zeka Rekabeti",
+   "title_tr": "Orta Güçler İçin Yapay Zeka Stratejisi: Her Katmanda Değil, Seçili Alanlarda Güçlenmek",
+   "summary_tr": "Küme Vakfı'nın yuvarlak masa toplantısındaki üç oturumun ortak sonucuna göre, ABD ve Çin ölçeğinde rekabet edemeyen orta güçler her teknoloji katmanında lider olmaya çalışmamalı. Bunun yerine seçici kapasite geliştirmeli, bağımlılıklarını yönetmeli, uygulama odaklı rekabet etmeli ve uluslararası iş birliklerine yönelmeli. Açık modellerin uyarlanması, küçük ve göreve özgü modeller, kaliteli veri ve esnek hesaplama altyapısı öne çıkan başlıklar; Türkiye için sağlık, imalat, tarım, Türkçe dil teknolojileri ve kamu hizmetleri olası öncelik alanları olarak sayılıyor. Kaynak metin sonunda kesilmiş olduğundan Türkiye'nin ortaklık hazırlığına dair kısım eksik, özet metnin geri kalanına dayanıyor.",
+   "why_tr": "Büyük model yarışı dışında kalan ülkelerde ve şirketlerde teknik yatırımların nereye yönelebileceğini, yani model uyarlama, veri kalitesi ve altyapı esnekliğini anlamak için bir çerçeve sunuyor.",
+   "published": "2026-11-20T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "31f00db4",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/toplum-ve-teknoloji-88",
+   "title_orig": "Toplum Ve Teknoloji #88",
+   "title_tr": "NVIDIA'da Jensen Huang Krizi: Ayrılığın Ardından Geri Dönüş Kampanyası",
+   "summary_tr": "Jensen Huang, Çin istihbaratıyla bağlantılı olduğu öne sürülen bir kadınla ilişkisi ve diğer özel hayat iddiaları nedeniyle NVIDIA CEO'luğundan ayrıldı. Aralarında Elon Musk, Alex Karp ve Donald Trump'ın bulunduğu isimler geri dönüşü destekledi, ancak yönetim kurulu başkanı istifanın oybirliğiyle kabul edildiğini ve yeniden atama düşünülmediğini açıkladı. Huang'ın Çin istihbaratıyla bilinçli iş birliği yaptığına dair kanıtlanmış bir bulgu kamuoyuna açıklanmış değil; şirket bağımsız soruşturmanın sonucunu bekliyor. Şirket aynı dönemde üçüncü çeyrekte yıllık bazda iki katına çıkan 116 milyar dolarlık gelir bildirdi.",
+   "why_tr": "NVIDIA'nın yönetim belirsizliği, yapay zeka altyapısı ve yatırım ilişkileri üzerinden sektörün tedarik ve strateji planlarını etkileyebilecek bir gelişme olarak izlenmeli, ancak iddialar henüz kanıtlanmış değil.",
+   "published": "2026-11-20T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "5b90b00c",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/20/openai-dots-kisisel-yapay-zeka-ajanlarini-chatgpt-plus-planinda-test-ediyor/",
+   "title_orig": "OpenAI, Dots kişisel yapay zeka ajanlarını ChatGPT Plus planında test ediyor",
+   "title_tr": "OpenAI, Dots Kişisel Yapay Zeka Ajanlarını ChatGPT Plus'ta Test Ediyor",
+   "summary_tr": "OpenAI, daha önce Pro ve üzeri planlarda sunduğu Dots ajanlarını sınırlı sayıda ChatGPT Plus kullanıcısıyla denemeye başladı; özellik ChatGPT Business Standard abonelerine de açılıyor. Dots, 4 binden fazla uygulamayla bağlantı kurabiliyor, kullanıcı etkileşimi olmadan görev yürütebiliyor ve bilgisayara bağlanarak kullanıcı adına işlem yapabiliyor. Artık GPT-6.1 Terra modeliyle de çalışıyor ve iOS widget'ları, Shortcuts, iMessage ve RCS desteği eklendi. Plus testinin kalıcı olup olmayacağı ve Pro'daki kullanım limiti avantajının Plus ile Business Standard'a tanınıp tanınmayacağı belirtilmedi.",
+   "why_tr": "Otonom ajanların daha geniş kullanıcı kitlesine açılması, iş akışı otomasyonu ve entegrasyon tasarımı açısından takip edilmesi gereken bir ürün yönü, ancak erişim ve limit koşulları henüz belirsiz.",
+   "published": "2026-11-20T14:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "6d08e7f9",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/22/poland-discloses-why-it-didnt-shoot-down-russian-cruise-missile-even-though-swedish-pilot-had-natos-green-light/",
+   "title_orig": "Poland discloses why it didn’t shoot down Russian cruise missile, even though Swedish pilot had NATO’s green light",
+   "title_tr": "Polonya, Rus seyir füzesini neden düşürmediğini açıkladı",
+   "summary_tr": "20 Kasım saldırısında NATO'dan ateş izni alan İsveçli Gripen pilotu, hava koşulları nedeniyle Kh-101 füzesini ne gözle ne de sensörlerle doğrulayabildi ve ateş etmedi. Polonya aynı anda 11 tehdit nesnesi izledi; üçü sınırı geçti ve can kaybı olmadı. Saldırı iki aşamalıydı: önce dronlar, ardından Kalibr ve Kh-101 füzeleri geldi; Polonya fırlatma noktalarını ve uçuş rotalarını Ukrayna'nın Wiraż sisteminden gelen verilerle biliyordu.",
+   "why_tr": "Görsel doğrulama gerektirmeyen angajman kuralları bile kötü hava ve sensör sınırlarında pratikte işe yaramayabiliyor; hava savunma karar zincirlerini anlamak isteyenler için somut bir örnek.",
+   "published": "2026-11-21T22:24:25+00:00",
+   "tags": []
+  },
+  {
+   "id": "c0db8d36",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/air/mysterious-mq-25-stingray-like-chinese-drone-emerges-at-little-known-flight-test-center",
+   "title_orig": "Mysterious MQ-25 Stingray-Like Chinese Drone Emerges At Little-Known Flight Test Center",
+   "title_tr": "Çin'in Pucheng test merkezinde MQ-25 Stingray'e benzeyen gizemli İHA ortaya çıktı",
+   "summary_tr": "Uydu görüntüleri, Çin'deki Pucheng'de Boeing'in MQ-25'ine çok benzeyen ancak yaklaşık %20 daha küçük bir insansız uçağı gösteriyor; burun yapısı, hava girişi ve kuyruk tasarımı farklı. Uçağın görevi bilinmiyor; bir uzmana göre taşıyıcı tabanlı bir yakıt ikmal ve ISR platformu olabilir, ancak çok amaçlı bir UCAV veya CCA olması da mümkün. Tesis ayrıca CH-7 ve Jiutian gibi diğer İHA'lara da ev sahipliği yapıyor.",
+   "why_tr": "Çin'in donanma havacılığında insansız sistemleri nasıl genişlettiğine dair açık kaynak istihbarat örneği; ancak çıkarımlar büyük oranda spekülatif.",
+   "published": "2026-11-20T19:16:03+00:00",
+   "tags": []
+  },
+  {
+   "id": "d6777516",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/21/dji-fcc-mandamus-petition-explained-51-drones/",
+   "title_orig": "DJI Asked a Court to Make the FCC Decide. The FCC Says That Helps It",
+   "title_tr": "DJI, mahkemeden FCC'yi karar vermeye zorlamasını istedi; FCC ise davanın erken olduğunu savunuyor",
+   "summary_tr": "FCC, yabancı üretim dronları 22 Aralık 2025'te Covered List'e ekledi ve bu, yeni modellerin ABD'de yetkilendirilmesini engelliyor; mevcut DJI dronları ise yasal olarak uçmaya devam ediyor. DJI'ın Ocak'taki yeniden değerlendirme talebi dokuz aydan uzun süredir sonuçsuz kaldığından, şirket 3 Kasım'da Ninth Circuit'e FCC'yi harekete geçirmeye zorlayacak bir mandamus dilekçesi verdi. FCC ise kararın tam kurul değil bir birimden geldiğini, bu yüzden idari sürecin bitmeden dava açılamayacağını savunuyor.",
+   "why_tr": "Dron donanımı geliştiren veya ithal eden ekipler için düzenleyici belirsizliğin ürün erişilebilirliğini ne kadar etkileyebildiğini gösteriyor.",
+   "published": "2026-11-21T12:27:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "9ae6cc2d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/21/china-pla-daily-ukraine-delta-frontline-commanders-drone-warfare/",
+   "title_orig": "China's PLA Studies Ukraine's Delta, but Its Officers Still Ask First",
+   "title_tr": "Çin PLA'sı Ukrayna'nın Delta sistemini inceliyor, ancak subaylar hâlâ önce izin istiyor",
+   "summary_tr": "PLA Daily, 30 Temmuz'dan bu yana en az dört yazıda dron savaşının hızı nedeniyle cephedeki komutanlara daha fazla inisiyatif verilmesini tartıştı; bir yazı Ukrayna'nın Delta sistemini örnek gösterdi. Aynı yazılar stratejik ve harekât düzeyindeki operasyonların merkezi komutada kalması gerektiğini de vurguluyor. Uzmanlar, parti denetimi ve komiser yapısı nedeniyle gerçek bir dönüşüm konusunda şüpheci ve uygulandığına dair kanıt görmediklerini söylüyor.",
+   "why_tr": "Delta gibi yazılımların asıl zorluğunun kod değil, küçük birimlere yetki devretme kültürü olduğunu gösteriyor; komuta-kontrol sistemleri tasarlayanlar için ilgi çekici.",
+   "published": "2026-11-21T10:43:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "b1a67800",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Soldier Systems Daily",
+   "via": "",
+   "url": "https://soldiersystems.net/2026/11/20/quantum-systems-expands-industrial-commitment-to-ukraine-as-joint-venture-scales-drone-production/?utm_source=rss&utm_medium=rss&utm_campaign=quantum-systems-expands-industrial-commitment-to-ukraine-as-joint-venture-scales-drone-production",
+   "title_orig": "Quantum Systems Expands Industrial Commitment to Ukraine as Joint Venture Scales Drone Production",
+   "title_tr": "Quantum Systems, ortak girişim aracılığıyla Ukrayna'ya yönelik endüstriyel taahhüdünü genişletiyor",
+   "summary_tr": "Quantum Systems ve Frontline Robotics, Ukrayna'da operatör eğitimi, destek hattı ve yerel bakım hizmetleri için 10 milyon euronun üzerinde kaynak ayıracak. Ortak girişim QFI, Linza 3.0 dronunu Almanya'da üretiyor; 10.000 adetlik ilk sözleşme tamamlanmak üzere ve Ukrayna Ulusal Muhafızları ile 2027 için Linza ve Zoom dronlarını kapsayan yeni bir sözleşme imzalandı. QFI 2027'de üretim kapasitesini beş kat artırmayı planlıyor.",
+   "why_tr": "Ukrayna'da geliştirilen sistemlerin Avrupa'da seri üretime ve sahada destek altyapısına dönüşmesinin somut bir örneği; metin bir basın bülteni olduğundan resmi şirket anlatımını yansıtıyor.",
+   "published": "2026-11-20T23:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "334361e2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/20/whats-inside-the-missiles-hitting-ukraines-cities-kyivs-count-shows-how-sanctions-still-leak/",
+   "title_orig": "What’s inside the missiles hitting Ukraine’s cities? Kyiv’s count shows how sanctions still leak",
+   "title_tr": "Ukrayna'yı vuran füzelerin içinde ne var? Kyiv'in sayımı yaptırımların hâlâ sızdırdığını gösteriyor",
+   "summary_tr": "Ukrayna Dışişleri Bakanı Sybiha, Rus füze ve dronlarında en az sekiz ülkeden yabancı elektronik bulunduğunu, tek bir Iskander-M'de 147'den fazla yabancı bileşen yer aldığını açıkladı. Ukrayna istihbaratına göre ABD üretimi parçalar son dökümlerde önde geliyor; Avrupalı üreticilerin parçaları da çıkıyor. Sybiha, AB'den alümina ihracatını yasaklamasını ve yaptırımların her saldırının ardından sürekli güncellenmesini istiyor; alümina henüz 22. yaptırım paketinin taslağında yer almıyor.",
+   "why_tr": "Elektronik bileşen tedarik zincirlerinin yaptırımlardan nasıl kaçabildiğini gösteriyor; donanım ve bileşen satan şirketler için karşı taraf denetiminin önemini hatırlatıyor.",
+   "published": "2026-11-20T13:15:30+00:00",
+   "tags": []
+  },
+  {
+   "id": "162a6c3d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/20/160-starlinks-for-russian-troops-got-onto-ukraines-whitelist-in-ukrainians-names-ukraine-has-detained-the-two-men-suspected-of-registering-them/",
+   "title_orig": "160+ Starlinks for Russian troops got onto Ukraine’s whitelist in Ukrainians’ names—Ukraine has detained the two men suspected of registering them",
+   "title_tr": "Rus askerleri için 160'tan fazla Starlink, Ukraynalıların adıyla beyaz listeye girdi; şüpheli iki kişi gözaltında",
+   "summary_tr": "SBU, Rus birlikleri için 160'tan fazla Starlink terminalini başkalarının kimlik bilgileri ve kağıt üzerindeki bir şirket adına kaydettiği şüphesiyle Mykolaiv ve Dnipro'da iki kişiyi gözaltına aldı. Şüpheliler cihaz başına 150 ile 200 dolar aldı; Rus yöneticilerle Telegram üzerinden tanışmışlardı. Terminaller engellendi ve şüpheliler hain veya saldırgan devlete yardım suçlamalarıyla tutuklu; cezalar 12 yıldan müebbede kadar değişiyor.",
+   "why_tr": "Doğrulanmış terminal beyaz listesi gibi kimlik tabanlı erişim kontrollerinin, gerçek kimliklerin ödeme karşılığı kullanılmasıyla nasıl aşılabildiğini gösteriyor.",
+   "published": "2026-11-20T12:33:23+00:00",
+   "tags": []
+  },
+  {
+   "id": "ffb7f6bf",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/",
+   "title_orig": "Senate gearing up to investigate Ukraine’s access to Starshield",
+   "title_tr": "Senato, Ukrayna'nın Starshield erişimini soruşturmaya hazırlanıyor",
+   "summary_tr": "Senatör Chris Coons, Demokratların önümüzdeki yıl Kongre'nin iki kanadını yönetmesi hâlinde Ukrayna'nın Starshield erişimindeki kesintilerin ilk gündem maddelerinden biri olacağını söyledi. Ukrayna, Ekim'de ağdaki ani değişikliğin drone ve savunma sistemlerini aksattığını, Kasım'da ise temas hattında hız sınırlaması yaşandığını bildirdi; neden ve emri kimin verdiği Kyiv'e hâlâ net değil. Temsilci Jim Himes de konuyla ilgili istihbarat direktörüne gizli bir yazı gönderdi.",
+   "why_tr": "Kritik askeri operasyonların tek bir ticari uydu sağlayıcısına bağımlı olmasının riskini ve bu tür servislerin yönetişim sorunlarını gösteriyor.",
+   "published": "2026-11-21T15:06:51+00:00",
+   "tags": []
+  },
+  {
+   "id": "4b5675fa",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/20/zipline-faa-arizona-draft-ea-130000-deliveries-phoenix-tucson/",
+   "title_orig": "Zipline Asks FAA for 130,000 Drone Deliveries a Day Over Arizona",
+   "title_tr": "Zipline, FAA'dan Arizona'da günde 130.000 dron teslimatı için izin istiyor",
+   "summary_tr": "FAA, Zipline'ın Phoenix ve Tucson'da günde toplam 130.000 teslimata kadar izin isteyen taslak çevresel değerlendirmesi için görüş topluyor; şirket henüz Arizona'da uçmuyor ve 2027 başında başlamayı umuyor. Bu rakamlar tavan değer; taslakta Teksas belgesinden kalma hatalar da var, örneğin Teksas ekine atıf ve tutarsız uçuş sayıları. Yorum süresi belgeye göre 7 Aralık'ta bitiyor, FAA web sayfası ise 9 Aralık diyor.",
+   "why_tr": "Şehir ölçeğinde dron teslimatı için gürültü, trafik yoğunluğu ve düzenleme varsayımlarının nasıl modellendiğini görmek isteyenler için ayrıntılı bir örnek.",
+   "published": "2026-11-20T18:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "5a895921",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DefenseScoop",
+   "via": "",
+   "url": "https://defensescoop.com/2026/11/20/gao-pentagon-munitions-plan-data-management/",
+   "title_orig": "GAO calls for broad munitions plan, better data management from Pentagon",
+   "title_tr": "GAO, Pentagon'dan kapsamlı mühimmat planı ve daha iyi veri yönetimi istiyor",
+   "summary_tr": "GAO raporuna göre Pentagon'un uzun vadeli mühimmat öngörüsü eksik ve envanter verisi takibi düzensiz; bu durum İran savaşının derinleştirdiği mühimmat açıklarını kapatmayı zorlaştırabilir. 37 veri kaynağından beslenen Munitions Readiness Initiative aracında tutarlı doğrulama süreci ve veri yönetim planı yok. GAO, savunma bakanının uzun vadeli bir stok yenileme planı hazırlamasını ve yetkileri tek bir ofiste toplamasını öneriyor; Pentagon önerilere büyük oranda katıldı.",
+   "why_tr": "Birden çok kaynaktan veri toplayan envanter sistemlerinde düzenli mutabakat ve veri yönetimi eksikliğinin karar kalitesini nasıl düşürdüğünün kurumsal ölçekte bir örneği.",
+   "published": "2026-11-20T18:25:19+00:00",
+   "tags": []
+  },
+  {
+   "id": "7b02856e",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/warren-buffett-halefiyle-gurur-duyuyor-greg-abelin-68-milyarlik-ilk-buyuk-hamlesi",
+   "title_orig": "Warren Buffett Halefiyle Gurur Duyuyor: Greg Abel'in $6,8 Milyarlık İlk Büyük Hamlesi",
+   "title_tr": "Warren Buffett Halefiyle Gurur Duyuyor: Greg Abel'in 6,8 Milyar Dolarlık İlk Büyük Hamlesi",
+   "summary_tr": "Berkshire Hathaway'in yeni CEO'su Greg Abel, göreve başlamasından birkaç ay sonra 6,8 milyar dolarlık bir satın alma anlaşmasını tamamladı. Buffett, Abel'ın işi kendisinden daha hızlı ve daha pürüzsüz yürüttüğünü söyledi; kaynak metin kısa olduğundan anlaşmanın detayları belirtilmiyor.",
+   "why_tr": "Doğrudan mühendislikle ilgili değil; yalnızca iş dünyası ve şirket liderliği gelişmelerini takip etmek isteyenler için bağlam sunuyor.",
+   "published": "2026-11-22T04:55:16+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "14fe0078",
+  "d9a65073",
+  "6d08e7f9"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed"
+  ],
+  "candidates": {
+   "dotnet": 94,
+   "teknoloji": 23,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 98
+  },
+  "selected": 24,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 11,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense News": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Defense Tech Daily": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "DroneLife": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 18,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 18,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "European Security & Defence": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 11,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 2.75
+   },
+   "Hardware Plus": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 4,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Morning Dew": {
+    "candidates": 37,
+    "scored": 6,
+    "skipped_text": 0,
+    "published": 5,
+    "avg_score": 3.0
+   },
+   "Naval News": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval Today": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
