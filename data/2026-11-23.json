@@ -1,0 +1,411 @@
+{
+ "date": "2026-11-23",
+ "issue_no": 6,
+ "generated_at": "2026-11-23T04:56:47.726979+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "b1f4f343",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/sara_mo/could-a-ticket-from-the-last-run-make-your-eval-pass-2451",
+   "title_orig": "Could a ticket from the last run make your eval pass?",
+   "title_tr": "Agent değerlendirmesinde önceki çalıştırmadan kalan ticket testi geçirebilir mi?",
+   "summary_tr": "Yazı, olay müdahale agent'ının checkout uyarısı için ticket açıp açmadığını ölçen bir eval senaryosunda, önceki çalıştırmadan kalan bir ticket'ın ikinci çalıştırmayı haksız yere geçirebileceğini anlatıyor. Çözüm olarak her çalıştırma için izole bir test kuyruğu kurmak, başlamadan önce olay için eşleşen ticket olmadığını doğrulamak ve varsa kurulumu geçersiz sayıp yeniden oluşturmak öneriliyor. Temiz senaryoda geçerli çalıştırmadaki bir tool çağrısına ve operasyon kimliğine bağlı bir oluşturma kaydı aranıyor; kayıt eksikse sonuç 'çözülemedi' olarak işaretleniyor.",
+   "why_tr": "Agent eval'lerinde harness'in dış durumu doğru izole etmemesi, yanlış geçen testlere yol açabilir.",
+   "published": "2026-11-23T04:53:34+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "690d7f63",
+   "topic": "dotnet",
+   "kind": "qa",
+   "score": 3,
+   "source": "Stack Overflow: wpf",
+   "via": "",
+   "url": "https://stackoverflow.com/questions/80018130/reusing-view-models-when-adding-deleting-through-an-undo-system-in-wpf",
+   "title_orig": "Reusing view models when adding/deleting through an undo system in WPF",
+   "title_tr": "WPF'te undo sisteminde ekleme/silme sırasında view model'leri yeniden kullanma",
+   "summary_tr": "Bir WPF uygulamasında A view model'i, B tipindeki view model'lerin listesini tutuyor ve kullanıcı bu listeye ekleme/silme yapabiliyor. Soru, undo sistemi üzerinden ekleme ve silme yapılırken en iyi uygulamanın ne olduğunu soruyor. Kaynak metin yetersiz; kesilmiş olduğu için ayrıntılar ve yanıtlar bilinmiyor.",
+   "why_tr": "Undo/redo ile view model yaşam döngüsü, WPF uygulamalarında sık karşılaşılan bir tasarım sorusudur, ancak bu metin tek başına yeterli yanıt sunmuyor.",
+   "published": "2026-11-22T16:08:10+00:00",
+   "tags": [
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "1d77a1f2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/",
+   "title_orig": "What we learned operating auth for 1k APIs",
+   "title_tr": "1.000 API için auth işletirken öğrendiklerimiz (Nango)",
+   "summary_tr": "Nango, Mayıs 2025'te yenilenen kimlik bilgilerinin veritabanına kaydedilmesini engelleyen hatalı bir PR'ı yaklaşık iki saat içinde geri aldı; ancak Airtable ve Atlassian gibi sağlayıcılar eski refresh token'ı hemen geçersiz kıldığı için bazı bağlantılar kurtarılamadı ve kullanıcıların yeniden yetkilendirmesi gerekti. Ekip bu nedenle refresh token'ı önbellek değil değerli veri gibi ele alıyor: yeni token önce kaydediliyor, bağlantı başına dağıtık kilitle refresh serileştiriliyor ve sağlayıcıya özel süre tamponları ile cron ile yenileme kullanılıyor. Yazı ayrıca expires_in'in opsiyonel olması, 401 dışı hata yanıtları ve sağlayıcıların duyurusuz auth değişiklikleri gibi sağlayıcılar arası farklılıkları örneklerle anlatıyor.",
+   "why_tr": "OAuth sağlayıcıları arasındaki belgelenmemiş farklar ve token rotasyonu hataları, entegrasyon geliştiren mühendisler için kalıcı bağlantı kaybına yol açabilir.",
+   "published": "2026-11-23T01:01:11+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "09a3e479",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/backnotprop/plannotator",
+   "title_orig": "backnotprop/plannotator",
+   "title_tr": "plannotator: AI kodlama agent'ları için plan ve kod inceleme arayüzü",
+   "summary_tr": "Plannotator, Claude Code, Codex, Copilot CLI gibi AI kodlama agent'ları için yerel, tarayıcı tabanlı bir inceleme yüzeyi sunuyor. Plan, spec, markdown ve HTML üzerinde not alıp diff ve PR'ları inceleyerek geri bildirimi doğrudan agent'a gönderebiliyorsunuz; Inbox özelliği ise birden fazla agent'ın soru ve dosyalarını tek pencerede topluyor. Araç Git, GitHub, GitLab gibi sistemlerle çalışıyor, tek bir kurulum betiğiyle agent'lara hook ve komutları ekliyor ve paylaşımı kapatma seçeneği sunuyor.",
+   "why_tr": "Agent çıktılarını gözden geçirme ve geri bildirim döngüsünü tek bir araçta toplamak, agent'larla çalışan mühendislerin iş akışını sadeleştirebilir.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "1af9a09f",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/eski-openai-ctosu-mira-muratinin-kurdugu-thinking-machines-lab-lokal-kullanima-yonelik-yeni-acik-agirlikli-yapay-zeka-modeli-inkling-2-miniyi-tanitti/",
+   "title_orig": "Eski OpenAI CTO’su Mira Murati’nin kurduğu Thinking Machines Lab, lokal kullanıma yönelik yeni açık ağırlıklı yapay zeka modeli Inkling 2 Mini’yi tanıttı",
+   "title_tr": "Thinking Machines Lab, lokal çalışan açık ağırlıklı Inkling 2 Mini modelini tanıttı",
+   "summary_tr": "Mira Murati'nin kurduğu Thinking Machines Lab, Inkling ailesine 26 milyar parametreli (toplam 26,4 milyar) açık ağırlıklı Inkling 2 Mini modelini ekledi. Şirket, modelin 32 GB RAM'li dizüstü bilgisayarlarda lokal çalışabildiğini ve kodlamada güçlü performans gösterdiğini söylüyor. Mixture-of-Experts mimarisindeki modelde token başına 3,4 milyar parametre aktif; orta katmanları her token için üç kez çalıştıran döngülü transformer yapısıyla bu değer 5,4 milyar ağırlık etkinleştirmesine çıkıyor.",
+   "why_tr": "Ajan tabanlı kodlama gibi işler için dizüstünde lokal çalışabilen açık ağırlıklı bir model arayan mühendisler için ilginç bir seçenek olabilir, ancak performans iddiaları şirketin kendi beyanına dayanıyor.",
+   "published": "2026-11-22T09:53:44+00:00",
+   "tags": []
+  },
+  {
+   "id": "6ba0eb03",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 5,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/akinci-orka-torpido-atisi/",
+   "title_orig": "ABD ve Çin’in Henüz Gösteremediği Kabiliyet: AKINCI’dan ORKA Torpidosu",
+   "title_tr": "AKINCI TİHA'dan ORKA torpido atışı: sabit kanatlı bir insansız araçtan ilk kez",
+   "summary_tr": "ROKETSAN'ın milli imkânlarla geliştirdiği ORKA hafif torpidosu, Baykar'ın AKINCI TİHA'sından atıldı. Haberde bunun sabit kanatlı bir insansız hava aracından yapılan ilk torpido atışı olduğu belirtiliyor. ORKA aktif/pasif sonar başlığı ve dahili güdümle hedefine yöneliyor; metne göre ABD'li General Atomics'in MQ-9B'si için torpido atış testi yapılmadı, Çin'in Wing Loong X'i için de canlı test açıklanmadı.",
+   "why_tr": "Uzun havada kalabilen insansız platformların denizaltı karşıtı harbe girmesi, bu görevlerde insanlı platformlara bağımlılığı azaltabilecek bir yön olarak sunuluyor.",
+   "published": "2026-11-22T07:49:17+00:00",
+   "tags": []
+  },
+  {
+   "id": "224b04b8",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase",
+   "title_orig": "Ukraine’s Campaign Against Russian Naval Assets Far Beyond The Black Sea Enters A New Phase",
+   "title_tr": "Ukrayna'nın Rus deniz unsurlarına yönelik kampanyası Karadeniz dışında yeni bir aşamada",
+   "summary_tr": "Haberde, Libya'nın Bingazi limanındaki Rus korveti Merkury'nin Ukrayna insansız deniz araçlarının saldırısıyla battığı, açıklarındaki Rus yük gemisi Ascalon'un da vurulduğu aktarılıyor. Saldırıların fırlatma yeri ve Ukrayna'nın resmi sorumluluk beyanı konusunda bilgi net değil. Haber, bunu Baltık'taki bir gemi saldırısıyla birlikte kampanyanın yeni bir evresi olarak yorumluyor ve Akdeniz'de Rus bağlantılı gemilere yönelik önceki olayları sıralıyor. Kaynak metin sonunda kesilmiş durumda.",
+   "why_tr": "Düşük maliyetli insansız deniz araçlarının cepheden binlerce kilometre uzakta limandaki gemileri vurabilmesi, liman ve deniz güvenliği varsayımlarını değiştiriyor.",
+   "published": "2026-11-22T22:26:09+00:00",
+   "tags": []
+  },
+  {
+   "id": "ee65ac6a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/uk-ministry-of-defence-says-ukrainian-designed-strike-drones-will-be-manufactured-in-britain-under-new-agreements/",
+   "title_orig": "UK Ministry of Defence says Ukrainian-designed strike drones will be manufactured in Britain under new agreements",
+   "title_tr": "Birleşik Krallık, Ukrayna tasarımı taarruz dronlarını Britanya'da üretecek",
+   "summary_tr": "Birleşik Krallık ve Ukrayna savunma bakanları, Ukrayna tasarımı orta ve derin menzilli taarruz dronlarının Britanya'da, İngiliz finansmanıyla üretilmesini sağlayan anlaşmaları Kyiv'de imzaladı. Bunun yanında 500 milyon sterlinlik ek yardımın 260 milyonu dronlara, 240 milyonu hava savunmaya ayrılıyor. Dron paketinin yüzde 80'inden fazlasının Birleşik Krallık şirketlerine harcanması bekleniyor.",
+   "why_tr": "Sahada kanıtlanmış Ukrayna tasarımlarının Batı üretim kapasitesiyle ölçeklenmesi, dron tedarik zincirlerinin nasıl kurulduğunu gösteren somut bir örnek.",
+   "published": "2026-11-22T11:12:32+00:00",
+   "tags": []
+  },
+  {
+   "id": "72cbbab3",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/22/sparta-ii-russian-military-cargo-ship-drone-strike-gulf-of-finland/",
+   "title_orig": "US-Sanctioned Russian Military-Linked Ship Burns After Drone Strike",
+   "title_tr": "ABD yaptırımlı Rus askeri bağlantılı Sparta II gemisi dron saldırısının ardından yanıyor",
+   "summary_tr": "Rusya Savunma Bakanlığı bağlantılı Oboronlogistika ile ilişkilendirilen, ABD yaptırım listesindeki Sparta II yük gemisi, 21 Kasım'da Finlandiya Körfezi'nde dronlarla vuruldu. Gemi direksiyon kontrolünü kaybedip Finlandiya karasularına sürüklendi, 16 mürettebat başka bir Rus gemisine alındı. Finlandiya ordusu saldırının büyük olasılıkla Ukrayna tarafından yapıldığını söylüyor; Ukrayna henüz yorum yapmadı, geminin yükü de bilinmiyor.",
+   "why_tr": "Saldırının yeri ve sonuçları (hava ve deniz trafiği kısıtlamaları, şüpheli hava sahası ihlali) NATO üyesi komşu ülkelerin doğrudan etkilendiğini gösteriyor.",
+   "published": "2026-11-22T10:32:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "8908437e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-army-says-101st-airborne-demonstrates-drone-delivered-firepower-with-dark-and-blade-during-live-fire-training/",
+   "title_orig": "U.S. Army says 101st Airborne demonstrates drone-delivered firepower with DARK and BLADE during live-fire training",
+   "title_tr": "101. Hava Indirme Tümeni canlı atışta DARK ve BLADE ile dronla mühimmat taşıdı",
+   "summary_tr": "ABD Ordusu'nun 101. Hava İndirme Tümeni askerleri, 2-8 Kasım 2026'daki Fort Campbell tatbikatında dronlarla duman ve patlayıcı mühimmat bıraktı. Orbital Research'ün geliştirdiği DARK modüler bırakma sistemi, farklı dron platformlarının çeşitli yükleri taşımasına izin veriyor; BLADE ise insansız hava araçları için tasarlanmış deneysel bir mühimmat. Ordu bu çalışmaları Ukrayna'dan çıkarılan derslerle ilişkilendiriyor.",
+   "why_tr": "Keşif amaçlı dronların mevcut envanterle silahlandırılabilmesi, piyade birimlerinin dron entegrasyonunda ne tür yazılım-donanım arayüzlerine ihtiyaç duyduğunu gösteriyor.",
+   "published": "2026-11-22T14:07:11+00:00",
+   "tags": []
+  },
+  {
+   "id": "001a175e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/22/green-net/",
+   "title_orig": "Meet Russia’s latest anti-drone armor: a cheap green net that may buy its vehicles a few minutes",
+   "title_tr": "Rusya'nın yeni dron karşıtı zırhı: ucuz yeşil bir ağ",
+   "summary_tr": "Rus BMP-3'leri 11 Kasım'da Toretske yakınlarında yapılan saldırıda metal kafes, metal dikenler ve en dışta naylon ağdan oluşan eklenti korumalarla ilerledi; ağın amacı FPV dronları araca çarpmadan yakalamak. O saldırı 93. Mekanize Tugay tarafından püskürtüldü, ancak aracı durdurmak için tekrarlı FPV vuruşu gerekti. Ukrayna tarafının da ele geçirilen bir T-80U üzerinde aynı ağı kullandığı belirtiliyor; yazar, ağların her iki tarafta yayılmasını bekliyor.",
+   "why_tr": "Eklenti koruma çözümlerinin hızla taklit edilmesi, FPV tehdidine karşı zırhlı araç tasarımında ucuz ve hızlı yinelenen yaklaşımların öne çıktığını gösteriyor.",
+   "published": "2026-11-22T18:04:24+00:00",
+   "tags": []
+  },
+  {
+   "id": "eb777952",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/22/operation-bear-trap/",
+   "title_orig": "Ukraine’s smaller Operation Bear Trap followed Vivaldi’s script: drones first, infantry last",
+   "title_tr": "Ukrayna'nın küçük ölçekli Bear Trap operasyonu Vivaldi'nin şemasını izledi: önce dronlar, sonra piyade",
+   "summary_tr": "Ukrayna 3. Ordu Kolordusu'nun Mart-Ekim arasındaki Vivaldi operasyonunda önce dron birlikleri tedarik hatlarını vurdu, ardından kara robotları, en son piyade ve zırhlı araçlar devreye girdi ve 277 km² alan temizlendi. Benzer yöntem, 475. Hücum Alayı ve Code 9.2 birimi tarafından Harkiv bölgesindeki Bear Trap operasyonunda uygulandı. Yaklaşık 200 km²'lik temizleme iddiası ise bir haritacı tarafından kanıt eksikliği nedeniyle sorgulanıyor.",
+   "why_tr": "Dron öncülüğünde, piyadenin en sona bırakıldığı bir operasyon şablonunun farklı birimlerce kopyalanması, dron odaklı birleşik harekât doktrininin yayıldığını gösteriyor.",
+   "published": "2026-11-22T19:12:58+00:00",
+   "tags": []
+  },
+  {
+   "id": "f65cecff",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/21/fcc-conditional-approvals-23-drone-makers-71-companies-onshoring/",
+   "title_orig": "FCC Exempts 23 Drone Makers From Its Ban for US Factory Pledges",
+   "title_tr": "FCC, ABD'de üretim taahhüdü veren 23 dron üreticisini yasaktan muaf tuttu",
+   "summary_tr": "FCC, Covered List kapsamındaki ekipmanları satabilmeleri için 71 şirkete koşullu onay verdiğini açıkladı; bunlardan 23'ü dron veya dron bileşeni üreticisi. Tüm onaylar ABD'ye üretim taşıma planına bağlı ve plan tutmazsa ekipman listeye geri dönebiliyor. Onaylananlar arasında DJI veya Autel ürünü yok; yazar, listede tüketici kamera dronu bulamadığını ve onayların güvenlik gerekçesiyle ilişkisini eleştirdiğini belirtiyor.",
+   "why_tr": "Dron veya bağlantılı donanım ürünleri geliştiren ekipler için, ABD pazarına erişimin üretim yerine ve inceleme sürecine bağlı koşullara dayandığını gösteriyor.",
+   "published": "2026-11-22T04:35:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "d1e7d872",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/22/russia-targeted-bridges-across-the-dnipro-for-weeks-now-ukraine-keeps-hitting-russias-supply-bridges/",
+   "title_orig": "Russia targeted bridges across the Dnipro for weeks—now Ukraine keeps hitting Russia’s supply bridges",
+   "title_tr": "Ukrayna, Rusya'nın tedarik köprülerini ve yollarını vurmayı sürdürüyor",
+   "summary_tr": "Ukrayna Genelkurmayı'na göre 15-21 Kasım arasında Kerç Köprüsü, Luhansk bölgesindeki nehir geçişleri ve Rostov üzerinden Kırım'a giden otoyol defalarca vuruldu. Genelkurmay, 17 Kasım'da köprünün karayolu bölümünün çöktüğünü bildiriyor; 19 Kasım'da demiryolu bölümü Neptune füzeleriyle vuruldu. Haber, Rusya'nın da haftalardır Kyiv ve Zaporijya'daki Dnipro köprülerini hedef aldığını aktarıyor.",
+   "why_tr": "Lojistik geçişlerinin hedef alınması, cephedeki ikmal hatlarının dayanıklılığı ve alternatif güzergâh ihtiyacı açısından operasyonel bir ders sunuyor.",
+   "published": "2026-11-22T12:13:58+00:00",
+   "tags": []
+  },
+  {
+   "id": "fdf144a1",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 4,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/2026in-en-buyuk-riski-yon-kaybi-yapay-zeka-caginda-hatayi-olceklemek",
+   "title_orig": "2026’ın En Büyük Riski: Yön Kaybı, Yapay Zekâ Çağında Hatayı Ölçeklemek",
+   "title_tr": "2026'nın En Büyük Riski: Yön Kaybı ve Yapay Zekâ Çağında Hatanın Ölçeklenmesi",
+   "summary_tr": "Kaynak yalnızca kısa bir ön izleme sunuyor. Buna göre asıl mesele yapay zekâ kullandığını söylemek değil; yapay zekânın gerektirdiği düşünme biçimini benimsemek ve karar sahipliğini yeniden tanımlamak, çünkü hız arttıkça yön duygusu kaybolabiliyor. Tam metin erişilebilir olmadığından kaynak metin yetersiz.",
+   "why_tr": "Yapay zekâ destekli geliştirmede hızın tek başına hedef olmaması, karar sorumluluğunun net tutulması gerektiğini hatırlatıyor.",
+   "published": "2026-11-23T04:56:32+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "6ba0eb03",
+  "1af9a09f",
+  "224b04b8"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Morning Dew: derleme ayrıştırılamadı (0 bağlantı, içerik 3617 karakter); akışın içerik yapısını kontrol edin",
+   "Naval News: 503 Server Error: Service Temporarily Unavailable for url: https://www.navalnews.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 46,
+   "teknoloji": 10,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 50
+  },
+  "selected": 15,
+  "sources": {
+   "Breaking Defense": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "DroneXL": {
+    "candidates": 11,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 18,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.33
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Hardware Plus": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 5.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: wpf": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Webtekno": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
