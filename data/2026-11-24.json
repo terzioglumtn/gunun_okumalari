@@ -1,0 +1,580 @@
+{
+ "date": "2026-11-24",
+ "issue_no": 7,
+ "generated_at": "2026-11-24T04:56:29.638626+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "a6799048",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 4,
+   "source": "Medium: Trendyol Tech",
+   "via": "",
+   "url": "https://medium.com/trendyol-tech/how-we-cut-our-elasticsearch-resources-by-50-with-a-single-mapping-tweak-ae6fc5094776?source=rss----c659d22bee68---4",
+   "title_orig": "How We Cut Our Elasticsearch Resources by 50% With a Single Mapping Tweak",
+   "title_tr": "Tek bir mapping değişikliğiyle Elasticsearch kaynaklarını %50 azaltmak",
+   "summary_tr": "Trendyol ekibi, Analyze index disk usage API'siyle depolanan _source alanının indeksteki en büyük kalem olduğunu görmüş ve _source'u sorgu zamanında değil mapping seviyesinde inceltmiş. Bu sayede kaynak ihtiyacı yaklaşık yarıya inmiş, fetch sırasındaki CPU kullanımı yaklaşık %5 düşmüş ve gecikme iyileşmiş.",
+   "why_tr": "Sorgu zamanındaki _source filtrelerinin depolanan veriyi küçültmediğini ve asıl kazancın mapping ile reindex gerektirdiğini gösteriyor.",
+   "published": "2026-11-23T12:02:13+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "c34e8548",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/aurum_revenue/5-rules-for-running-subprocesses-in-python-without-the-injection-risk-2ph0",
+   "title_orig": "5 rules for running subprocesses in Python without the injection risk",
+   "title_tr": "Python'da subprocess çalıştırırken enjeksiyon riskinden kaçınmak için 5 kural",
+   "summary_tr": "Yazı, güvenilmeyen metni shell'e vermenin (shell=True) komut enjeksiyonuna ve beklenmedik hatalara yol açtığını anlatıyor. Komutu string yerine liste olarak vermeyi, os.system ve os.popen'dan kaçınmayı ve shell kaçınılmazsa shlex.quote kullanmayı öneriyor. Metin aynı zamanda yazarın ücretli shellguard aracının tanıtımını da içeriyor.",
+   "why_tr": "Kullanıcı girdisiyle komut çalıştıran Python kodunda temel bir güvenlik hatasını önlemenin pratik yolunu hatırlatıyor.",
+   "published": "2026-11-24T04:51:11+00:00",
+   "tags": [
+    "Python"
+   ]
+  },
+  {
+   "id": "d2d39efd",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/what-claude-codes-privacy-mod-catches-and-what-gets-past-it-538503e33ff8?source=rss----5517fd7b58a6---4",
+   "title_orig": "What Claude Code’s Privacy Mod Catches, and What Gets Past It",
+   "title_tr": "Claude Code'un gizlilik modu neyi yakalıyor, neyi kaçırıyor?",
+   "summary_tr": "Bir kullanıcı, Claude Code'un e-posta adresini üçüncü taraf sitelere giden isteklerin User-Agent başlığına yazdığını bildirmiş ve Anthropic bunun için cc-plugin-privacy adlı bir mod sunmuş. Yazar, 2.1.319 sürümünde modun hangi çağrıları yakaladığını ve hangilerinin geçtiğini test etmiş. Kaynak metin kısmi olduğundan sonuçların ayrıntısı yetersiz.",
+   "why_tr": "AI kodlama ajanlarının kişisel verileri dışarı sızdırma riskini ve yerleşik korumaların sınırlarını anlamak için faydalı.",
+   "published": "2026-11-23T17:44:41+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "af0bdb2c",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "ByteByteGo",
+   "via": "",
+   "url": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
+   "title_orig": "DoorDash Dispatch: Building a Lightning-Fast Delivery System",
+   "title_tr": "DoorDash Dispatch: Çok hızlı bir teslimat sistemi kurmak",
+   "summary_tr": "DoorDash, hesaplama yükü teslimat hacminden çok daha hızlı artan monolitik dispatch motorunu yeniden tasarlamış. Eski motor durumu, iş kurallarını ve ağır rota hesaplamalarını bir arada yürütüyordu ve yoğun saatlerde kapasitesinin yaklaşık dört katı talep gelebiliyordu. Yeni tasarımda koordinasyon ile ağır hesaplama ayrılıyor ve optimizasyon problemi daha küçük parçalara bölünüyor. Metin kısmi olduğu için sonraki bölümlerin ayrıntısı yetersiz.",
+   "why_tr": "Birbirine bağımlı işleri yatay ölçeklemenin neden zor olduğunu ve monolit bir sistemin nasıl parçalandığını gerçek bir örnekle gösteriyor.",
+   "published": "2026-11-23T16:31:03+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "48413847",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": ".NET Blog",
+   "via": "",
+   "url": "https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/",
+   "title_orig": "Run local models in your .NET apps with Llama on Windows",
+   "title_tr": "Windows'ta Llama ile .NET uygulamalarınızda yerel modeller çalıştırın",
+   "summary_tr": "Llama, Hugging Face ve llama.cpp ekiplerinin geliştirdiği, model bulmayı, indirmeyi ve çalıştırmayı sağlayan bir Windows 11 tray uygulaması. Uygulama localhost:9931 üzerinde OpenAI formatında uç noktalar sunduğundan, .NET 11 file-based uygulamasından OpenAI kütüphanesi ve Microsoft.Extensions.AI'ın IChatClient arayüzüyle API anahtarı olmadan çağrılabiliyor. Örnek uygulama akış halinde yanıt veriyor ve model tool calling'ini gösteriyor.",
+   "why_tr": "Verileri makineden çıkarmadan ve istek başına ücret ödemeden yerel modellerle .NET'te hızlıca prototip yapmanın yolunu gösteriyor.",
+   "published": "2026-11-23T18:05:00+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "52adf762",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "title_orig": "google-labs-code/stitch-skills",
+   "title_tr": "google-labs-code/stitch-skills: Google Stitch için ajan yetenekleri",
+   "summary_tr": "Depo, Google Stitch için Agent Skills açık standardına uygun ajan skill'leri ve plugin'leri topluyor. Codex, Gemini CLI, Claude Code, Cursor ve OpenCode gibi kodlama ajanlarıyla kullanılabiliyor ve çalışması için Stitch MCP sunucusunun kurulu olması gerekiyor. Skill'ler tasarım iş akışları, kod üretimi ve prompt iyileştirme gibi alanlara ayrılıyor.",
+   "why_tr": "Kodlama ajanlarınıza Stitch tabanlı tasarım ve kod üretimi yetenekleri eklemek isterseniz hazır bir başlangıç noktası sunuyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "59226ebb",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/23/jensen-huang-nvidia-ceoluguna-geri-dondu/",
+   "title_orig": "Jensen Huang, Nvidia CEO'luğuna geri döndü",
+   "title_tr": "Jensen Huang, Nvidia CEO'luğuna geri döndü",
+   "summary_tr": "Nvidia, kurucu ortağı Jensen Huang'ın 23 Kasım'da CEO, şirket başkanı ve yönetim kurulu üyesi olarak göreve döndüğünü duyurdu. Huang, kişisel davranışlarının şirket standartlarıyla bağdaşmadığı gerekçesiyle istifa etmişti. Yönetim kurulu, ABD hükümet yetkililerinin görüşlerine dayanarak dönüşün ulusal güvenlik riski oluşturmadığını belirtti. Bağımsız üyelerden oluşan komitenin incelemesi ve resmi soruşturmalar sürüyor, ayrıca ihracat uyumu için yeni bir komite kuruldu. Haberlere göre hisseler seans öncesinde yüzde 25'in üzerinde yükseldi.",
+   "why_tr": "Nvidia yapay zeka donanım zincirinin merkezinde olduğundan liderlik ve uyum riskleri, GPU tedarikine ve ihracat kurallarına bağlı mühendislik planlarını dolaylı olarak etkileyebilir.",
+   "published": "2026-11-23T14:17:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "1aadd166",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/23/cognition-75-milyar-dolar-degerleme-uzerinden-yeni-yatirim-icin-gorusmeler-yurutuyor/",
+   "title_orig": "Cognition, 75 milyar dolar değerleme üzerinden yeni yatırım için görüşmeler yürütüyor",
+   "title_tr": "Cognition, 75 milyar dolar değerlemeyle yeni yatırım için görüşüyor",
+   "summary_tr": "Reuters'a göre yapay zeka destekli yazılım geliştirme platformu Cognition, 75 milyar dolar değerleme üzerinden 2 milyar dolar veya daha fazla yatırım almak için görüşüyor. Şirket iki ay önce 48 milyar dolar değerlemeyle 2 milyar dolar almıştı ve 2026'da toplam 3 milyar doları aşan yatırım topladı. Devin ürünü kod yazıp test edebiliyor ve yazılımı kullanıma hazırlayabiliyor. Görüşmeler henüz sonuçlanmadı, tutar ve koşullar değişebilir.",
+   "why_tr": "Otonom kodlama ajanları alanındaki rekabet ve yatırım hızı, bu araçların geliştirici iş akışlarında ne kadar ciddiye alındığına dair bir gösterge sunuyor.",
+   "published": "2026-11-23T14:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "0835c45f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/11/royal-thai-navy-forced-to-retender-frigate-programme/",
+   "title_orig": "Royal Thai Navy Forced to Retender Frigate Programme",
+   "title_tr": "Tayland Donanması Fırkateyn İhalesini Yeniden Açmak Zorunda Kaldı",
+   "summary_tr": "Tayland'ın Kamu İhaleleri İtiraz ve Şikayet Komitesi, bir itirazı haklı bularak Hanwha Ocean'ın Ocean-40F tasarımının seçildiği fırkateyn ihalesini iptal etti. Gerekçe, ihale şartnamesinin geçmiş projeler için parasal eşiği (bütçenin yüzde 50'si, yaklaşık 8,5 milyar baht) belirtmemesiydi. Donanma ihaleyi yeniden açacak. Yeni sürecin hazırlığı yaklaşık altı ay sürecek ve sözleşmenin 2027 Eylül sonuna kadar imzalanması gerekiyor. Hanwha Ocean ise Devlet Denetim Ofisi'ne başvurdu.",
+   "why_tr": "Büyük bir kamu alımında şartname eksikliğinin sonradan nasıl tüm süreci çökertebileceğini ve itiraz mekanizmasının ağırlığını gösteriyor.",
+   "published": "2026-11-23T09:35:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "50e87f50",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/quantum-systems-says-spys-intercepted-russias-jet-powered-geran-5-attack-drone-in-combat-testing-in-ukraine/",
+   "title_orig": "Quantum Systems says SPYS intercepted Russia’s jet-powered Geran-5 attack drone in combat testing in Ukraine",
+   "title_tr": "Quantum Systems: SPYS, Ukrayna'da Jet Motorlu Geran-5 Dronunu Önledi",
+   "summary_tr": "Quantum Systems, SPYS önleyici sisteminin Ukrayna'daki muharebe testlerinde Rusya'nın Geran-5 K5-K saldırı dronunu engellediğini duyurdu. Açıklamada olayın zamanı, yeri, hedefin hızı ve irtifası belirtilmedi. Şirket, Ukrayna'daki üretim kapasitesini 2026'da yüzlerden binlerce birime çıkardığını söylüyor, ancak kesin aylık rakam vermiyor.",
+   "why_tr": "Bu, şirketin kendi basın açıklamasına dayanan, bağımsız doğrulanmamış bir iddia. Yine de jet motorlu dronlara karşı önleyici sistemlerin geliştiğini gösteriyor.",
+   "published": "2026-11-23T20:49:57+00:00",
+   "tags": []
+  },
+  {
+   "id": "a7a17f2b",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/23/easa-sora-2-0-ends-january-1-pdra-ed-318/",
+   "title_orig": "EASA Scraps SORA 2.0 On January 1, Leaving Drone Operators Six Weeks",
+   "title_tr": "EASA, SORA 2.0'ı 1 Ocak 2027'de Kaldırıyor",
+   "summary_tr": "EASA, 1 Ocak 2027'den itibaren SORA 2.0'ı kabul edilebilir uyum yöntemi olmaktan çıkarıyor ve 'specific' kategorideki yeni başvuruların SORA 2.5'e dayanmasını bekliyor. Aynı karar beş önceden tanımlı risk değerlendirmesini üç yenisiyle (PDRA-S01, PDRA-G01, PDRA-G02) değiştiriyor ve coğrafi bölgeler için ED-269 yerine EUROCAE ED-318 formatını öneriyor. Açıklayıcı nota göre mevcut yetkilendirmeler süresi dolana kadar geçerli kalıyor ve önceden yapılan başvurular işleme alınmaya devam ediyor.",
+   "why_tr": "Avrupa'da drone operasyonu yürüten ya da bunun için yazılım geliştiren ekipler, başvuru sürecini ve geo-zone verisi formatını kısa sürede uyarlamak zorunda kalabilir.",
+   "published": "2026-11-23T23:40:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "5432a862",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/23/ukraines-defense-industry-has-likely-hit-a-ceiling-industry-officials-tell-wsj-even-the-neptunes-maker-admits-ukraine-produces-less-than-russia/",
+   "title_orig": "Ukraine’s defense industry has likely hit a ceiling, industry officials tell WSJ. Even the Neptune’s maker admits Ukraine produces less than Russia",
+   "title_tr": "Ukrayna Savunma Sanayisi Büyüme Sınırına Dayanmış Olabilir",
+   "summary_tr": "WSJ'nin aktardığına göre sanayi yetkilileri ve analistler, Ukrayna savunma sanayisinin para, işgücü ve güvenli genişleme alanı sıkıntısı yaşadığını söylüyor. Luch'un genel müdürü, Neptune üretiminin yüzlerce adetle sınırlı kalacağını ve 1.000'in altında olacağını kabul ediyor. Harcamalar 1.300'den fazla şirkete dağılmış durumda ve büyük firmalar Batı'ya yönelmeye çalışıyor.",
+   "why_tr": "Savunma teknolojisi tedarik zincirlerini ve Ukraynalı şirketlerle ortaklıkları izleyen mühendisler için üretim ölçeklenmesinin pratik darboğazlarını gösteriyor.",
+   "published": "2026-11-23T11:25:18+00:00",
+   "tags": []
+  },
+  {
+   "id": "4a858d11",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/iai-ceo-says-air-defense-demand-is-rising-as-company-steps-up-production-and-backlog-hits-record-35-6-billion/",
+   "title_orig": "IAI CEO says air defense demand is rising as company steps up production and backlog hits record $35.6 billion",
+   "title_tr": "IAI'nin Sipariş Portföyü Rekor 35,6 Milyar Dolara Ulaştı",
+   "summary_tr": "Israel Aerospace Industries'in sipariş portföyü eylül sonunda 35,6 milyar dolara çıktı; 2025 sonunda bu rakam 28,8 milyar dolardı. Şirketin ilk dokuz aydaki net kârı 663 milyon dolar, satışları 6,6 milyar dolar oldu. CEO çok katmanlı hava savunmasına talebin arttığını söylüyor ve üretimi artırdıklarını belirtiyor. Şirket ayrıca geliştirme ve üretimde yapay zekâ kullanımını artırdığını, İsrail Savunma Bakanlığı'nın kendisine borcu bulunduğunu ve halka arz çalışmalarını sürdürdüğünü açıkladı.",
+   "why_tr": "Hava savunması talebinin finansal göstergelere yansımasını ve savunma sanayisinde üretimde yapay zekâ kullanımına yönelik eğilimi gösteriyor.",
+   "published": "2026-11-23T23:52:20+00:00",
+   "tags": []
+  },
+  {
+   "id": "1abe0e60",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/global/asia-pacific/2026/11/23/chinas-fourth-aircraft-carrier-bigger-than-others-and-nuclear-powered-nears-completion/",
+   "title_orig": "China’s fourth aircraft carrier, bigger than others and nuclear-powered, nears completion",
+   "title_tr": "Çin'in Nükleer Güçle Çalışan Dördüncü Uçak Gemisi Tamamlanmaya Yaklaşıyor",
+   "summary_tr": "Analistlere göre Type 004, en erken 2027'de denize indirilebilecek ve selefinden büyük olacak. CSIS, gövdenin eylül/ekim itibarıyla yaklaşık 322 metre uzunluğunda ve 46 metre genişliğinde olduğunu belirtiyor. Gemi 75 ile 90 arası uçak taşıyabilecek; uzmanlar nükleer gücün neredeyse sınırsız seyir süresi ve daha hızlı kalkış sağlayabileceğini söylüyor. Değerlendirmeler uzman yorumlarına dayanıyor.",
+   "why_tr": "Bölgesel deniz gücü dengesine dair analizleri takip eden mühendisler için faydalı bir bağlam sunuyor, ancak içerik büyük oranda tahmine dayanıyor.",
+   "published": "2026-11-23T14:42:50+00:00",
+   "tags": []
+  },
+  {
+   "id": "7eae0777",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/23/dji-pla-drone-swarms-house-china-committee-report-no-source/",
+   "title_orig": "DJI's Rise Tied to PLA Drone Swarms in Bipartisan House Report",
+   "title_tr": "ABD Meclisi Raporu DJI'ın Yükselişini PLA Drone Sürüleriyle İlişkilendirdi",
+   "summary_tr": "ABD Meclisi'nin Çin Seçilmiş Komitesi'nin iki partili raporu, DJI'ın ticari üstünlüğünün Çin ordusunun drone sürü yetenekleriyle paralel büyüdüğünü söylüyor. Yazıya göre bu ifade raporda tek bir cümleden ibaret, kaynak göstermiyor ve DJI'ın PLA'ya donanım ya da yazılım sağladığını iddia etmiyor. Yazar, bu cümlenin ileride kısıtlayıcı düzenlemelerde dayanak olarak kullanılabileceğini savunuyor. Bu yorum yazarın kendi görüşü.",
+   "why_tr": "DJI ürünleri kullanan ya da bunlara bağımlı sistemler geliştiren ekipler için olası düzenleyici riskin nasıl oluşabileceğini gösteriyor.",
+   "published": "2026-11-23T23:07:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "72961c4e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/23/canada-scout-combat-drone-12-partners-pratt-whitney-no-buyer/",
+   "title_orig": "Canada's Scout Combat Drone Signs 12 Partners Before It Has a Buyer",
+   "title_tr": "Kanada'nın Scout Muharebe Dronu, Alıcısı Yokken 12 Ortak Topladı",
+   "summary_tr": "Dominion Dynamics, Kanada'nın ilk Otonom İşbirlikçi Platformu olarak tanıttığı Scout için 12 şirketle ortaklık kurduğunu duyurdu. Yalnızca Pratt & Whitney Canada (motor) ve Telesat (uydu bağlantısı) için görev tanımı açıklandı. Şirketin bu uçak için kamu sözleşmesi bulunmuyor; ilk uçuşun 24-30 ay içinde yapılması hedefleniyor. Yazar, asıl belirleyici olanın Kanada Hava Kuvvetleri'nin bir gereksinim yazması olduğunu düşünüyor.",
+   "why_tr": "Girişim sermayesiyle, alıcı olmadan savunma platformu geliştirme modelinin riskini ve tedarik zinciri tercihlerini gösteriyor.",
+   "published": "2026-11-23T19:43:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "0348d949",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/23/in-his-first-speech-at-nato-parliamentary-assembly-defense-minister-khmara-says-ukraine-runs-11-joint-arms-projects-with-allies-and-will-expand-them-in-2027/",
+   "title_orig": "In his first speech at NATO Parliamentary Assembly, Defense Minister Khmara says Ukraine runs 11 joint arms projects with allies and will expand them in 2027",
+   "title_tr": "Savunma Bakanı Khmara: Ukrayna'nın Müttefiklerle 11 Ortak Silah Projesi Var",
+   "summary_tr": "Ukrayna Savunma Bakanı Yevhenii Khmara, NATO Parlamenter Asamblesi'ndeki ilk konuşmasında yabancı ortaklarla 11 ortak silah üretim projesi yürüttüklerini ve bunları 2027'de genişletmeyi planladıklarını söyledi. Acil öncelikler olarak hava savunması, havacılık ve insansız sistemleri sıraladı; ek 40 savaş uçağı talebini dile getirdi. Balistik füzelere karşı ise fırlatıcıları hedef alan asimetrik bir yaklaşım izlediklerini belirtti.",
+   "why_tr": "Ukrayna'nın ortak üretim modeline yönelişini ve savunma teknolojisi ekosistemindeki ortaklık fırsatlarını göstermesi bakımından önemli.",
+   "published": "2026-11-23T18:11:35+00:00",
+   "tags": []
+  },
+  {
+   "id": "7d69a1a5",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/23/russian-missiles-that-fell-in-poland-were-only-weeks-old-prosecutors-preliminary-dating-shows/",
+   "title_orig": "Russian missiles that fell in Poland were only weeks old, prosecutors’ preliminary dating shows",
+   "title_tr": "Polonya'ya Düşen Rus Füzeleri Yalnızca Haftalık Çıktı: Savcıların Ön Tarihlemesi",
+   "summary_tr": "Polonyalı savcılar, 20 Kasım'da ülkenin doğusuna düşen üç nesnenin de Rus Kh-101 seyir füzesi olduğunu açıkladı. Ön bulgulara göre füzeler 2026'nın dördüncü çeyreğinde Dubna'daki tesislerde üretilmiş. Hava sahası ihlali için NATO Kuzey Atlantik Konseyi 23 Kasım'da toplanıyor. Savcılık, füzelerin Polonya'ya kasıtlı yönlendirilip yönlendirilmediğini araştıracak.",
+   "why_tr": "Doğu Avrupa'da hava sahası güvenliği ve hava savunma gereksinimlerini izleyenler için, olayın NATO düzeyinde ele alınması açısından önemli.",
+   "published": "2026-11-23T13:11:22+00:00",
+   "tags": []
+  },
+  {
+   "id": "1625eb30",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/gri-bolge-58",
+   "title_orig": "Gri Bölge #58",
+   "title_tr": "Gri Bölge #58: Shenzhen Zirvesi ve BM Genel Sekreter Seçimindeki Tıkanıklık",
+   "summary_tr": "Metin, Trump, Şi ve Putin'in Shenzhen'deki görüşmesini Yalta ile karşılaştırıyor. Zirvenin yeni bir düzen ilanından çok büyük güçlerin mevcut avantajlı konumlarını koruma çabası olduğu savunuluyor. Gündemde Ukrayna Savaşı, nükleer silahların kontrolü, İran ve Hürmüz Boğazı'ndaki enerji akışı ile Tayvan yer alıyor. Metnin ikinci bölümü, Guterres'in görev süresi 31 Aralık'ta bitmesine rağmen halefinin belirlenememesi ve Güvenlik Konseyi'ndeki sekiz gayriresmi oylamadan sonuç çıkmamasını ele alıyor. Metin, genel sekreterlik seçim sürecini anlatırken yarıda kesiliyor (kaynak metin yetersiz).",
+   "why_tr": "Doğrudan bir mühendislik konusu değil; jeopolitik gelişmeler enerji, teknoloji ve ticaret ortamını dolaylı olarak etkileyebildiği için genel bilgi açısından faydalı.",
+   "published": "2026-11-23T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "10bad06d",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/turkiyenin-teknoloji-sirketleri-artik-buyumek-icin-silikon-vadisini-beklemek-zorunda-degil",
+   "title_orig": "Türkiye'nin Teknoloji Şirketleri Artık Büyümek İçin Silikon Vadisi'ni Beklemek Zorunda Değil",
+   "title_tr": "Türkiye'nin Teknoloji Şirketleri Büyüme Sermayesini Artık Yurt İçinde Bulabilir",
+   "summary_tr": "Türkiye'den çıkan altı unicorn'un erken dönem yatırımcılarından e2vc, 150 milyon dolarlık Growth Fund ile büyüme aşamasına geçiyor. Metne göre asıl vurgu, Türkiye'de doğan şirketlerin büyüme sermayesini de ülke içinde bulabilmesi; kaynak metin kısa bir ön izleme olduğundan ayrıntı yetersiz.",
+   "why_tr": "Girişim ekosistemiyle ilgilenen bir mühendis için, yerel büyüme aşaması fonlarının varlığı kariyer ve şirket seçeneklerini etkileyebilecek bir gelişme.",
+   "published": "2026-11-24T04:55:52+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "a6799048",
+  "0835c45f",
+  "50e87f50"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Morning Dew: derleme ayrıştırılamadı (0 bağlantı, içerik 3617 karakter); akışın içerik yapısını kontrol edin",
+   "UAS Weekly: akış okunamadı: <unknown>:2:119: not well-formed (invalid token)"
+  ],
+  "candidates": {
+   "dotnet": 57,
+   "teknoloji": 22,
+   "jeopolitik": 2,
+   "liderlik": 20,
+   "savunma": 107
+  },
+  "selected": 20,
+  "sources": {
+   ".NET Blog": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Air & Space Forces Magazine": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Defense News": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense Tech Daily": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.2
+   },
+   "European Security & Defence": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 9,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 19,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Hardware Plus": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Naval News": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Naval Today": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Stack Overflow: visual-studio": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "UAS Vision": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
