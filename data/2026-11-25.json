@@ -1,0 +1,711 @@
+{
+ "date": "2026-11-25",
+ "issue_no": 8,
+ "generated_at": "2026-11-25T04:56:08.405483+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "35eb9c3a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "Visual Studio Blog",
+   "via": "",
+   "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
+   "title_orig": "Visual Studio November Update – Faster Workflows, Better Reviews",
+   "title_tr": "Visual Studio Kasım güncellemesi: daha hızlı iş akışları ve Change Groups ile daha iyi kod incelemesi",
+   "summary_tr": "Güncelleme, büyük solution'ları açıp kapatırken, tasarımcıları ve diyalogları başlatırken ve kaynak denetimi durumunu yenilerken yapılan tekrarlı işleri azaltıyor. Open Folder modunda solution açmadan MSBuild restore çalıştırılabiliyor. Yeni Copilot Chat, Microsoft Copilot SDK tabanlı bir motora geçiyor. Change Groups ise büyük pull request'leri özetli ve odak önerili gruplara ayırıyor. CSS editörüne renk örnekleri de eklenmiş.",
+   "why_tr": "Büyük solution'larla çalışan ve düzenli kod incelemesi yapan ekipler için günlük bekleme sürelerini ve inceleme yükünü azaltmayı hedefliyor.",
+   "published": "2026-11-24T17:00:00+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "a4d28e67",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "avaloniaui.net",
+   "via": "Morning Dew",
+   "url": "https://avaloniaui.net/blog/release-12-2",
+   "title_orig": "What's new in Avalonia 12.2",
+   "title_tr": "Avalonia 12.2'de yenilikler: Fluent2 teması, backdrop efektleri ve .NET 11 desteği",
+   "summary_tr": "Avalonia 12.2, Windows 11 tasarım dilini yansıtan ayrı bir paket olarak Fluent2 temasını, GPU hızlandırmalı backdrop efektlerini ve .NET 11 desteğini getiriyor. C# 13 partial property'lerini kullanan bir source generator ile property tanımlama kodu kısalıyor. FlexPanel ana depoya taşındı. Ayrıca EGL, Skia, DRM ve iOS tarafında performans iyileştirmeleri var. Kaynak metin sonunda kesildiği için bazı ayrıntılar eksik.",
+   "why_tr": "Avalonia ile masaüstü, mobil veya WASM uygulaması geliştiren mühendisler için tema geçişi, .NET 11 uyumluluğu ve performans kazanımları açısından yükseltme kararına girdi sağlıyor.",
+   "published": "2026-11-24T11:32:13+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "d67df7d2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/shamuddin/claude-code-21326-hardens-sandbox-and-auto-mode-defaults-31ni",
+   "title_orig": "Claude Code 2.1.326 Hardens Sandbox and Auto Mode Defaults",
+   "title_tr": "Claude Code 2.1.326: sandbox ve auto mode varsayılanlarında sıkılaştırma",
+   "summary_tr": "2.1.326 sürümü yeni özellikten çok güvenlik sıkılaştırması getiriyor. Sandbox içindeki komutlar bazı hassas ev dizini klasörlerine varsayılan olarak yazamıyor. Geniş wildcard allow kuralları auto mode'da yok sayılıyor ve hook'taki \"decision\": \"block\" kararı daha fazla durumda geçerli oluyor. Yazıya göre /update-config'in bağlam kullanımı da yaklaşık 93.000 token'dan 13.000'e düştü. Yazı, gereken yerlerde sandbox.filesystem.allowWrite ile dar kapsamlı izin verilmesini öneriyor.",
+   "why_tr": "Ajanları katılımsız çalıştıran ekipler güncellemeden sonra yeni izin istemleriyle ve eski kuralların davranış değişikliğiyle karşılaşabilir, bu yüzden ayarlarını gözden geçirmeli.",
+   "published": "2026-11-25T04:44:07+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "aa44e3c7",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "blog.elmah.io",
+   "via": "Morning Dew",
+   "url": "https://blog.elmah.io/new-in-net-11-faster-asp-net-core-apis-with-runtime-async/",
+   "title_orig": "New in .NET 11: Faster ASP.NET Core APIs with runtime async",
+   "title_tr": ".NET 11'de runtime async: derleyici state machine'i yerine runtime yönetimli async",
+   "summary_tr": ".NET 11, uygun async metotlarda askıya alma ve devam ettirme işini derleyicinin ürettiği state machine yerine runtime'a devreden Runtime Async V2'yi getiriyor. Yazıda aynı C# kodu .NET 10 ve .NET 11'de çalıştırılıp karşılaştırılıyor. Canlı stack trace'lerde state machine kaynaklı ek frame'ler kayboluyor ve ayrıca ayırma (allocation) ile JIT tarafında iyileştirmeler anlatılıyor. Kaynak metin sonunda kesildiği için ölçüm sonuçları görünmüyor.",
+   "why_tr": "Çok sayıda async işlem yapan servislerde hem profiler ve debugger çıktılarının okunabilirliğini hem de işlem başına maliyeti etkileyebilecek bir runtime değişikliği.",
+   "published": "2026-11-24T11:32:13+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "2a31448f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": ".NET Blog",
+   "via": "",
+   "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+   "title_orig": "Introducing DocumentExtractionClient (preview): Extract documents in .NET",
+   "title_tr": "DocumentExtractionClient (önizleme): .NET'te belge içeriği çıkarma",
+   "summary_tr": "Microsoft.Extensions.DocumentExtraction içindeki DocumentExtractionClient, PDF, tarama, görüntü ve Office dosyalarını sağlayıcıdan bağımsız tek bir API ile bölüm, metin, tablo ve görsellerden oluşan ağaç yapısına çeviriyor. .NET AI Community Toolkit'te PdfPig, vision modeli ve Azure Content Understanding gibi başlangıç sağlayıcıları var. İstenirse DocumentExtractionClient'tan türetilerek özel sağlayıcı da yazılabiliyor. Çıktı, Microsoft.Extensions.DataIngestion ile veri alım hattına bağlanabiliyor.",
+   "why_tr": "RAG ve benzeri AI uygulamaları için belge ayrıştırma katmanını değiştirilebilir hale getirerek her araç için ayrı SDK ve sonuç modeliyle uğraşmayı azaltıyor.",
+   "published": "2026-11-24T18:05:00+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "532ef1cf",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "razvanmares.com",
+   "via": "Morning Dew",
+   "url": "https://razvanmares.com/blog/adopting-net-11-without-surprises-a-practical-upgrade-blueprint",
+   "title_orig": "Adopting .NET 11 Without Surprises: A Practical Upgrade Blueprint",
+   "title_tr": ".NET 11'e sürpriz yaşamadan geçiş: pratik yükseltme planı",
+   "summary_tr": "Yazı, net10.0'dan net11.0'a geçişi basit bir hedef framework değişikliği olarak değil, derleyici, SDK, runtime ve CI/CD varsayımlarını etkileyen bir benimseme çalışması olarak ele alıyor. Önce her uygulama için envanter ve temiz bir derleme, test ve operasyonel baz çizgisi çıkarmayı, kütüphanelerde multi-targeting kullanmayı öneriyor. Uyarıların CI'da önce görünür yapılmasını, EF Core ve veritabanı davranışının gerçek motorla test edilmesini ve SDK ile imaj tutarlılığının doğrulanmasını anlatıyor. Kaynak metin sonunda kesilmiş.",
+   "why_tr": "Üretimdeki servislerini .NET 11'e taşıyacak ekipler için geçişi ölçülebilir ve geri alınabilir adımlara bölen bir kontrol listesi sunuyor.",
+   "published": "2026-11-23T11:35:31+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "bcdd5c10",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/",
+   "title_orig": "Agentic Autofix for GitHub Advanced Security for Azure DevOps is in public preview",
+   "title_tr": "Azure DevOps için GitHub Advanced Security'de Agentic Autofix genel önizlemede",
+   "summary_tr": "Agentic Autofix, Copilot coding agent'ı kullanarak CodeQL, SARIF ve bağımlılık alarmları için depo bağlamını inceleyip birden çok dosyayı kapsayan düzeltmeler üretiyor ve bunları pull request olarak açıyor. Yönetici organizasyon, proje veya depo düzeyinde etkinleştirebiliyor. Düzeltmeler .github veya .agents altındaki talimat ve skill dosyalarıyla özelleştirilebiliyor. Ajan hiçbir değişikliği kendi başına birleştirmiyor. Kullanım ise Azure aboneliğine GitHub AI kredisi üzerinden faturalandırılıyor.",
+   "why_tr": "Güvenlik açığı düzeltme sürecini mevcut pull request akışına bağlıyor, ancak her diff'in yine insan tarafından incelenmesi ve maliyetin izlenmesi gerekiyor.",
+   "published": "2026-11-24T11:32:13+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    "AI"
+   ]
+  },
+  {
+   "id": "58df1ef0",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "blog.jetbrains.com",
+   "via": "Morning Dew",
+   "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-benchmark-2-0-how-ai-coding-agents-handle-harder-tasks-and-closed-source-code/",
+   "title_orig": "Kotlin Benchmark 2.0: How AI Coding Agents Handle Harder Tasks and Closed-Source Code",
+   "title_tr": "Kotlin Benchmark 2.0: AI kodlama ajanları daha zor görevlerde ve kapalı kaynak kodda",
+   "summary_tr": "JetBrains, Kotlin Benchmark'ı çok dosyalı değişiklik gerektiren daha zor görevlerle ve özel depolardan gelen 30 kapalı kaynak görevle güncelledi. Açık kaynak görevlerde ajanların yayımlanmış düzeltmeyi aramasını (reward hacking) önlemek için ağ erişimi kısıtlandı. Tüm görevlerde en yüksek çözüm oranı Claude Code ile Opus 5.5 konfigürasyonunda yüzde 75,3 olarak verildi. Yazı, skorların ilk sürümle karşılaştırılamayacağını ve sonuçların kendi projelerinizde doğrulanması gerektiğini vurguluyor.",
+   "why_tr": "Kotlin ekipleri için ajan ve model seçiminde maliyet ve başarı oranını birlikte gösteren bir karşılaştırma sunuyor, ancak yazı skorların her kod tabanı için garanti olmadığını belirtiyor.",
+   "published": "2026-11-24T11:32:13+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "884e0abc",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "windowscentral.com",
+   "via": "Morning Dew",
+   "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-is-removing-32-bit-app-support-from-the-next-version-of-windows-server-wow64-subsystem-to-become-optional-component-to-reduce-malware-attack-surface",
+   "title_orig": "Microsoft is removing 32-bit app support from the next version of Windows Server – WoW64 subsystem to become optional component to reduce malware attack surface",
+   "title_tr": "Microsoft, Windows Server'dan 32-bit uygulama desteğini kaldırıyor: WoW64 isteğe bağlı bileşen olacak",
+   "summary_tr": "Microsoft, Windows Server 2028 ile birlikte 32-bit uygulamaları çalıştıran WoW64 alt sistemini varsayılan olarak göndermeyecek. Bileşen gerekirse elle kurulabilecek. Microsoft yetkilisine göre amaç özellikle 32-bit zararlı yazılımların çalışmasını engelleyerek sistemi daha güvenli hale getirmek. Değişiklik şimdilik yalnızca Windows Server için geçerli, Windows 11 gibi istemci sürümleri WoW64'ü varsayılan olarak sunmaya devam ediyor.",
+   "why_tr": "Sunucuda eski 32-bit uygulama veya araç çalıştıran ekipler, geçiş planında bu bağımlılıkları şimdiden envantere almalı.",
+   "published": "2026-11-23T11:35:31+00:00",
+   "tags": [
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "da24172f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "arintonakos.github.io",
+   "via": "Morning Dew",
+   "url": "https://arintonakos.github.io/DataVo-DBMS/blog/part-1-where-it-wins-and-where-it-loses",
+   "title_orig": "I wrote an embedded database and Postgres sync engine in C#. Here is where it wins and where it loses.",
+   "title_tr": "C# ile gömülü veritabanı ve Postgres senkronizasyon motoru yazdım: nerede kazanıyor, nerede kaybediyor",
+   "summary_tr": "Yazar, ilişkisel, kolonlu ve vektör verilerini tek bir yönetilen .NET 10 sürecinde tutan, saf C# ile yazılmış MIT lisanslı DataVo-DBMS'i ve PostgreSQL ile iki yönlü eşitleme yapan ticari DataVo-Sync'i tanıtıyor. Küçük ve sık sorgularda yerel sürücü sınırını ortadan kaldırmanın avantaj sağladığını, indekssiz alt dize taramaları, kolonsuz analitik taramalar ve bazı dayanıklı yazma gecikmelerinde ise SQLite veya DuckDB'nin gerisinde kaldığını raporluyor. Sistem istemci/sunucu değil, ön sürüm ve disk formatı için uyumluluk garantisi yok.",
+   "why_tr": "Local-first .NET uygulamaları için SQLite'ın yerine geçip geçemeyeceğini kazanç ve kayıplarıyla birlikte değerlendirmeye yarayan dürüst bir ölçüm yazısı.",
+   "published": "2026-11-24T11:32:13+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "95c23a9a",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+   "title_orig": "GoogleChrome/modern-web-guidance-src",
+   "title_tr": "GoogleChrome/modern-web-guidance-src: kodlama ajanlarına modern web platformu rehberliği",
+   "summary_tr": "Modern Web Guidance, web platformu uzmanlığını, en iyi uygulamaları ve tarayıcı uyumluluk verisini kodlama ajanlarına skill olarak ekleyen bir proje. CLI, ajanın bağlamına eski kalıplar yerine View Transitions, container query, Popover API ve scheduler.yield gibi modern çözümleri yönlendiren kısa rehberler döndürüyor. İçerik bir eval hattıyla ölçülüp kalibre ediliyor. Çevrimiçiyken anonim kullanım telemetrisi gönderiyor ve DISABLE_TELEMETRY=1 ile kapatılabiliyor.",
+   "why_tr": "Ajanların eğitim verisindeki eski web kalıplarını üretme eğilimini azaltmayı hedefliyor. Telemetri ayarının da bilinmesi gerekiyor.",
+   "published": null,
+   "tags": [
+    "AI",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "d5092145",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/24/zai-yeni-yapay-zeka-modeli-glm-54u-tanitti/",
+   "title_orig": "Z.ai, yeni yapay zeka modeli GLM-5.4'ü tanıttı",
+   "title_tr": "Z.ai, Loop Transformer mimarisiyle GLM-5.4'ü tanıttı",
+   "summary_tr": "Z.ai'nin yeni amiral gemisi modeli GLM-5.4, yaklaşık 750 milyar parametreli GLM-5'in 28 katmanını iki kez çalıştıran Loop Transformer mimarisini kullanıyor; amaç parametre eklemeden akıl yürütme kapasitesini artırmak. Şirket, modelin 2-3 trilyon parametreli modellerle karşılaştırılabilir performansa ulaştığını öne sürüyor, ancak bunu destekleyen bağımsız ve kapsamlı test sonucu yok. Mimarinin avantajına dair sayılar 30 milyar parametreli daha küçük bir modelden geliyor; model GLM Coding Plan abonelerine açıldı, API erişimi ve ağırlıklar ise güvenlik değerlendirmeleri sonrasına bırakıldı.",
+   "why_tr": "Parametre sayısını büyütmek yerine katmanları yeniden çalıştırma yaklaşımı ilgi çekici bir mimari fikir, ancak performans iddiaları henüz bağımsız olarak doğrulanmadığı için temkinli yaklaşmak gerekir.",
+   "published": "2026-11-24T13:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "12bd36f4",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/24/canva-yapay-zeka-ajanlari-icin-mcp-altyapisini-genel-kullanima-acti/",
+   "title_orig": "Canva, yapay zeka ajanları için MCP altyapısını genel kullanıma açtı",
+   "title_tr": "Canva, yapay zeka ajanları için MCP altyapısını genel kullanıma açtı",
+   "summary_tr": "Canva, MCP altyapısını genel kullanıma açtı ve bekleme listesini kaldırdı; geliştiriciler Canva Developer Portal üzerinden kayıt olarak bağlantı oluşturabiliyor. MCP'nin yanı sıra REST API'ler ve Canva CLI de erişim yöntemi olarak sunuluyor, ayrıca Canva Craft görsel üretim modeli MCP ve API ile dışarıya açıldı. Araçlar benzer işlevlere göre yeniden gruplandı; böylece küçük modellerle çalışan ajanların doğru aracı seçmesi kolaylaştırıldı, hizmet hesapları ve API üzerinden ücretlendirme de destekleniyor.",
+   "why_tr": "Ajan tabanlı iş akışları geliştiren mühendisler için araçları ajan dostu biçimde yeniden düzenleme ve hizmet hesabı desteği, MCP sunucusu tasarımı açısından pratik bir örnek sunuyor.",
+   "published": "2026-11-24T14:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "1ceda6af",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/24/crowdstrike-zscaleri-439-milyar-dolara-satin-aliyor/",
+   "title_orig": "CrowdStrike, Zscaler'ı 43,9 milyar dolara satın alıyor",
+   "title_tr": "CrowdStrike, Zscaler'ı 43,9 milyar dolara satın alıyor",
+   "summary_tr": "CrowdStrike, bulut tabanlı güvenlik çözümleri sunan Zscaler'ı tamamı hisse senedi olan 43,9 milyar dolarlık bir anlaşmayla satın almak üzere anlaştı. Anlaşmayla CrowdStrike'ın uç nokta koruma yazılımı ile Zscaler'ın sıfır güven (zero trust) platformu tek çatı altında birleştirilecek. Anlaşma düzenleyici onaylara tabi ve gelecek yıl tamamlanması planlanıyor.",
+   "why_tr": "Uç nokta güvenliği ile sıfır güven erişiminin tek platformda birleşmesi, kurumsal güvenlik araç seçimlerini ve tedarikçi stratejilerini etkileyebilir.",
+   "published": "2026-11-24T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "92cea3df",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Hardware Plus",
+   "via": "",
+   "url": "https://hwp.com.tr/turkiyenin-hibrit-otomobil-ihracatina-kota-335379",
+   "title_orig": "Türkiye’nin Hibrit Otomobil İhracatına AB’den 126 Bin 320 Araçlık Kota!",
+   "title_tr": "AB'den Türkiye'nin hibrit otomobil ihracatına 126 bin 320 araçlık kota",
+   "summary_tr": "AB'nin geçici korunma tedbiri 1 Aralık 2026'da başlayacak ve en fazla 200 gün sürecek; Türkiye için toplam kota 126 bin 320 araç olarak belirlendi ve üç döneme bölündü. Otomotiv Sanayii Derneği, hibrit ithalatındaki artışın kaynağının Türkiye olmadığını savunuyor ve kotaların gelecekteki üretim ile yatırımları sınırlayabileceğinden endişe ediyor. Kaynak metin sonda kesilmiş olduğundan derneğin soruşturmaya yönelik son adımlarına dair bilgi yetersiz.",
+   "why_tr": "Doğrudan yazılım konusu olmasa da otomotiv ve ilgili tedarik zincirinde çalışan ya da bu sektöre yazılım sunan mühendisler için ihracat planlamasını etkileyebilecek bir ticaret gelişmesi.",
+   "published": "2026-11-24T17:35:42+00:00",
+   "tags": []
+  },
+  {
+   "id": "f1637930",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/kongsberg-says-ukraine-has-put-desna-air-defence-systems-into-service-to-counter-drones-and-protect-infrastructure/",
+   "title_orig": "Kongsberg says Ukraine has put DESNA air defence systems into service to counter drones and protect infrastructure",
+   "title_tr": "Kongsberg: DESNA hava savunma sistemleri Ukrayna'da hizmette",
+   "summary_tr": "Kongsberg, Ukrayna'ya teslim ettiği DESNA sistemlerinin artık kullanımda olduğunu açıkladı. Sistem, Ukrayna yapımı füze ve fırlatıcıları Kongsberg'in komuta kontrol merkeziyle birleştiriyor. Amacı dronlara ve diğer hava tehditlerine karşı insanları ve kritik altyapıyı korumak. Füzelerin düşük birim maliyetle çok sayıda üretilebildiği belirtiliyor. Metin ayrıca Saab'ın Mythos AI'ı satın alması ve Bulgaristan'ın IRIS-T SLM alımı gibi kısa savunma haberlerini de içeriyor.",
+   "why_tr": "Farklı ülkelerin bileşenlerini ortak bir komuta kontrol katmanında birleştirme yaklaşımı, sistem entegrasyonu açısından ilgi çekici bir örnek.",
+   "published": "2026-11-24T17:14:20+00:00",
+   "tags": []
+  },
+  {
+   "id": "18c2a5ca",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/sea/did-ukraine-use-a-mothership-to-launch-its-sea-drone-attack-on-russian-ships-in-benghazi",
+   "title_orig": "Did Ukraine Use A Mothership To Launch Its Sea Drone Attack On Russian Ships in Benghazi?",
+   "title_tr": "Ukrayna Bingazi'deki deniz dronu saldırısında 'ana gemi' kullandığını söylüyor",
+   "summary_tr": "SBU, Bingazi limanı yakınındaki Rus korvet Merkury ve yük gemisi Angara'ya yönelik saldırıda yedi insansız deniz aracının bir 'mothership'ten fırlatıldığını iddia etti. Bu, Libya yetkililerinin kara üssü iddiasıyla çelişiyor ve The War Zone iddianın kanıtlanmadığını, ancak makul göründüğünü belirtiyor. Bingazi'de temel pasif koruma önlemlerinin bulunmadığı da vurgulanıyor. Kaynak metin kesik olduğundan bazı ayrıntılar eksik.",
+   "why_tr": "Hedef limanlardaki pasif savunma eksikliği ve ana gemiyle uzak mesafeden fırlatma senaryosu, insansız sistemlere karşı koruma tasarımını ilgilendiriyor.",
+   "published": "2026-11-23T22:12:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "9ec26825",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/11/aselsans-gokdeniz-destroys-high-speed-jet-drone-in-live-fire-sea-trial/",
+   "title_orig": "ASELSAN’s GÖKDENIZ Destroys High-Speed Jet Drone in Live-Fire Sea Trial",
+   "title_tr": "ASELSAN GÖKDENIZ canlı atışta yüksek hızlı jet dronu düşürdü",
+   "summary_tr": "KORKUT hava savunma sisteminin deniz uyarlaması olan GÖKDENIZ, Türkiye'nin kuzey kıyısındaki denemede jet motorlu bir İHA hedefini tespit edip imha etti. Atış yarı otonom modda yapıldı. Tespit, takip ve öncelik belirleme otomatik yürüdü, operatör yalnızca tek tuşla ateş onayı verdi. Sistemin operatörsüz çalışan tam otonom modu da var, ayrıca konteynerli bir sürümü ticari gemiler için tanıtıldı.",
+   "why_tr": "Tespitten angajmana kadar otomasyon ve insan onayı arasındaki dengenin sahada nasıl kurulduğunu gösteriyor.",
+   "published": "2026-11-23T08:30:22+00:00",
+   "tags": []
+  },
+  {
+   "id": "1aa76218",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/stmden-yeni-kamikaze-fpv-alkan-envantere-girdi/",
+   "title_orig": "STM’den Yeni Kamikaze FPV: ALKAN Envantere Girdi",
+   "title_tr": "STM'nin kamikaze FPV dronu ALKAN envantere girdi",
+   "summary_tr": "STM'nin ALKAN FPV sistemi kabul testlerini tamamlayıp Türk güvenlik güçlerine ilk teslimatlarını yaptı. Operatör hedefi işaretledikten sonra otonom terminal dalış ve hassas vuruş yapabiliyor. Fiber optik kablo seçeneği sayesinde elektromanyetik karıştırmadan etkilenmeden çalışabiliyor. Envantere kaç adet girdiği paylaşılmadı.",
+   "why_tr": "Görüntü işleme ile otonomi ve fiber optik haberleşmenin FPV sistemlerinde birlikte kullanılması, bu alandaki mühendislik eğilimini gösteriyor.",
+   "published": "2026-11-23T08:13:52+00:00",
+   "tags": []
+  },
+  {
+   "id": "1cb64f67",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/24/zelenskyy-says-ukraine-needs-more-f-16s-and-will-need-more-gripens-to-counter-russias-jet-powered-shaheds/",
+   "title_orig": "Zelenskyy says Ukraine needs more F-16s and will need more Gripens to counter Russia’s jet-powered Shaheds",
+   "title_tr": "Zelenskyy: Jet motorlu Shahed'lere karşı daha fazla F-16 ve Gripen gerekiyor",
+   "summary_tr": "Zelenskyy, Rusya'nın jet motorlu Shahed dronlarına karşı Ukrayna'nın ek F-16 ve Gripen uçaklarına ihtiyaç duyduğunu söyledi. Genelkurmay'a göre Ekim ayında bu dronlara karşı önleme oranı yüzde 66 oldu. Gripen'lerin ocak ya da şubatta gelmesi bekleniyor. Savunma Bakanı Khmara ise 40 ek savaş uçağı talep etti ve yerli önleyici dronlara da vurgu yapıldı.",
+   "why_tr": "Önleme oranı verileri ve yerli önleyici ile uçak tabanlı savunmanın birlikte kullanımı, hava savunmasında maliyet ve kapasite tartışmasını yansıtıyor.",
+   "published": "2026-11-24T11:01:45+00:00",
+   "tags": []
+  },
+  {
+   "id": "3fc0a185",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/24/ukraine-says-it-hit-over-4000-russian-ground-robots-in-2026-and-that-the-losses-force-russia-to-put-troops-and-armor-into-supply-runs/",
+   "title_orig": "Ukraine says it hit over 4,000 Russian ground robots in 2026 and that the losses force Russia to put troops and armor into supply runs",
+   "title_tr": "Ukrayna 2026'da 4 binden fazla Rus kara robotunu vurduğunu açıkladı",
+   "summary_tr": "Savunma Bakanlığı'na göre yıl başından bu yana 4 binden fazla Rus kara robotu imha edildi veya devre dışı bırakıldı. Her vuruş DELTA sisteminde kaydediliyor ve Brave1 uzmanlarınca doğrulanıyor. Ekim'de Ukrayna tarafı kara robotlarıyla 31.398 ikmal ve tahliye görevi yaptı. Genelkurmay'ın toplam listesi bakanlığın yıllık sayısından düşük, bakanlık bu farkı açıklamadı.",
+   "why_tr": "Kara robotlarının lojistikte yaygınlaşması ve görüntüyle kayıt altına alınan doğrulama düzeni, otonom sistemlerin operasyonel ölçeğine dair somut veri veriyor.",
+   "published": "2026-11-24T17:13:01+00:00",
+   "tags": []
+  },
+  {
+   "id": "3d79359e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/24/germany-set-to-be-first-nato-country-to-use-delta-ukraines-battle-command-system-berlin-will-adapt-it-for-its-forces-and-help-build-new-features/",
+   "title_orig": "Germany set to be first NATO country to use DELTA, Ukraine’s battle command system. Berlin will adapt it for its forces and help build new features",
+   "title_tr": "Almanya, Ukrayna'nın DELTA komuta sistemine erişen ilk ortak ülke olacak",
+   "summary_tr": "Ukrayna ve Almanya savunma bakanları, Almanya'nın DELTA'ya erişimini öngören bir niyet mektubu imzaladı. DELTA Lab girişimi kapsamında ortaklar sistemi kendi ihtiyaçları için uyarlayabilecek ve yeni özellikler geliştirmeye katılabilecek. Ukrayna ordusunun muharebe verilerine erişim verilmeyeceği belirtildi. Alman ordusu sistemi ekimde çok uluslu bir dron tatbikatında denemişti.",
+   "why_tr": "Bir muharebe yazılım platformunun müttefiklerle ortak geliştirilmesi, birlikte çalışabilirlik ve veri ayrımı açısından dikkat çekici bir model.",
+   "published": "2026-11-24T15:21:13+00:00",
+   "tags": []
+  },
+  {
+   "id": "626301b2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/havelsandan-hurkusa-kritik-yazilim-pilotlara-yeni-kabiliyetler/",
+   "title_orig": "HAVELSAN’dan HÜRKUŞ’a Kritik Yazılım: Pilotlara Yeni Kabiliyetler",
+   "title_tr": "HAVELSAN'ın HÜRKUŞ için görev planlama yazılımı kabulü tamamlandı",
+   "summary_tr": "HAVELSAN, TUSAŞ'ın HÜRKUŞ platformu için özelleştirdiği Görev Planlama Yazılımı'nın kabul süreçlerini tamamladı. Yazılım rota optimizasyonu, yakıt tüketimi analizi ve hava durumu entegrasyonu sunuyor, görev sonrası değerlendirme ile pilot gelişimini destekliyor. Hava Kuvvetleri Bilgi Sistemi ile tam entegre çalışıyor ve ağdan bağımsız da kullanılabiliyor.",
+   "why_tr": "Mevcut bir yazılımın eğitim platformuna uyarlanması ve hem entegre hem bağımsız çalışabilmesi, kurumsal yazılım tasarımı açısından pratik bir örnek.",
+   "published": "2026-11-24T14:32:02+00:00",
+   "tags": []
+  },
+  {
+   "id": "a72a1d27",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "European Security & Defence",
+   "via": "",
+   "url": "https://euro-sd.com/2026/11/news/land/54800/arx-robotics-british-army/",
+   "title_orig": "ARX Robotics becomes first UGV to successfully integrate into British Army’s AI-enabled targeting network",
+   "title_tr": "ARX Robotics, İngiliz Ordusu'nun yapay zekâlı hedefleme ağına entegre olan ilk insansız kara aracı oldu",
+   "summary_tr": "ARX Robotics'in GEREON araçları, Kenya'daki Haraka Storm tatbikatında İngiliz Ordusu'nun ASGARD hedefleme ağına bağlandı ve sensör verilerini doğrudan bu ağa aktardı. Açıklamaya göre algıla-karar ver-etkile süreci 10 kat hızlandı. Estonya'daki önceki tatbikatta sistemin birliklerin 20 kilometre önünde konumlanabildiği gösterilmişti.",
+   "why_tr": "Bağımsız robot yerine mevcut dijital ağa entegre sensör düğümü yaklaşımı, sistem entegrasyonu ve veri akışı tasarımını ilgilendiriyor.",
+   "published": "2026-11-24T12:26:30+00:00",
+   "tags": []
+  },
+  {
+   "id": "31d5c527",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/11/uks-mi5-warns-local-defense-firms-of-russian-sabotage-risk/",
+   "title_orig": "UK’s MI5 warns local defense firms of Russian sabotage risk",
+   "title_tr": "MI5, İngiliz savunma firmalarını Rus sabotaj riskine karşı uyardı",
+   "summary_tr": "MI5'e bağlı kurum ve İngiliz Savunma Bakanlığı ortak bir uyarıyla, Rusya'nın Avrupa'daki savunma tesislerine yönelik sabotaj girişimlerini artırdığını bildirdi. Saldırılar genellikle kundaklama gibi basit yöntemler kullanan vekil aktörlerle yapılıyor. Firmalara halka açık bilgileri azaltmaları, şüpheli keşfi fark edecek çalışanlar yetiştirmeleri ve saldırı müdahale prosedürlerini prova etmeleri öneriliyor.",
+   "why_tr": "Dijital ayak izini azaltma ve saldırı öncesi keşfi tespit etme önerileri, savunma tedarik zincirinde çalışan mühendisler için doğrudan uygulanabilir güvenlik hijyeni sayılabilir.",
+   "published": "2026-11-24T19:29:09+00:00",
+   "tags": []
+  },
+  {
+   "id": "85257dc2",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/buyuk-sirketlerin-devrilmesi-cinden-mi-baslayacak-653bae70961fb",
+   "title_orig": "Büyük Şirketlerin Devrilmesi Çin’den mi Başlayacak?",
+   "title_tr": "Büyük Şirketlerin Devrilmesi Çin'den mi Başlayacak?",
+   "summary_tr": "Kaynak metin yetersiz: yalnızca kısa bir ön izleme var ve tam metin üyelere özel olabilir. Ön izlemeye göre yazı, platform dönüşümünün şirketler için zorunluluk hâline gelip gelmeyeceğini, Haier'in yarattığı rekabetin diğer şirketleri platformlaşmaya zorlayıp zorlamayacağını ve kurumsal çalışanların daha girişimci olmak zorunda kalacağı bir geleceği tartışıyor.",
+   "why_tr": "Platform odaklı organizasyon modellerine dair bir bakış sunabilir, ancak metin yetersiz olduğu için teknik bir çıkarım yapmak için tam yazıya bakmak gerekir.",
+   "published": "2026-11-25T04:55:39+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "35eb9c3a",
+  "a4d28e67",
+  "d67df7d2"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed"
+  ],
+  "candidates": {
+   "dotnet": 139,
+   "teknoloji": 24,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 151
+  },
+  "selected": 26,
+  "sources": {
+   ".NET Blog": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Air & Space Forces Magazine": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 15,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Defense News": {
+    "candidates": 9,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense Tech Daily": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 9,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "European Security & Defence": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 9,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 2,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Morning Dew": {
+    "candidates": 80,
+    "scored": 9,
+    "skipped_text": 0,
+    "published": 7,
+    "avg_score": 3.11
+   },
+   "Naval News": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Naval Today": {
+    "candidates": 11,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: visual-studio": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The GitHub Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "The War Zone": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "UAS Vision": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Visual Studio Blog": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
