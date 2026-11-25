@@ -32,9 +32,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
 
@@ -118,6 +117,23 @@ jobs:
         if: ${{ steps.guard.outputs.skip != 'true' }}
         with:
           path: site
+
+  # Yayın ayrı işte: deploy-pages, aynı işte yüklenen artifact'ı bazen hemen göremiyor
+  # ("No artifacts named github-pages were found"). Ayrı iş + bir yeniden deneme bunu aşar.
+  deploy:
+    needs: build
+    if: ${{ needs.build.outputs.skip != 'true' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
+    steps:
       - id: deployment
-        if: ${{ steps.guard.outputs.skip != 'true' }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Yeniden denemeden önce bekle
+        if: ${{ steps.deployment.outcome == 'failure' }}
+        run: sleep 30
+      - id: deployment_retry
+        if: ${{ steps.deployment.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
