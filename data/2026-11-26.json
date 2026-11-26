@@ -1,0 +1,682 @@
+{
+ "date": "2026-11-26",
+ "issue_no": 9,
+ "generated_at": "2026-11-26T04:56:44.989252+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "0e01e5db",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://opensec.in/blog/nfs2root-cve-2026-99362",
+   "title_orig": "Nfs2root: A 12-year-old pre-auth remote root in the Linux kernel's NFS server",
+   "title_tr": "Nfs2root: Linux çekirdeği NFS sunucusunda 12 yıllık kimlik doğrulamasız uzaktan root açığı",
+   "summary_tr": "CVE-2026-99362, Linux çekirdeğindeki nfsd'de kimlik doğrulama öncesi tetiklenebilen bir heap taşmasıdır. İstemci yanıt önbelleğini sıfır bayta indirip sunucuyu buna tam yanıt kopyalamaya zorluyor. Açık Linux 3.16'dan beri mevcut. Araştırmacılar bunu root kabuğuna çevirmiş. Düzeltme 6.12.117, 6.18.61, 7.3.2 ve 7.4-rc1 sürümlerinde yer alıyor.",
+   "why_tr": "2049 portunu açan dosya sunucuları ve NAS cihazları için çekirdek güncellemesi ve yeniden başlatma gerekiyor; saldırı geçerli NFS trafiği olduğundan ağ imzasıyla yakalanamıyor.",
+   "published": "2026-11-25T20:35:50+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "13cfd74a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "madskristensen.net",
+   "via": "Morning Dew",
+   "url": "https://www.madskristensen.net/blog/moving-visual-studio-extension-publishing-to-oidc/",
+   "title_orig": "Moving Visual Studio Extension Publishing to OIDC",
+   "title_tr": "Visual Studio eklenti yayınını OIDC'ye taşımak",
+   "summary_tr": "Yazar, Start Screen eklentisinin GitHub Actions ile Marketplace'e yayınını saklanan PAT yerine Trusted Publishing ve OIDC ile yapacak şekilde değiştirmiş. Marketplace, workflow kimliğini yayıncı hesabındaki politikayla doğrulayıp 15 dakika geçerli geçici bir kimlik bilgisi veriyor. Yazı politika ayarlarını, workflow'daki id-token izni gibi değişiklikleri ve ilk yayından sonra eski sırrı kaldırma adımını anlatıyor.",
+   "why_tr": "Uzun ömürlü bir yayın kimlik bilgisini saklama ve yenileme yükünü ortadan kaldıran küçük bir workflow değişikliği.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "344c05df",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "stackoverflow.blog",
+   "via": "Morning Dew",
+   "url": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/",
+   "title_orig": "Prompt Injection Fixes Need Regression Tests",
+   "title_tr": "Prompt injection düzeltmeleri için regresyon testleri şart",
+   "summary_tr": "Yazı, yamalanmış bir prompt injection açığının model yükseltmesi, prompt değişikliği veya yeni veri bağlayıcısıyla geri dönebileceğini savunuyor. Salesforce'tan bir mühendisin örneğinde, bir model sürümü güncellemesi önceki yamayı etkisiz bırakmış. Önerilen yaklaşım, kapatılan her saldırıyı bir test fixture'ına çevirip her değişiklikte çalıştırmak, model sürümünü sabitlemek ve ajanlar arası mesajlara sıfır güven uygulamak.",
+   "why_tr": "Ajan tabanlı sistemlerde güvenlik düzeltmelerinin kalıcı olduğunu, yıllık incelemeler yerine CI'da çalışan testlerle doğrulamayı gösteriyor.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "18c0a7be",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "dev.to",
+   "via": "Morning Dew",
+   "url": "https://dev.to/adrianstrugala/rewriting-avroconvert-for-net-10-what-was-slow-in-my-serializer-dgl",
+   "title_orig": "Rewriting AvroConvert for .NET 10: what was slow in my serializer",
+   "title_tr": "AvroConvert'i .NET 10 için yeniden yazmak: serileştiricide yavaşlığın kaynakları",
+   "summary_tr": "AvroConvert'in bakımcısı, yıllardır yapılan parça parça optimizasyonların yetmediğini, asıl sorunun her değerin object olarak kutulanması gibi yapısal nedenler olduğunu anlatıyor. Listelenen sorunlar arasında alan adına göre arama, her değerde şemanın yorumlanması, blokların O(n²) birleştirilmesi ve baytlar halinde G/Ç var. Yeni tasarımda tür ve şemaya bağlı her şey bir kez hesaplanıyor, çalışma anında Span<byte> üzerinde tipli kod çalışıyor. Metin yeniden yazımın sonuçlarına gelmeden kesiliyor.",
+   "why_tr": "Küçük optimizasyonların neden tavan yaptığını ve boxing gibi tasarım kaynaklı maliyetlerin nasıl bulunduğunu gösteren somut bir .NET performans vakası.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "fb78e105",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/sandscale/what-dlp-on-llm-prompts-catches-what-it-misses-and-what-to-layer-around-it-34o",
+   "title_orig": "What DLP on LLM prompts catches, what it misses, and what to layer around it",
+   "title_tr": "LLM prompt'larında DLP neyi yakalar, neyi kaçırır, çevresine ne eklenmeli",
+   "summary_tr": "Prompt ve araç çağrılarındaki DLP, ağırlıklı olarak desen eşleştirmeye dayanıyor ve tanınabilir kimlik bilgilerini sağlayıcıya ulaşmadan engelleyebiliyor. Kodlanmış veya bölünmüş sırları, biçimi olmayan parolaları, parafraz edilmiş hassas bilgiyi, sandbox içinden çıkan trafiği ve DNS gibi diğer kanalları göremiyor. Yazar DLP'yi emniyet kemeri olarak görüyor ve sırları ajanın erişimine hiç koymamayı, değeri düşük kimlik bilgileri vermeyi ve ağ yollarını kapatmayı öneriyor.",
+   "why_tr": "Ajan sistemlerinde DLP'ye fazla güvenmenin riskini ve hangi katmanların onu tamamlaması gerektiğini netleştiriyor.",
+   "published": "2026-11-26T04:45:20+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "a540294e",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "andrewlock.net",
+   "via": "Morning Dew",
+   "url": "https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/",
+   "title_orig": "Invariant culture string interpolation with [InterpolatedStringHandler]",
+   "title_tr": "[InterpolatedStringHandler] ile invariant culture string interpolation",
+   "summary_tr": "Yazı, string interpolation'ın varsayılan olarak geçerli kültürü kullandığını ve bunun log, telemetri veya biçimler arası dönüşümlerde sorun olabileceğini anlatıyor. Alternatif olarak Globalization Invariant Mode, string.Create() ve FormattableString.Invariant() ele alınıyor; sonuncusu fazladan nesne dizisi ayırıp değer türlerini kutuluyor. Önerilen çözüm, özel bir [InterpolatedStringHandler] ile tüm hedef framework'lerde çalışan ve ek ayırmayı azaltan bir yardımcı yazmak.",
+   "why_tr": "Birden çok framework'ü hedefleyen kütüphanelerde kültüre bağımlı biçimlendirme hatalarını tek bir API ile önlemeye yarıyor.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "354e324d",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "meziantou.net",
+   "via": "Morning Dew",
+   "url": "https://www.meziantou.net/following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm",
+   "title_orig": "Following a slow request across services with Aspire and an AI agent",
+   "title_tr": "Aspire ve bir AI ajanıyla yavaş isteği servisler arasında izlemek",
+   "summary_tr": "Serideki bu yazıda storefront, Redis ve catalog-api'den oluşan bir Aspire uygulamasındaki yavaş sepet isteği, ajan tarafından trace ve loglarla inceleniyor. Trace'ler, her Redis okumasının ardından katalog çağrısı ve yazma geldiğini, yani önbelleğin hiç yanıt vermediğini gösteriyor. Yazar ajanın hatalı satırı bulmasına rağmen açıklamasını biraz yanlış yaptığını belirtiyor. Metin sonuçlara varmadan kesiliyor.",
+   "why_tr": "Dağıtık trace verisinin AI ajanıyla nasıl analiz edildiğini ve ajan raporlarının neden ikinci kez kontrol edilmesi gerektiğini gösteriyor.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "b45d58e2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The GitHub Blog",
+   "via": "",
+   "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+   "title_orig": "How to choose the next safe step in application modernization",
+   "title_tr": "Uygulama modernizasyonunda bir sonraki güvenli adımı seçmek",
+   "summary_tr": "Yazar, framework seçmeden önce uygulamanın nelerinin hâlâ çalıştığını belirleyen kanıta dayalı bir yöntem öneriyor. Bu yöntem bir kanıt envanteri, bileşen bazlı karar ve süre sınırlı bir fizibilite denemesi içeriyor. Yöntem dört herkese açık uygulamada denenmiş. PiggyMetrics örneğinde bozuk bir test bağımlılığı, mimariyi yeniden tasarlamak yerine önce o bağımlılığı değiştirmeyi gerektirmiş. Süreç bir GitHub Copilot agent skill'ine de kodlanıyor.",
+   "why_tr": "Eski bir sistemi baştan yazma dürtüsüne karşı, önce davranışı kanıtla koruyan tekrarlanabilir bir yaklaşım sunuyor.",
+   "published": "2026-11-25T15:00:00+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    "AI"
+   ]
+  },
+  {
+   "id": "e5cb1844",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Trendyol Tech",
+   "via": "",
+   "url": "https://medium.com/trendyol-tech/from-elasticsearch-to-clickhouse-keeping-jaeger-while-cutting-what-traces-actually-cost-c8d931497a4f?source=rss----c659d22bee68---4",
+   "title_orig": "From Elasticsearch to ClickHouse: Keeping Jaeger While Cutting What Traces Actually Cost",
+   "title_tr": "Elasticsearch'ten ClickHouse'a: Jaeger'ı koruyup trace maliyetini düşürmek",
+   "summary_tr": "Trendyol, Jaeger arayüzünü koruyarak arka plandaki Elasticsearch'ü ClickHouse ile değiştirmiş; Jaeger'ın uzak depolama gRPC arayüzüne bir adaptör yazılmış. Giriş hattına tail sampling eklenerek yalnızca hatalı, yavaş ve kritik iş işlemi trace'leri saklanıyor, böylece yaklaşık %0,8 span diske ulaşıyor. Sıkıştırma ve örnekleme sayesinde saklama penceresi yaklaşık 6 saatten 48 saate çıkmış.",
+   "why_tr": "Yüksek hacimli dağıtık izleme verisinde depolama motorunu ve örnekleme stratejisini birlikte ele alan, üretimden gelen ölçekli bir mimari örneği.",
+   "published": "2026-11-25T07:38:30+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "f6991572",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db/",
+   "title_orig": "All or nothing: distributed transactions in Azure Cosmos DB",
+   "title_tr": "Hepsi ya da hiçbiri: Azure Cosmos DB'de dağıtık transaction'lar",
+   "summary_tr": "Azure Cosmos DB for NoSQL artık aynı hesap ve bölge içinde farklı partition key'ler, container'lar ve veritabanları arasında yazmaları tek atomik birim olarak işleyebiliyor. Özellik public preview aşamasında ve SLA'sı yok. Servis arka planda iki aşamalı commit koordine ediyor; örnek uygulama .NET SDK 3.64.0-preview.0 ile bir para transferini ve ledger kaydını atomik yazıyor.",
+   "why_tr": "Partition sınırlarını aşan işlemlerde saga ve telafi mantığını uygulama kodundan çıkarabilir, ancak preview olduğundan sınırlar değişebilir.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "4a70cd57",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/n8n-io/nod",
+   "title_orig": "n8n-io/nod",
+   "title_tr": "n8n-io/nod: Kendi bilgisayarı olan açık kaynaklı kişisel ajan",
+   "summary_tr": "Nod, n8n ekibinin geliştirdiği açık kaynaklı bir kişisel ajan. Kullanıcının makinesinde seçilen modelle çalışıp Gmail, Takvim, Slack, Notion ve web üzerinde fatura takibi ve görüşme hazırlığı gibi işleri yapıyor. Kullanıcı adına bir şey yapmadan önce onay istiyor. Araştırma önizlemesi aşamasında ve güvenlik kontrolü bir modelin yargısına dayanıyor.",
+   "why_tr": "Yerelde çalışan, onay mekanizmalı ve kendi model sağlayıcınızı kullandığınız bir ajan örneği olarak incelemeye değer; güvenlik kontrolünün model yargısına dayandığını unutmamak gerekir.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "cb78c13a",
+   "topic": "teknoloji",
+   "kind": "preview",
+   "score": 4,
+   "source": "SemiAnalysis",
+   "via": "",
+   "url": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+   "title_orig": "Evaluating Recent Model Releases on GDPx",
+   "title_tr": "Son model sürümlerinin GDPx üzerinde değerlendirmesi",
+   "summary_tr": "SemiAnalysis, 206 görevden oluşan zorlu GDPx kıyaslamasında OpenAI'ın 6.2 Astra modelini %19,3 ile birinci, Fable 5.2'yi %16,4 ile ikinci olarak sıraladı. Gemini 4 serisinin sosyal medyadaki beğenisine karşın bu seride Anthropic ve OpenAI'ın gerisinde kaldığı belirtiliyor; metin yarıda kesildiği için maliyet analizi eksik.",
+   "why_tr": "Model seçerken sosyal medya izlenimleri ile zor alanlardaki ölçülmüş performansın ayrışabileceğini gösteriyor, ancak sonuçlar tek bir kurumun kendi kıyaslamasına dayanıyor.",
+   "published": "2026-11-26T00:05:35+00:00",
+   "tags": []
+  },
+  {
+   "id": "491d76aa",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webtekno",
+   "via": "",
+   "url": "https://www.webtekno.com/elektrikli-otomobil-4-dakikada-sarj-yeni-batarya-grafit-h229454.html",
+   "title_orig": "Elektrikli Otomobilleri 4 Dakikada Şarj Edebilecek Yeni Batarya Teknolojisi Geliştirildi!",
+   "title_tr": "Elektrikli otomobilleri 4 dakikada şarj edebilecek yeni batarya malzemesi",
+   "summary_tr": "Rice Üniversitesi'ndeki araştırmacılar, petrol kokunu az miktarda nikel bileşiğiyle karıştırıp elektrik darbesiyle 0,2 saniyede sentetik grafit ürettiler. Bu grafit lityum iyonlarının daha hızlı hareket etmesini sağlıyor ve 1.000 şarj döngüsünden sonra kapasitesinin %80'ini koruyor. Geleneksel yönteme göre enerji tüketimi, sera gazı salımı ve maliyet %80'den fazla düşüyor, ancak teknoloji henüz laboratuvar aşamasında.",
+   "why_tr": "Hızlı şarj ve düşük maliyetli üretim vaadi batarya alanındaki gelişmeleri izleyenler için ilgi çekici, fakat seri üretime uygunluk henüz kanıtlanmadı.",
+   "published": "2026-11-25T14:51:54+00:00",
+   "tags": []
+  },
+  {
+   "id": "08c0e836",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/25/tidal-tamamen-yapay-zeka-uretimi-muzikleri-platformundan-kaldiriyor/",
+   "title_orig": "Tidal, tamamen yapay zeka üretimi müzikleri platformundan kaldırıyor",
+   "title_tr": "Tidal, tamamen yapay zeka üretimi müzikleri platformdan kaldırıyor",
+   "summary_tr": "Tidal, 9 Aralık'tan itibaren tamamen yapay zeka ile üretilmiş parçaları silmeye başlayacak ve yenilerini kabul etmeyecek. Yıl sonuna kadar yaklaşık 29 milyon parçanın kaldırılması bekleniyor. Şirkete göre son 90 günde yüklenen parçaların %43'ü tamamen yapay zeka üretimiydi ve bunların %96'sı hiç dinlenmedi. Yapay zekanın yalnızca yardımcı araç olarak kullanıldığı parçalar kabul edilmeye devam edecek.",
+   "why_tr": "Platformların yapay zeka içeriğine yaklaşımının etiketlemeden yasaklamaya kaydığını gösteriyor; içerik üreten veya dağıtan ekipler için politika riski doğuruyor.",
+   "published": "2026-11-25T09:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "2faa54b8",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/hafter-tsk-acil-tibbi-yardim-normallesme/",
+   "title_orig": "ÖZEL | Hafter’e Tıbbi Yardım: Ankara’yla Normalleşme Böyle Başladı",
+   "title_tr": "Hafter'in Ankara ziyareti ve Türkiye-Doğu Libya normalleşmesinin başlangıcı",
+   "summary_tr": "Libya Ulusal Ordusu Genel Komutanı Halife Hafter, Türkiye'ye ilk resmî ziyaretinde Cumhurbaşkanı Erdoğan'la görüştü. Yazar, 2019'daki Trablus taarruzu sırasında Hafter'in ani bir kalp rahatsızlığı geçirdiğini ve sahadaki Türk birliğinin ona acil tıbbi yardım sağladığını, normalleşmenin bu olayla başladığını öne sürüyor. Doğu Libya'daki Temsilciler Meclisi 20 Ekim 2026'da deniz yetki alanları mutabakatını oybirliğiyle onayladı. Erdoğan'ın 8-9 Aralık'taki zirve için Libya'ya gitmesi planlanıyor. Tıbbi yardım iddiası yazarın kendi aktarımına dayanıyor ve metinde başka bir kaynakla desteklenmiyor.",
+   "why_tr": "Doğrudan yazılım konusu değil. Savunma sanayii ve bölgesel güvenlik gelişmelerini izleyen bir mühendis için jeopolitik bağlam sağlıyor.",
+   "published": "2026-11-25T16:20:03+00:00",
+   "tags": []
+  },
+  {
+   "id": "4399296e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/11/25/pentagon-in-talks-with-general-motors-and-ford-to-make-military-drones/",
+   "title_orig": "Pentagon in Talks with General Motors and Ford to Make Military Drones",
+   "title_tr": "Pentagon, drone üretimi için General Motors ve Ford ile görüşüyor",
+   "summary_tr": "Wall Street Journal'a dayanan habere göre Pentagon, önümüzdeki yıllarda satın almayı planladığı milyonlarca drone için GM, Ford ve diğer üreticilerle görüşüyor. Anlaşmalarda otomotiv firmalarının aktüatör, motor, sensör ve lidar gibi parçaları drone şirketlerine tedarik etmesi öngörülüyor. Pentagon, drone pazarının yıllık 20-30 milyar dolara ulaşabileceğini tahmin ediyor. Otomotiv yöneticileri ise özellikle küçük ve tek kullanımlık dronelarda düşük kâr marjı nedeniyle temkinli. Reuters haberi doğrulayamadı.",
+   "why_tr": "Seri üretim kapasitesinin drone tedarik zincirinde darboğaz olduğunu ve donanım ölçeklemenin giderek üretim mühendisliği meselesine dönüştüğünü gösteriyor.",
+   "published": "2026-11-25T06:51:55+00:00",
+   "tags": []
+  },
+  {
+   "id": "26ddae6b",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Soldier Systems Daily",
+   "via": "",
+   "url": "https://soldiersystems.net/2026/11/25/diu-issues-new-prize-challenge-drone-dominance-extended-range-strike-gauntlet-ii/?utm_source=rss&utm_medium=rss&utm_campaign=diu-issues-new-prize-challenge-drone-dominance-extended-range-strike-gauntlet-ii",
+   "title_orig": "DIU Issues New Prize Challenge Drone Dominance: Extended Range Strike – Gauntlet II",
+   "title_tr": "DIU'dan düşük maliyetli uzun menzilli saldırı drone'ları için ödüllü yarışma: ERS Gauntlet II",
+   "summary_tr": "DIU, Drone Dominance girişimi kapsamında, karıştırılmış veya bağlantısı kesilmiş ortamlarda çalışabilen, ucuz ve uzun menzilli yüzeyden fırlatılan insansız hava sistemleri arıyor. Ana ölçüt, tam yüklü birim maliyetin görev başarı oranına bölünmesiyle bulunan cost-per-effect. Uzun menzilde 600+ deniz mili ve 250.000 doların altında uçuşa hazır maliyet, orta menzilde 20-600 deniz mili ve 130.000 doların altında maliyet isteniyor. Çözümler otonom hedef tespiti, GNSS'in engellendiği ortamda dayanıklı navigasyon ve ayda 100+ sistem üretim yolu göstermeli. Son başvuru tarihi 7 Aralık 2026.",
+   "why_tr": "Maliyet, otonomi ve EW dayanıklılığı gibi gereksinimler, sahada kullanılan gömülü ve otonom sistem tasarımında hangi ödünleşimlerin öne çıktığını gösteriyor.",
+   "published": "2026-11-25T22:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "d824e27d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/25/eu-drone-wall-december-deadline-leak-most-defenses-past-2030/",
+   "title_orig": "EU Drone Wall Due in December as Leak Puts Most Defenses Past 2030",
+   "title_tr": "AB 'drone duvarı' Aralık'ta başlıyor, ancak sızan rapora göre programların çoğu 2030 sonrasına kalıyor",
+   "summary_tr": "Avrupa Drone Savunma Girişimi'nin Aralık sonunda ilk kapasiteye, bir yıl sonra tam işletmeye ulaşması bekleniyor. Sızan bir Avrupa Savunma Ajansı raporuna göre üye ülkelerin karşı-drone programlarının yalnızca yaklaşık üçte biri on yılın sonuna kadar teslimat yapabilecek. Sorunlar arasında parçalı ulusal tedarik, sistemler arası uyumsuzluk, test ve üretim kapasitesi eksikliği ve drone'u kimin düşürebileceğine dair hukuki belirsizlik sayılıyor. Para sorunu değil. Yazar, asıl çözülmesi gerekenin hukuki ve veri paylaşımı sorunu olduğunu savunuyor.",
+   "why_tr": "Karşı-drone sistemlerinde darboğazın teknolojiden çok birlikte çalışabilirlik, veri paylaşımı ve yetki çerçevesi olduğunu gösteriyor. Bu sistemlerin entegrasyonunu tasarlayanlar için ilgili bir ders.",
+   "published": "2026-11-25T15:03:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "56e437ad",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/25/us-army-team-expected-ukraine-drones-beat-brigade-soceur-drone-crucible/",
+   "title_orig": "US Army Team Expected Ukraine's Drones to Beat an American Brigade",
+   "title_tr": "ABD Ordusu ekibi, Ukraynalı drone operatörlerinin Amerikan tugayını yeneceğini bekliyordu",
+   "summary_tr": "Combined Resolve tatbikatında Ukraynalı operatörleri koordine eden Andreasen, Modern War Institute'taki yazısında ABD tugayının ağır yenileceğini öngördüklerini anlatıyor. Aktardığı olaya göre Ukrayna dronelarının tugayın hareket halindeki araçlarını dakikalar içinde bulması ve tugayın simülasyonda elenmesi, standart elektronik harp ve karşı-drone sistemlerine rağmen gerçekleşti. Andreasen başarıyı uçaklardan çok sürekli keşif, uzmanlaşmış ekipler, birimler arası doğrudan iletişim ve Delta yazılımındaki ortak durum resmine bağlıyor. Metin ayrıca SOCEUR'un Drone Crucible yarışmasında birinciliği İngiliz Kraliyet Deniz Piyadeleri'nin aldığını belirtiyor. Görüşler yazarın kendisine ait, Ordu'nun resmî tutumu değil.",
+   "why_tr": "Drone savaşında belirleyici olanın donanım kadar süreçler, iletişim ve ortak durum farkındalığı yazılımı olduğunu savunan bir saha görüşü sunuyor.",
+   "published": "2026-11-25T12:42:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "09a9c163",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/11/poland-lays-keel-third-miecznik-frigate-huragan/",
+   "title_orig": "Poland Lays Keel for Third Miecznik Frigate, Signs CAMM-MR Missile Deal with UK",
+   "title_tr": "Polonya üçüncü Miecznik fırkateyninin omurgasını attı, İngiltere ile CAMM-MR füze anlaşması imzaladı",
+   "summary_tr": "PGZ Stocznia Wojenna, 24 Kasım 2026'da programın üçüncü ve son gemisi ORP Huragan'ın omurga atma törenini Gdynia'da yaptı. Gemi 2028'de denize indirilecek ve 2031 sonunda teslim edilecek. Aynı gün Polonya ile İngiltere, CAMM-MR orta menzilli hava savunma füzesinin ortak geliştirilmesi için hükümetlerarası bir program düzenlemesi imzaladı. Füzenin menzilinin 100 km'yi aşması bekleniyor. Füze, Miecznik fırkateynlerindeki Mk 41 dikey fırlatma sistemlerine ve Narew bataryalarına entegre edilecek.",
+   "why_tr": "Ortak füze geliştirme ve Mk 41 ile Narew gibi mevcut platformlara entegrasyon, savunma sistemlerinde arayüz ve uyumluluk tasarımının nasıl planlandığını gösteriyor.",
+   "published": "2026-11-25T09:06:43+00:00",
+   "tags": []
+  },
+  {
+   "id": "21185222",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/11/uk-awards-hii-142-million-contract-for-royal-navy-remus-620-uuvs/",
+   "title_orig": "UK Awards HII £142 Million Contract for Royal Navy REMUS 620 UUVs",
+   "title_tr": "Birleşik Krallık, Kraliyet Donanması'nın REMUS 620 insansız su altı araçları için HII'ye 142 milyon sterlinlik sözleşme verdi",
+   "summary_tr": "İngiltere Savunma Bakanlığı, Mine-Hunting Capability programı için REMUS 620 UUV'leri, Sea Launcher fırlatma ve kurtarma sistemlerini ve destek hizmetlerini kapsayan 142 milyon sterlinlik sözleşmeyi HII'ye verdi. Araçlar deniz mayınlarını bulup temizleyecek ve ana gemilerle birlikte çalışacak. Araçlar, Kraliyet Donanması'nın kullandığı SeeByte SeaTrack ve Neptune yazılımlarıyla entegre olacak. HII, sözleşmeyi 25 yıllık insansız sistem tarihinin en büyük uluslararası siparişi olarak niteliyor.",
+   "why_tr": "Mayın karşı tedbirlerinde insansız sistemlere geçişin sürdüğünü ve otonomi yazılımı ile mevcut komuta yazılımlarının entegrasyonunun satın alma kararlarında önemli olduğunu gösteriyor.",
+   "published": "2026-11-25T06:38:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "99a9622a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneLife",
+   "via": "",
+   "url": "https://dronelife.com/2026/11/25/army-drone-manufacturing-initiative/",
+   "title_orig": "Army Advances STAMPEDE Drone Manufacturing Initiative",
+   "title_tr": "ABD Ordusu STAMPEDE ile yerli drone üretim altyapısı kurmaya çalışıyor",
+   "summary_tr": "ABD Ordusu Contracting Command, yerli drone üretimini ve tedarik zincirini güçlendirmeyi hedefleyen STAMPEDE girişiminin ilerleyişini duyurdu. Komut, Mart 2027'deki Drone Dominance Gauntlet için 400 drone sistemi ve 20 yer kontrol sisteminin montajına ilişkin sözleşmeleri koordine ediyor. Model, Ordu'nun devlet işletmesindeki depo ve üretim tesislerini özel sektörün tasarım, yazılım ve ürün geliştirme birikimiyle birleştiriyor. Projede 10.000 uçağa kadar satın alma opsiyonu var, ancak bu kesin bir alım değil.",
+   "why_tr": "Satın almada performansın yanında üretim kapasitesi, standart bileşenler ve tedarik zinciri dayanıklılığının da değerlendirildiğini gösteriyor.",
+   "published": "2026-11-25T14:20:51+00:00",
+   "tags": []
+  },
+  {
+   "id": "0fa77fbc",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/25/how-good-is-ukraines-flamingo-missile-only-12-of-53-known-launches-strike-their-targets-osint-count-shows/",
+   "title_orig": "How good is Ukraine’s Flamingo missile? Only 12 of 53 known launches strike their targets, OSINT count shows",
+   "title_tr": "OSINT sayımına göre Ukrayna'nın Flamingo füzesinin bilinen 53 atışından yalnızca 12'si hedefi vurdu",
+   "summary_tr": "Dnipro Osint kanalı, kamuya yansıyan 53 Flamingo atışında 36 düşürülme, 5 ıskalama ve 12 isabet saydı. Kanal, bunun tüm atışlar için bir oran olarak okunmaması gerektiğini söylüyor. Uydu görüntülerine dayanan diğer OSINT bulguları sayımla kısmen örtüşüyor, kısmen ayrışıyor. Örneğin Skif-M tesisi sayıma dahil edilmiyor ve dahil edilse tablo 57 atışta 16 isabete çıkıyor. Resmî açıklamalar atış sayısı vermediği için tüm isabet oranları açık kaynaklarda görünenlere dayanıyor.",
+   "why_tr": "Eksik ve seçilmiş veriden hesaplanan başarı oranlarının sınırlarını gösteren iyi bir örnek. Silah performansı iddialarını okurken kaynak ve yöntem sorgulanmalı.",
+   "published": "2026-11-25T13:14:02+00:00",
+   "tags": []
+  },
+  {
+   "id": "ee1e2b92",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/25/russia-outbuys-ukraine-chinese-drone-fiber-prices-sixfold/",
+   "title_orig": "Russia Outbuys Ukraine For Chinese Drone Fiber As Prices Jump Sixfold",
+   "title_tr": "Rusya, Çin'den drone fiberi alımında Ukrayna'yı geride bırakıyor, fiyatlar altı kat arttı",
+   "summary_tr": "Financial Times'a göre karıştırılamayan fiber optik FPV dronelarda kullanılan yüksek kaliteli fiber, bahardaki yaklaşık 4 dolardan kilometre başına yaklaşık 30 dolara çıktı. Bir tüccara göre Rusya, merkezi ve büyük hacimli alımlarla yarışı önde götürüyor. Ukrayna'nın alımları ise yüzlerce şirket ve aracı arasında bölünmüş durumda. Fiyat artışı nedeniyle bazı Ukraynalı üreticiler, yaklaşık 300 dolarlık Starlink terminalleriyle çalışan kablosuz dronelara kayıyor. Yazar, ortak alım yapılmasını savunuyor ve Starlink'e geçişin tek bir şirkete bağımlılık yarattığına dikkat çekiyor.",
+   "why_tr": "Bileşen tedarikinin tasarım kararlarını doğrudan değiştirdiğini ve bir bağımlılığı bir başkasıyla takas etmenin riskini gösteriyor.",
+   "published": "2026-11-25T14:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "97013306",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/microsoft-ceosuna-gore-yapay-zeka-yarisinda-kazananlari-iste-bu-faktor-belirleyecek",
+   "title_orig": "Microsoft CEO’suna Göre Yapay Zekâ Yarışında Kazananları İşte Bu Faktör Belirleyecek",
+   "title_tr": "Microsoft CEO'su Nadella: Yapay Zekâ Yarışının Kazananlarını Belirleyecek Faktör",
+   "summary_tr": "Satya Nadella, Davos'taki Dünya Ekonomik Forumu'nda yapay zekâ yarışında kimin kazanacağını öngörmeye yarayan temel göstergeyi açıkladı. Kaynak metin yetersiz: yalnızca kısa bir ön izleme var ve bu göstergenin ne olduğu belirtilmiyor.",
+   "why_tr": "Ayrıntılar metinde olmadığı için mühendislik açısından somut bir çıkarım yapılamıyor; yalnızca sektör liderlerinin yapay zekâ rekabetine bakışını izlemek isteyenler için bir işaret niteliğinde.",
+   "published": "2026-11-26T04:56:27+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "0e01e5db",
+  "13cfd74a",
+  "344c05df"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 138,
+   "teknoloji": 26,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 143
+  },
+  "selected": 25,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Breaking Defense": {
+    "candidates": 14,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense Tech Daily": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.5
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "European Security & Defence": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Hardware Plus": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Küme Vakfı": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 3,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Morning Dew": {
+    "candidates": 80,
+    "scored": 13,
+    "skipped_text": 0,
+    "published": 6,
+    "avg_score": 3.15
+   },
+   "Naval News": {
+    "candidates": 10,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.25
+   },
+   "SavunmaSanayiST": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "SemiAnalysis": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "The Economist: Science and technology": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "The GitHub Blog": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Visual Studio Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.33
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
