@@ -1,0 +1,606 @@
+{
+ "date": "2026-11-27",
+ "issue_no": 10,
+ "generated_at": "2026-11-27T04:56:12.494459+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "44f76c8b",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "claude.com",
+   "via": "Morning Dew",
+   "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+   "title_orig": "MCP servers can now ship skills, run tasks, and more with Claude",
+   "title_tr": "MCP sunucuları artık Claude ile skill gönderebiliyor, görev çalıştırabiliyor",
+   "summary_tr": "Claude'da Skills over MCP herkese açık beta oldu; MCP sunucuları araçlarının yanında skill de yayınlayabiliyor ve Claude bunları yalnızca gerektiğinde yüklüyor. Tasks ve Elicitation genel kullanıma açıldı. Tasks uzun süren işleri arka planda çalıştırıyor, Elicitation ise işlem sırasında kullanıcıdan form veya bağlantı üzerinden girdi alıyor. File Uploads uzantısı yakında geliyor ve PDF, tablo ile görselleri bağlam penceresinden geçirmeden sunucuya iletecek. Bu özellikler açık MCP spesifikasyonunun parçası olduğundan uyumlu her istemcide çalışabiliyor.",
+   "why_tr": "MCP sunucusu geliştiriyorsanız araçlarla birlikte rehberlik (skill) göndermenin, uzun işleri devretmenin ve kullanıcıdan onay almanın standart yollarını sunuyor.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ed359165",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "andrewconnell.com",
+   "via": "Morning Dew",
+   "url": "https://www.andrewconnell.com/articles/debug-agent-instructions-smells-tiebreakers-evals/",
+   "title_orig": "Treat agent instructions like code: smells, tiebreakers, and evals",
+   "title_tr": "Agent talimatlarına kod gibi davranın: koku analizi, öncelik kuralları ve eval'ler",
+   "summary_tr": "Yazar, agent talimatlarının deterministik olmayan bir ortamda çalışan ama nadiren gözden geçirilen kod olduğunu savunuyor. Hata ayıklamak için önce üç kez çalıştırıp sonucu tutarlı yanlış, tutarsız yanlış veya sadece beğenilmeyen olarak sınıflandırmayı öneriyor. Ardından agent'a nedenini sormayı, çakışan direktifler arasında hangisinin geçerli olduğunu yazmayı ve başka bir modelden yardım almayı anlatıyor. Kaynak metin kesik olduğundan eval'lerle ilgili bölüm yetersiz.",
+   "why_tr": "Agent davranışındaki tutarsızlıkları tahmin yerine sistematik bir yöntemle ayıklamak için pratik bir çerçeve veriyor.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "56f631e4",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "ByteByteGo",
+   "via": "",
+   "url": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
+   "title_orig": "The Life of a Database Row: What Really Happens Behind the Scenes",
+   "title_tr": "Bir veritabanı satırının hayatı: perde arkasında neler oluyor",
+   "summary_tr": "INSERT, UPDATE veya DELETE gibi basit görünen işlemler veritabanı içinde bellek, işlem günlükleri, indeksler, eski satır sürümleri ve arka plan temizliğini içerebiliyor. Commit edilmiş bir satırın veri sayfası henüz diske ulaşmamış olabiliyor, silinen bir satır da depolamada yer tutmaya devam edebiliyor. Kaynak metin yalnızca giriş bölümünü içerdiği için ayrıntılar yetersiz.",
+   "why_tr": "Veritabanı davranışını (dayanıklılık, yer kullanımı, eşzamanlılık) anlamak için temel bir zihinsel model sunuyor.",
+   "published": "2026-11-26T16:30:34+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "cd67488f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "c-sharpcorner.com",
+   "via": "Morning Dew",
+   "url": "https://www.c-sharpcorner.com/article/comparing-sql-server-snapshot-isolation-with-read-committed-snapshot",
+   "title_orig": "Comparing SQL Server Snapshot Isolation With Read Committed Snapshot",
+   "title_tr": "SQL Server'da Snapshot Isolation ile Read Committed Snapshot karşılaştırması",
+   "summary_tr": "Makale, okuma işlemlerinin yazmaları beklemesinden kaynaklanan engellemeyi NOLOCK yerine satır sürümleme ile çözmeyi anlatıyor. RCSI her ifade için tutarlı bir görünüm sağlarken, Snapshot Isolation tüm transaction boyunca aynı görünümü korur. RCSI veritabanı düzeyinde açılınca READ COMMITTED kullanan sorgular sorgu değiştirmeden sürümlemeyi kullanır; sürümler tempdb'de veya ADR açıksa kullanıcı veritabanında tutulur.",
+   "why_tr": "Eşzamanlılık sorunlarını NOLOCK'un yol açtığı dirty read riskine girmeden çözmek ve doğru izolasyon seviyesini seçmek için gerekli.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "f2359b1f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "giorgi.dev",
+   "via": "Morning Dew",
+   "url": "https://www.giorgi.dev/database/duckdb-net-1-5-6-1-function-performance/",
+   "title_orig": "DuckDB.NET 1.5.6.1: Scalar Functions Up to 7.7× Faster",
+   "title_tr": "DuckDB.NET 1.5.6.1: skaler fonksiyonlar 7,7 kata kadar hızlandı",
+   "summary_tr": "DuckDB.NET 1.5.6.1, C# ile yazılan skaler fonksiyonları 1.5.6'ya göre 5 ila 7,7 kat, tablo fonksiyonlarını ise 2,5 ila 5,9 kat hızlı çalıştırıyor. Kazanç, arayüz üzerinden çağrılan generic sanal metotların yerine doğrudan çağrılan, inline edilebilen sınıf tabanlı döngülerden ve nullable değerlerin boxing yapılmadan yazılmasından geliyor. Ölçümler aynı DuckDB 1.5.6 motoru üzerinde BenchmarkDotNet ve .NET 10 ile yapıldığından fark yalnızca .NET kodundan kaynaklanıyor.",
+   "why_tr": "Generic sanal çağrı, boxing ve JIT inline davranışının .NET'te sıcak döngülerde ne kadar etkili olduğunu somut ölçümlerle gösteriyor.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "b415d832",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/how-simple-can-event-sourcing-be-e7d4c6d6b82e?source=rss----5517fd7b58a6---4",
+   "title_orig": "How Simple Can Event Sourcing Be?",
+   "title_tr": "Event Sourcing ne kadar basit olabilir?",
+   "summary_tr": "Yazar, aggregate kullanmayan Event Sourcing yaklaşımının daha da basit bir biçimini bir topluluk tartışmasında gördüğünü ve bunu bir milyon olaya kadar ölçtüğünü söylüyor. Komut, ihtiyaç duyduğu olayları sorguyla okuyor ve sonuç yazma anında hâlâ geçerliyse yeni olay ekliyor; DCB ise buna etiketler ekliyor. Kaynak metin yetersiz olduğundan önerilen yeni yaklaşım ve ölçüm sonuçları belli değil.",
+   "why_tr": "Aggregate'siz Event Sourcing ve koşullu ekleme tasarımlarını değerlendiren mühendisler için bir bakış açısı sunuyor.",
+   "published": "2026-11-25T16:40:10+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "37ce29d7",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "blog.modelcontextprotocol.io",
+   "via": "Morning Dew",
+   "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+   "title_orig": "Two Years of MCP Builders",
+   "title_tr": "MCP'nin iki yılı: geliştiriciler ve topluluk",
+   "summary_tr": "Model Context Protocol iki yaşına girdi; proje 25 Kasım'da Anthropic tarafından açık kaynak yapıldı ve o günden beri 2.500'den fazla katkıda bulunan oldu. Yazı, Temmuz 2025'te resmileşen yönetişimi, Linux Foundation altındaki Agentic AI Foundation'a katılımı ve SDK indirmelerinin 5 milyarı geçtiğini anlatıyor. Müzik, 3D, robotik, bilimsel araştırma ve günlük geliştirme iş akışlarından topluluk projeleri örnek veriliyor.",
+   "why_tr": "MCP ekosisteminin olgunluğunu ve nerelerde kullanıldığını görmek, protokole yatırım yapıp yapmamaya karar verirken işe yarıyor.",
+   "published": "2026-11-25T11:34:09+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "404dff4b",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/dream-num/univer",
+   "title_orig": "dream-num/univer",
+   "title_tr": "dream-num/univer: uygulamanıza gömülebilen açık kaynak Office SDK",
+   "summary_tr": "Univer, kendi ürününüzün içine Office uygulamaları (elektronik tablo, belge vb.) gömmek için geliştirilmiş bir SDK; düzenleme, hesaplama, iş birliği ve dosya işleme sunuyor. Depo, Apache-2.0 lisanslı Web SDK çekirdeğini, formül ve render motorlarını, Facade API'leri ile Sheets ve Docs özelliklerini içeriyor; ticari eklentiler ve Server SDK ayrı lisanslanıyor. Özellikler plugin ve preset yapısıyla bileşenlere ayrılıyor ve workbook JSON snapshot olarak kaydedilip geri yüklenebiliyor.",
+   "why_tr": "Uygulamaya tablo veya belge düzenleme özelliği eklemeyi düşünen ekipler için açık kaynak ile ticari kapsamı ayırt etmeyi kolaylaştırıyor.",
+   "published": null,
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "77f0f4a7",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/26/fcc-spacex-in-uzayda-yapay-zeka-veri-merkezleri-kurma-planini-onayladi/",
+   "title_orig": "FCC, SpaceX'in uzayda yapay zeka veri merkezleri kurma planını onayladı",
+   "title_tr": "FCC, SpaceX'in uzayda yapay zeka veri merkezi planına koşullu onay verdi",
+   "summary_tr": "ABD Federal İletişim Komisyonu, SpaceX'in Starmind adlı uydu takımıyla uzayda veri merkezi altyapısı kurmasına, 1 milyona kadar uyduyu kapsayan koşullu bir onay verdi. Uydular 500 ile 1.002 kilometre arasındaki irtifalara yerleştirilecek, lazerle birbirine ve Starlink dahil diğer uydulara bağlanacak. İlk operasyonel uydu için yedi yıl, tüm takımyıldız için 14 yıl süre tanındı. Maliyet, soğutma, finansman ve uzay çöpü gibi engeller sürüyor; Amazon, Viasat ve Amerikan Astronomi Derneği karara itiraz etmişti.",
+   "why_tr": "Karar, uzay tabanlı hesaplama fikrinin önündeki düzenleyici engellerden birini kaldırsa da teknik ve ekonomik belirsizlikler büyük olduğu için kısa vadeli bir altyapı seçeneği sayılmamalı.",
+   "published": "2026-11-26T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "4326a0dc",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Hardware Plus",
+   "via": "",
+   "url": "https://hwp.com.tr/rtx-50-serisini-bulmak-zorlasabilir-335401",
+   "title_orig": "Nvidia ekran kartlarında stok krizi büyüyor: RTX 50 serisini bulmak zorlaşabilir",
+   "title_tr": "Nvidia'nın oyuncu GPU arzını azaltacağı iddiası: RTX 50 stokları risk altında",
+   "summary_tr": "Board Channels'ın paylaştığı bilgilere göre Nvidia, Kasım 2026 ile Ocak 2027 arasındaki çeyrekte oyun odaklı GPU arzını yüzde 20 ila 30 azaltacak; iddialar öncelikle Çin pazarını kapsıyor ve diğer bölgeler belirsiz. Yapay zeka hızlandırıcılarına yönelik yoğun talep, B300 ve GB300 teslimat sürelerini uzatırken üreticilerin fiyat artışlarına gittiği de öne sürülüyor. Commercial Times'a dayanan habere göre Rubin mimarili RTX 60 serisinin seri üretimi de ertelenebilir; ancak bunlar resmi olarak doğrulanmış değil. Metin, RTX 60 için Nvidia'nın resmi bir açıklaması olup olmadığı kısmında yarıda kesildiğinden kaynak metin bu noktada yetersiz.",
+   "why_tr": "Donanım alımı veya GPU tabanlı geliştirme ortamı planlayan mühendisler için tedarik ve fiyat riskine işaret ediyor, ancak veriler söylenti niteliğinde olduğundan temkinli okunmalı.",
+   "published": "2026-11-26T16:36:09+00:00",
+   "tags": []
+  },
+  {
+   "id": "fa445f43",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/11/26/openclaw-yapay-zeka-ajanlarinin-gercek-gorevlerdeki-performansini-olcen-shellbenchi-tanitti/",
+   "title_orig": "OpenClaw, yapay zeka ajanlarının gerçek görevlerdeki performansını ölçen ShellBench'i tanıttı",
+   "title_tr": "OpenClaw, yapay zeka ajanları için ShellBench performans testini tanıttı",
+   "summary_tr": "ShellBench, 10 milyondan fazla anonimleştirilmiş kullanıcı talebinden türetilen 100 gerçekçi göreve dayanıyor ve ajanları doğruluğun yanı sıra eksiksizlik ve güvenlik açısından da ölçüyor. 12 model, beş ajan altyapısı üzerinde 53 bin 100 kez test edildi; en yüksek başarı yüzde 62,5 ile GPT-6 Astra'da görüldü ve en iyi modeller bile görevlerin yaklaşık yüzde 40'ında tüm gereklilikleri karşılayamadı. Denemelerin yüzde 15,7'sinde en az bir güvenlik ölçütü karşılanmadı, sonuçlarda model seçimi ajan altyapısından daha belirleyici çıktı. Sınırlamalar arasında testlerin 90'ında başka bir yapay zeka modelinin değerlendirme yapması ve 100 görevin yalnızca 20'sinin kamuya açık olması var.",
+   "why_tr": "Ajan tabanlı sistemler geliştiren mühendisler için doğru yanıtın tek başına yetmediğini, tutarlılık, kaynak gösterme ve güvenlik kontrollerinin de ayrıca ölçülmesi gerektiğini gösteriyor.",
+   "published": "2026-11-26T14:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "fe4a2c21",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/26/from-laser-to-f-16-cannon-ukraine-shows-six-ways-to-down-russias-jet-drones-in-13-days-but-in-october-a-third-got-through/",
+   "title_orig": "From laser to F-16 cannon: Ukraine shows six ways to down Russia’s jet drones in 13 days. But in October, a third got through",
+   "title_tr": "Ukrayna, Rusya'nın jet motorlu Geran dronlarını 13 günde altı farklı yöntemle düşürdü",
+   "summary_tr": "Ukrayna, 13 gün içinde jet motorlu Geran dronlarına karşı omuz füzesi, savaş uçağı füzesi, uçak topu, yer robotu, önleyici dron ve lazer olmak üzere altı yöntem gösterdi veya iddia etti. Ekim ayında hava savunması jet motorlu Geranların %66'sını, daha yavaş olanların ise %89'unu engelledi; yani üçte biri hedefe ulaştı. Her yöntem için tek bir düşürme bildirildiğinden, bunların açığı kapatıp kapatamayacağı bu verilerle anlaşılamıyor.",
+   "why_tr": "Ucuz ve hızlı saldırı dronlarına karşı hangi savunma katmanlarının denendiğini ve gerçek engelleme oranlarındaki farkı gösteriyor.",
+   "published": "2026-11-26T13:52:34+00:00",
+   "tags": []
+  },
+  {
+   "id": "3f0c78f8",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/11/26/nvidia-modules-turn-up-via-china-in-russian-ai-powered-drones-and-missiles/",
+   "title_orig": "NVIDIA Modules Turn Up via China in Russian AI-Powered Drones and Missiles",
+   "title_tr": "Rus silahlarında Çin üzerinden gelen NVIDIA Jetson Orin modülleri bulundu",
+   "summary_tr": "Ukraynalı uzmanların analizine göre Molniya ve V2U dronlarında, Shahed-136 varyantında ve S-71M füzesinde sivil kullanım için tasarlanmış NVIDIA Jetson Orin modülleri kullanılıyor. Zaporijya'daki bir saldırıda Molniya'nın, operatör onayı olmadan son anda hedef nesneyi kendisinin seçtiği belirtiliyor. NVIDIA bu modüllerin Rusya'ya satılmadığını söylüyor; modüllerin nasıl ulaştığı bilinmiyor.",
+   "why_tr": "Kolay bulunan sivil yapay zekâ donanımının otonom silahlara dönüşebildiğini ve bileşen tedarik zincirini denetlemenin zorluğunu gösteriyor.",
+   "published": "2026-11-26T06:45:24+00:00",
+   "tags": []
+  },
+  {
+   "id": "41c6674d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/",
+   "title_orig": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
+   "title_tr": "Endonezya Donanması 58 knot hızlı, füze taşıyabilen KSR X33 USV'yi teslim aldı",
+   "summary_tr": "PT Lundin Industry Invest (North Sea Boats), 25 Kasım'da 20 metrelik karbon fiber KSR X33'ü Endonezya Donanması'na teslim etti. Araç insanlı veya insansız çalışabiliyor, deneme seyrinde 58 knota ulaştı ve iki uzun menzilli gemisavar füzesi taşıyacak şekilde yapılandırıldı. Üç ek araç sipariş edilmiş durumda; bunlarda insansız işlevler için Aselsan sistemleri kullanılacak.",
+   "why_tr": "Donanmalarda insansız yüzey araçlarının resmî olarak gemi sınıfına alınmaya başladığını ve otonomi yazılımı tedarikçisinin seri üretimde değişebildiğini gösteriyor.",
+   "published": "2026-11-26T00:29:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "9d11e91d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/27/ukraine-flew-a-flamingo-cruise-missile-into-the-kerch-bridge-like-an-fpv-drone-watching-through-its-camera-to-the-last-seconds/",
+   "title_orig": "Ukraine flew a Flamingo cruise missile into the Kerch Bridge like an FPV drone, watching through its camera to the last seconds",
+   "title_tr": "Ukrayna, Flamingo füzesini Kerç Köprüsü'ne FPV dron gibi kamera görüntüsüyle yönlendirdi",
+   "summary_tr": "ISW ve bir havacılık uzmanının değerlendirmesine göre Ukrayna, 17 Kasım'da en az bir Flamingo füzesini canlı kamera görüntüsü üzerinden köprüye yönlendirdi. Sinyal, sinyal tekrarlayıcılı bir dron ağı üzerinden cepheden 250 km'den fazla uzağa taşındı. Sistemin ayrıntıları açıklanmadı ve bu yöntemin menzili, aktarım zincirinin ulaştığı mesafeyle sınırlı kalacak.",
+   "why_tr": "Önceden ayarlanan koordinata giden bir füzeye insan kontrolü eklemenin hassasiyeti nasıl artırdığını ve haberleşme altyapısına bağımlılığı gösteriyor.",
+   "published": "2026-11-26T22:28:31+00:00",
+   "tags": []
+  },
+  {
+   "id": "7402a2a8",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/11/26/av-gets-405m-order-for-locust-x3-laser-defence-systems-from-middle-east-2/",
+   "title_orig": "AV Gets $405M Order for LOCUST X3 Laser Defence Systems from Middle-East",
+   "title_tr": "AeroVironment, Orta Doğu'dan 405 milyon dolarlık LOCUST X3 lazer siparişi aldı",
+   "summary_tr": "AeroVironment, Orta Doğu'daki bir müşteriden LOCUST X3 yüksek enerjili lazer sistemleri için 405 milyon dolarlık doğrudan ticari satış siparişi aldığını duyurdu. Sistem Grup 1-3 insansız hava araçlarına karşı tasarlandı ve radar ile diğer kinetik sistemlerle birlikte katmanlı savunmada kullanılacak. Şirket ayrıca ülke içinde bakım ve destek deposu kurmayı planlıyor.",
+   "why_tr": "Lazerle drone savunmasının pilot aşamadan büyük ölçekli siparişlere geçtiğini ve maliyet-etkinlik argümanının alıcı bulduğunu gösteriyor.",
+   "published": "2026-11-26T06:35:59+00:00",
+   "tags": []
+  },
+  {
+   "id": "98744cba",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-and-israel-evaluate-about-20-counter-drone-systems-in-joint-black-sands-trials/",
+   "title_orig": "U.S. and Israel evaluate about 20 counter-drone systems in joint Black Sands trials",
+   "title_tr": "ABD ve İsrail, Black Sands denemelerinde yaklaşık 20 dron karşıtı sistemi değerlendirdi",
+   "summary_tr": "İsrail'de yapılan ilk Black Sands denemelerinde iki ülke, yaklaşık 20 dron savunma sistemini farklı İHA türlerine karşı sahada kullanacak personelle birlikte test etti. Denemeleri İsrail Savunma Bakanlığı'nın Ar-Ge Müdürlüğü, ABD'den CENTCOM ve SOCCENT dahil birkaç kurumla yürüttü. Metnin geri kalanı ilgisiz kısa savunma haberlerinden oluşuyor.",
+   "why_tr": "Müttefiklerin dron karşıtı çözümleri ortak ve operasyonel senaryolarla değerlendirmesi, bu alanda standartlaşma ve ortak tedarik yönünü gösteriyor.",
+   "published": "2026-11-26T16:13:13+00:00",
+   "tags": []
+  },
+  {
+   "id": "0c0472c1",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports",
+   "title_orig": "Drone Threats Prompt RAF To Install Netting At Bases To Protect Aircraft: Reports",
+   "title_tr": "RAF, uçakları korumak için üslerde dron karşıtı ağ kuruyor",
+   "summary_tr": "The Times ve Sky News'e dayanan haberlere göre RAF, hangara veya sığınağa alınamayan uçaklar için Kevlar dron karşıtı ağlar kuruyor. Gelişme, İran'dan gelen tehditler ve Avrupa'da havaalanları üzerindeki dron ihlalleri sonrasında geldi. İngiltere Savunma Bakanlığı, üs güvenliği için ek 470 milyon sterlin yatırım yapıldığını belirtti; kaynak metin sonda yarım kalıyor.",
+   "why_tr": "Pahalı karşı önlemler yerine pasif korumanın, özellikle hangarı yetmeyen büyük uçaklar için pratik bir savunma katmanı olarak öne çıktığını gösteriyor.",
+   "published": "2026-11-25T20:47:03+00:00",
+   "tags": []
+  },
+  {
+   "id": "e476808e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/11/25/germany-provides-37-m-for-taf-industries-and-wingcopter-drone-production-in-germany/",
+   "title_orig": "Germany Provides $37 M for TAF Industries and Wingcopter Drone Production in Germany",
+   "title_tr": "Almanya, BABKA keşif dronunun Almanya'da üretimi için yaklaşık 34 milyon euro verecek",
+   "summary_tr": "Savunma Bakanı Pistorius, Ukrayna'ya özel BABKA keşif dronunun Almanya'da üretilmesi için yaklaşık 34 milyon euro ayrılacağını açıkladı. Üretim, Ukraynalı TAF Industries ile Wingcopter'ın ortaklığıyla yapılacak. BABKA 3 kg ağırlığında olup 3 saat uçuş süresi ve 50 km taktik menzile sahip.",
+   "why_tr": "Cephede kanıtlanmış Ukrayna dron tasarımlarının Avrupa'da endüstriyel ölçekte üretilmesine yönelik bir modeli gösteriyor.",
+   "published": "2026-11-25T06:15:42+00:00",
+   "tags": []
+  },
+  {
+   "id": "fde13e0a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/26/ten-eu-countries-drone-strategy-20-percent-u-space-council/",
+   "title_orig": "Ten EU States Say Drone Strategy Is 20% Done And No U-Space Exists",
+   "title_tr": "On AB ülkesi: Drone Stratejisi yüzde 20 tamamlandı, hâlâ U-space yok",
+   "summary_tr": "Hollanda'nın başını çektiği on AB ülkesi, Drone Strategy 2.0'ın amiral gemisi eylemlerinin yaklaşık %20'sinin tamamlandığını ve hiçbir U-space'in hayata geçmediğini belirten ortak bir belgeyi 30 Kasım'daki Ulaştırma Konseyi'ne sunuyor. Belge, 1 Şubat 2027'ye kadar ortak bir uygulama ekibi kurulmasını ve özel kategori kurallarının sadeleştirilmesine yönelik önerileri istiyor. Konu oylanmayacak, yalnızca gündemde sunulacak.",
+   "why_tr": "AB'de sivil dron operasyonları ve BVLOS uçuşlar yapan ekipler için düzenleme takvimindeki belirsizliği ve olası kural değişikliklerini gösteriyor.",
+   "published": "2026-11-26T15:28:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "6d4be5b1",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/26/drone-inspects-power-poles-no-coordinates-map-yolov8-rtk/",
+   "title_orig": "Drone Finds and Inspects Power Poles With No Coordinates or Map",
+   "title_tr": "Dron, koordinat veya harita olmadan güç direklerini bulup denetliyor",
+   "summary_tr": "Japonya ve Çin'den iki araştırmacı, kulelerin konumu veya yapısı verilmeden üç enerjili dağıtım direğini otomatik denetleyen bir quadcopter geliştirdi. Sistem, kameradan ve RTK konumundan direk yüksekliğini ve mesafesini tahmin ediyor; budanmış bir YOLOv8s modeliyle beş parçayı onboard bilgisayarda saniyede 56 kare hızıyla tespit ediyor. Yöntem büyük yüksek gerilim kuleleri için uygun değil ve keskin dönüşlü hatları işleyemiyor.",
+   "why_tr": "Önceden hazırlanmış kule veritabanı gerektirmeyen, hafif ve kenarda çalışan bir algılama yaklaşımının altyapı denetiminde nasıl kullanılabileceğini gösteriyor.",
+   "published": "2026-11-26T15:40:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "3e1da681",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 4,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/sirketler-insanlari-botlarla-degistirdi-simdi-o-calisanlari-geri-almanin-bedeli-agir-olacak",
+   "title_orig": "Şirketler İnsanları Botlarla Değiştirdi. Şimdi O Çalışanları Geri Almanın Bedeli Ağır Olacak",
+   "title_tr": "Şirketler Otomasyon Nedeniyle Çıkardıkları Çalışanları Geri Çağırıyor, Ancak Maliyet Yüksek",
+   "summary_tr": "Yeni bir araştırmaya göre şirketler, otomasyon gerekçesiyle işten çıkardıkları çalışanları geri çağırmaya başladı. Eski çalışanlar dönmek için daha yüksek ücret, iş güvencesi ve daha şeffaf bir çalışma düzeni talep ediyor; kaynak metin yetersiz olduğundan araştırmanın ayrıntıları belli değil.",
+   "why_tr": "Otomasyonla insan emeğini değiştirme kararlarının gizli maliyetleri olabileceğini hatırlatıyor, ancak yalnızca kısa bir ön izlemeye dayandığı için temkinli okunmalı.",
+   "published": "2026-11-27T04:55:59+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "44f76c8b",
+  "77f0f4a7",
+  "4326a0dc"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 132,
+   "teknoloji": 26,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 117
+  },
+  "selected": 22,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense Tech Daily": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "European Security & Defence": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Morning Dew": {
+    "candidates": 79,
+    "scored": 8,
+    "skipped_text": 3,
+    "published": 5,
+    "avg_score": 3.12
+   },
+   "Naval News": {
+    "candidates": 9,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "The GitHub Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The War Zone": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 7,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
