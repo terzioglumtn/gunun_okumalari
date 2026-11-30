@@ -1,0 +1,463 @@
+{
+ "date": "2026-11-30",
+ "issue_no": 13,
+ "generated_at": "2026-11-30T04:56:36.450997+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "00d9fb80",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "title_orig": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "title_tr": "Nvidia çiplerinin Çin'e kaçırılmasına ilişkin dört federal dava: 974 milyon dolarlık sevkiyat",
+   "summary_tr": "Kasım 2025'ten bu yana açılan dört federal davada savcılar on bir kişiyi suçladı ve yaklaşık 974 milyon dolarlık çip ile sunucunun yönlendirildiğini belirtti. Davalardaki yöntem ortak: paravan şirket donanımı alıyor, sahte evraklarla gerçek alıcı gizleniyor, ürünler Güneydoğu Asya'daki bir limandan geçip Çin'e ulaşıyor. Metin aynı zamanda ABD'nin Çin'e H200 satışına ilişkin değişen politikasına ve yaptırım kaynaklarının yetersizliği tartışmasına değiniyor. Metin sonda kesildiği için tavsiyelerin tamamı görünmüyor.",
+   "why_tr": "Nvidia donanımı satın alan ya da yeniden satan şirketler için ara satıcı ve dağıtımcı denetiminin hukuki bir zorunluluk olduğunu gösteriyor.",
+   "published": "2026-11-29T18:28:11+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "871a4d9d",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/concept-three-levels-how-a-coding-agent-actually-works-the-loop-the-tools-the-context-f40330a55fcc?source=rss----5517fd7b58a6---4",
+   "title_orig": "Concept, three levels: how a coding agent actually works (the loop, the tools, the context)",
+   "title_tr": "Kodlama ajanı aslında nasıl çalışır: döngü, araçlar ve bağlam",
+   "summary_tr": "Yazıya göre bir kodlama ajanı özünde bir döngüdür. Model bir sonraki adımı seçer, program bunu çalıştırır, sonuç modele geri döner ve süreç yeniden başlar. Asıl zorluğun döngünün içeriğinde, maliyetinde ve hata durumlarında olduğu söyleniyor, ancak kaynak metin yetersiz: yalnızca giriş kısmı mevcut.",
+   "why_tr": "Codex ve Claude Code gibi araçların ortak çalışma modelini anlamak, ajanları değerlendirirken ve hatalarını ayıklarken işe yarar.",
+   "published": "2026-11-29T21:54:40+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "88f69dad",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/how-to-give-claude-code-cursor-and-codex-the-architecture-context-they-need-9875dc36e691?source=rss----5517fd7b58a6---4",
+   "title_orig": "How to Give Claude Code, Cursor, and Codex the Architecture Context They Need",
+   "title_tr": "Claude Code, Cursor ve Codex'e mimari bağlamı kazandırmak",
+   "summary_tr": "Yazar, ajanların yinelenen modüller oluşturma ve yerleşik bağımlılık kurallarını yok sayma sorunlarını anlatıyor. Çözüm olarak AGENTS.md, sürüm kontrollü mimari dokümanlar, referans uygulamalar, Agent Skills, MCP ve otomatik denetimlerin birlikte kullanılmasını öneriyor.",
+   "why_tr": "Yönergelerin tek başına zorlayıcı olmadığını, kritik kısıtlar için otomatik denetim gerektiğini vurgulaması ajan kullanan ekipler için pratik bir bakış sağlıyor.",
+   "published": "2026-11-29T21:55:50+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "f69c2d9e",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/code-mode-in-llms-is-the-era-of-traditional-tool-calling-coming-to-an-end-6beb74308a28?source=rss----5517fd7b58a6---4",
+   "title_orig": "Code Mode in LLMs: Is the Era of Traditional Tool Calling Coming to an End?",
+   "title_tr": "LLM'lerde Code Mode: geleneksel araç çağırma dönemi kapanıyor mu?",
+   "summary_tr": "Code Mode'da model her işlem için ayrı araç çağırmak yerine iş akışının tamamını yöneten küçük bir program yazıyor. Program kontrollü bir sandbox içinde çalışıyor ve modele yalnızca ilgili sonuç dönüyor. Yazıya göre bu yaklaşım MCP'nin yerini almıyor, MCP altta bağlantı katmanı olarak kullanılabiliyor.",
+   "why_tr": "Yüzlerce araca erişen ajanlarda bağlam şişmesini ve tekrarlayan akıl yürütme turlarını azaltma fikrini tanıttığı için ajan mimarisi tasarlayanlar açısından önemli.",
+   "published": "2026-11-29T21:54:03+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "01e478ba",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 2,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "title_orig": "mvanhorn/last30days-skill",
+   "title_tr": "last30days-skill: Reddit, X, YouTube ve Polymarket üzerinde son 30 günü tarayan ajan tabanlı arama",
+   "summary_tr": "Bu ajan yeteneği, Reddit, Hacker News, Polymarket, GitHub ve başka kaynaklarda paralel arama yapıyor. Sonuçları yükseltme, beğeni ve para destekli bahis gibi etkileşim sinyallerine göre puanlayıp tek bir özet raporda topluyor. Claude Code, Codex, Cursor ve benzeri ajan ortamlarına kurulabiliyor. Bazı kaynaklar için anahtar veya oturum bilgisi gerekiyor.",
+   "why_tr": "Bir kişi, şirket veya teknoloji hakkında topluluğun son dönemde ne konuştuğunu hızla görmek isteyen mühendisler için denenebilir bir araç.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "8b560133",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/openai-applea-ticari-sir-hirsizligi-ve-tedarikcileri-tehdit-etme-suclamalariyla-karsi-dava-acti/",
+   "title_orig": "OpenAI, Apple’a ticari sır hırsızlığı ve tedarikçileri tehdit etme suçlamalarıyla karşı dava açtı",
+   "title_tr": "OpenAI, Apple'ın ticari sır davasına karşı dava açtı",
+   "summary_tr": "OpenAI, Apple'ı ticari sır çalmakla ve ilk donanım ürünü için tedarikçilerine erişimini engellemeye çalışmakla suçlayan bir karşı dava açtı. Bu hamle, Apple'ın 11 Temmuz'da açtığı ticari sır davasının ardından geldi. Apple'ın dava dosyasına göre eski bir Apple mühendisi, Apple'a ait dizüstü bilgisayarı geri vermeyip Apple sunucularına erişim sağlayan bir açığı bildirmeden kullanarak gizli mühendislik dosyaları indirmiş. OpenAI ise başkalarının ticari sırlarıyla ilgilenmediğini söyleyerek suçlamaları reddediyor. Metin, OpenAI'ın karşı davasındaki iddiaların ayrıntılarını vermiyor; bu yönüyle kaynak metin kısmen yetersiz.",
+   "why_tr": "Çalışan geçişleri, cihaz iadesi ve sunucu erişiminin kesilmesi gibi konularda şirketlerin karşılaşabileceği hukuki ve güvenlik risklerini somut bir örnek üzerinden gösteriyor.",
+   "published": "2026-11-29T09:59:01+00:00",
+   "tags": []
+  },
+  {
+   "id": "94baf1c4",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Yapay Bülten",
+   "via": "",
+   "url": "https://bulten.yapaybulten.com/p/yapay-bulten-129",
+   "title_orig": "Yapay Bülten: 129",
+   "title_tr": "Yapay Bülten 129: Nvidia'da CEO dönüşü, Claude Ship ve Riemann hipotezi kanıtı",
+   "summary_tr": "Nvidia yönetim kurulu, istifa eden Jensen Huang'ı oy birliğiyle yeniden CEO yaptı. Nvidia ayrıca yeni ABD ihracat lisansı kuralının ardından ortaklarından Malezya, Singapur, Tayland ve Endonezya'ya sunucu sevkiyatını durdurmalarını istedi. Anthropic, GitHub'daki rutin kod değişikliklerini üç ajanla inceleyip düzelten ve onaylayan Claude Ship'i duyurdu. Bunun yanında OpenAI ve Cisco'nun eBPF tabanlı, açık kaynaklı Shirudo aracı ile Lean FRO ve Mathlib Initiative'in onayladığı, Claude ile hazırlanmış Riemann hipotezi kanıtı da bültende yer alıyor.",
+   "why_tr": "Kod inceleme otomasyonu ve Linux'ta yeniden başlatmadan açık engelleme gibi doğrudan mühendislik iş akışlarını ilgilendiren gelişmeler, geniş bir yapay zeka ve sektör gündemi içinde sunuluyor.",
+   "published": "2026-11-29T07:01:54+00:00",
+   "tags": []
+  },
+  {
+   "id": "c97c5f2f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/",
+   "title_orig": "Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
+   "title_tr": "Rus Akdeniz konvoyu geri döndü, Merkury enkazındaki şifreleme donanımı sahipsiz",
+   "summary_tr": "Libya'nın Bandazi limanında 22 Kasım'da Ukrayna insansız deniz araçlarının saldırısına uğrayan konvoyun ardından gelen ikinci Rus konvoyu, Admiral Golovko firkateyni eşliğinde Akdeniz geçişinden vazgeçip rota değiştirdi. Uydu görüntülerine göre batan Merkury korvetinin enkazında kayda değer bir faaliyet yok. Gizli iletişim ve muhtemel şifreleme ekipmanının çıkarılmasına yönelik bir girişim görünmüyor. Metin, konvoyların Rusya'nın Afrika Kolordusu için malzeme taşıyor olabileceğini belirtiyor ancak bu bir tahmin olarak sunuluyor.",
+   "why_tr": "Deniz lojistiği, operasyonel güvenlik ve tedarik hattı kırılganlığı açısından, insansız araç saldırılarının stratejik rotaları nasıl değiştirdiğini gösteren bir örnek.",
+   "published": "2026-11-29T12:39:36+00:00",
+   "tags": []
+  },
+  {
+   "id": "56dacba7",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/29/swiss-voters-war-materiel-act-drone-exports/",
+   "title_orig": "Swiss Voters Ease Arms Exports Sold With a Swiss-Cross Drone",
+   "title_tr": "İsviçre seçmeni silah ihracatını kolaylaştıran Savaş Malzemesi Yasası değişikliğini onayladı",
+   "summary_tr": "İsviçre'de yapılan referandumda seçmenlerin yüzde 54,29'u Savaş Malzemesi Yasası değişikliğine evet dedi. Değişiklik, AB üyeleri, ABD ve birkaç ülkeyi kapsayan 36 ortak ülkeye, bu ülkeler çatışma halinde olsa bile silah ihracatı lisanslanmasına izin veriyor. Ukrayna'ya doğrudan ihracat yasak kalmaya devam ediyor. Haberin yazarı bu durumu eleştiren bir yorum da ekliyor.",
+   "why_tr": "Savunma tedarik zincirinde yer alan İsviçre kaynaklı bileşenlerin ve ihracat kurallarının değişmesi, Avrupa'daki dron ve silah programlarını doğrudan etkileyebilir.",
+   "published": "2026-11-29T20:13:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "ae18ef12",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/palantir-says-poland-will-use-maven-smart-system-to-support-military-decisions/",
+   "title_orig": "Palantir says Poland will use Maven Smart System to support military decisions",
+   "title_tr": "Polonya, Palantir'in Maven Smart System'ini 'Saturn' adıyla kullanacak",
+   "summary_tr": "Polonya, Palantir'in yapay zekâ tabanlı Maven Smart System yazılımını edinmek için 27 Kasım'da Varşova'da anlaşma imzaladı. Sistem kapalı askeri altyapıda çalışacak. Savunma Bakanlığı'na göre anahtarlar, sunucular ve veriler yalnızca Polonya Silahlı Kuvvetleri'nde kalacak, Palantir'in uzaktan erişimi olmayacak. Sözleşme bedeli açıklanmadı.",
+   "why_tr": "Hassas verilerin bulunduğu bir ortamda üçüncü taraf yazılımı kullanırken anahtar ve veri kontrolünün müşteride tutulması mimari tasarım açısından dikkat çekici bir model.",
+   "published": "2026-11-29T15:36:33+00:00",
+   "tags": []
+  },
+  {
+   "id": "ea5e4d46",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test/",
+   "title_orig": "Anduril Altius-600M Flies Paired Strikes in Taiwan; 2,032 More Planned",
+   "title_tr": "Tayvan ordusu Altius-600M ile çift dronlu saldırı tatbikatı yaptı, 2.032 adet daha planlanıyor",
+   "summary_tr": "Tayvan ordusu, Anduril'in Altius-600M gezinen mühimmatıyla puanlanan iki dronlu koordineli saldırı denemeleri yaptı. Tüm birimlerin atışı tamamladığı bildirildi, ancak isabet oranı veya puan paylaşılmadı. Savunma Bakanlığı'nın 2032'ye kadar 2.032 Altius daha almayı planladığı, bunun toplamı 2.323'e çıkaracağı aktarılıyor. Yazar, sonuçların kamuoyuyla ve yasa koyucularla paylaşılması gerektiğini savunuyor.",
+   "why_tr": "Büyük ölçekli otonom mühimmat alımlarında başarı ölçütlerinin şeffaf olmaması, sistem güvenilirliğini değerlendirmeyi zorlaştırıyor.",
+   "published": "2026-11-29T17:45:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "5b1ac30e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Soldier Systems Daily",
+   "via": "",
+   "url": "https://soldiersystems.net/2026/11/30/us-morocco-test-autonomous-systems-at-africa-multidomain-training-and-experimentation-center-to-accelerate-warfighter-readiness/?utm_source=rss&utm_medium=rss&utm_campaign=us-morocco-test-autonomous-systems-at-africa-multidomain-training-and-experimentation-center-to-accelerate-warfighter-readiness",
+   "title_orig": "US, Morocco Test Autonomous Systems at Africa Multidomain Training and Experimentation Center to Accelerate Warfighter Readiness",
+   "title_tr": "ABD ve Fas, Tan-Tan'da karadan insansız araçlara monte karşı-İHA sistemlerini test etti",
+   "summary_tr": "ABD ve Fas askerleri, 10'dan fazla ABD savunma sanayii ortağıyla Fas'ın Tan-Tan bölgesinde 3-14 Ekim'de NANO ACE etkinliğini yürüttü. Karşı-İHA donanımlı insansız kara araçları, engebeli arazide bağımsız çalışma ve elektronik harp ortamında hayatta kalma ölçütlerine göre değerlendirildi. Etkinlik, Afrika'da çok alanlı eğitim ve deney merkezi (AMTEC) kavramının parçası olarak sunuldu.",
+   "why_tr": "Otonom sistemlerin zorlu arazi ve elektronik karıştırma altında sahada test edilmesi, hızlandırılmış edinim süreçlerinin pratikte nasıl işlediğini gösteriyor.",
+   "published": "2026-11-30T01:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "96842707",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/russia-continues-to-upgrade-its-su-57-fighter-as-production-remains-limited/",
+   "title_orig": "Russia continues to upgrade its Su-57 fighter as production remains limited",
+   "title_tr": "Rusya Su-57'yi geliştirmeyi sürdürüyor, ancak üretim sınırlı kalıyor",
+   "summary_tr": "Rus Hava ve Uzay Kuvvetleri'nin yaklaşık 30-40 Su-57 aldığı tahmin ediliyor. Yıllık üretim tek haneli sayılarda ve tek yabancı kullanıcı olarak Cezayir gösteriliyor. Rostec, Kasım'daki teslimatı 'modernize edilmiş' olarak nitelendirdi ancak değişikliklerin ayrıntısını vermedi. Metin, düşük üretim hızı ile sınırlı kamuya açık muharebe kaydının uçağın değerlendirilmesini zorlaştırdığını vurguluyor.",
+   "why_tr": "Karmaşık bir ürünün seri üretime ölçeklenmesindeki sınırlar ve yaptırımların tedarik zincirine etkisi, mühendislik ve sanayi perspektifinden öğretici.",
+   "published": "2026-11-29T16:57:14+00:00",
+   "tags": []
+  },
+  {
+   "id": "2ac2f8f4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/",
+   "title_orig": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
+   "title_tr": "Rus Donanması Tsirkon füzesi taşıyabilen ilk Yasen-M denizaltısı Perm'i hizmete aldı",
+   "summary_tr": "Rus Donanması, 27 Kasım 2026'da Severodvinsk'teki Sevmash tersanesinde Proje 885M sınıfı Perm denizaltısını törenle hizmete aldı. Perm'in, Tsirkon hipersonik seyir füzesini standart silah olarak taşıyacak şekilde inşa edilen ilk Yasen-M olduğu bildiriliyor. İlk dört Yasen-M ise eski fırlatma sistemi nedeniyle Tsirkon atamıyor. Denizaltının Pasifik Filosu'na katılması bekleniyor.",
+   "why_tr": "Rus deniz gücünün ağırlığının yüzey gemilerinden denizaltılara kaydığını gösteren, savunma teknolojisi takibi açısından anlamlı bir gelişme.",
+   "published": "2026-11-29T08:39:03+00:00",
+   "tags": []
+  },
+  {
+   "id": "f0fe88e4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/hii-says-u-s-navy-ordered-82-more-lionfish-undersea-drones-bringing-total-orders-to-175-vehicles/",
+   "title_orig": "HII says U.S. Navy ordered 82 more Lionfish undersea drones, bringing total orders to 175 vehicles",
+   "title_tr": "HII: ABD Donanması 82 Lionfish insansız su altı aracı daha sipariş etti",
+   "summary_tr": "ABD Donanması, HII'den 82 Lionfish insansız su altı aracı daha sipariş etti. Beş yıllık üretim programındaki toplam sipariş 175'e ulaştı ve program 200 araca, 347 milyon doların üzerinde bir değere çıkabilir. Lionfish, ticari REMUS 300 tabanlı ve mayın karşı tedbirleri, istihbarat ve denizaltı savunması gibi görevlerde kullanılabiliyor.",
+   "why_tr": "Prototipten tam ölçekli üretime geçen modüler bir insansız sistem örneği olarak, hızlı prototipleme yaklaşımlarının sonuçlarını görmek açısından ilginç.",
+   "published": "2026-11-29T18:20:47+00:00",
+   "tags": []
+  },
+  {
+   "id": "3fb2d096",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Soldier Systems Daily",
+   "via": "",
+   "url": "https://soldiersystems.net/2026/11/28/major-order-for-combat-vehicles-romania-calls-off-further-lynx-combat-vehicles-from-rheinmetall-order-value-738-million-eur/?utm_source=rss&utm_medium=rss&utm_campaign=major-order-for-combat-vehicles-romania-calls-off-further-lynx-combat-vehicles-from-rheinmetall-order-value-738-million-eur",
+   "title_orig": "Major Order for Combat Vehicles: Romania Calls Off Further Lynx Combat Vehicles from Rheinmetall – Order Value: 738 million EUR",
+   "title_tr": "Romanya, Rheinmetall'den 66 Lynx muharebe aracı daha sipariş etti",
+   "summary_tr": "Romanya Savunma Bakanlığı, Rheinmetall ile yapılan çerçeve sözleşme kapsamında 66 Lynx aracı daha çağırdı; bu siparişin değeri yaklaşık 738 milyon euro. Mayıs 2026'da verilen sözleşme toplam 298 aracı kapsıyor ve teslimatların 2028'de başlayıp 2030'da bitmesi planlanıyor. Rheinmetall, Romanya'daki üretim kapasitesini genişletiyor.",
+   "why_tr": "Avrupa'nın SAFE programı kapsamındaki büyük savunma siparişleri, bölgedeki sanayi kapasitesi ve tedarik zincirlerinin nereye kaydığını gösteriyor.",
+   "published": "2026-11-28T18:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "48fdb077",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/11/28/russia-pours-about-608-7-billion-into-its-army-over-three-years-ukraine-answers-with-biggest-defense-budget-of-war-in-2027-but-still-falls-about-77-billion-short/",
+   "title_orig": "Russia pours about $608.7 billion into its army over three years. Ukraine answers with biggest defense budget of war in 2027, but still falls about $77 billion short",
+   "title_tr": "Rusya 3 yılda yaklaşık 608,7 milyar dolar askeri harcama yapacak, Ukrayna'nın 2027 bütçesinde yine de açık var",
+   "summary_tr": "Rusya Devlet Duması, 24 Kasım'da 2027-2029 bütçesini onayladı. Bütçe üç yılda yaklaşık 608,7 milyar dolarlık askeri harcama içeriyor. Ukrayna ise güvenlik ve savunma için yaklaşık 111 milyar dolarlık, savaş boyunca en büyük bütçe taslağını hazırladı. Başbakan'a göre onaylanmış finansmana rağmen yaklaşık 76,8 milyar dolarlık ihtiyaç karşılanamıyor.",
+   "why_tr": "Savunma harcamalarının ölçeği, bölgedeki sanayi talebini ve ilgili teknoloji pazarlarındaki eğilimleri anlamak için bağlam sağlıyor.",
+   "published": "2026-11-28T14:39:28+00:00",
+   "tags": []
+  },
+  {
+   "id": "2246dafb",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/yazilim-satin-almak-tarihe-mi-karisiyor",
+   "title_orig": "Yazılım Satın Almak Tarihe mi Karışıyor?",
+   "title_tr": "Yazılım Satın Almak Tarihe mi Karışıyor?",
+   "summary_tr": "Yapay zekâ, yazılım üretiminin kurallarını değiştiriyor ve ihtiyaca özel uygulamalar yaygınlaşıyor. Bu durum, yazılım satın alma alışkanlıklarında köklü bir dönüşüme yol açıyor. Kaynak metin yetersiz: yalnızca kısa bir ön izleme var, ayrıntı veya veri içermiyor.",
+   "why_tr": "Hazır ürün almak yerine özel yazılım geliştirme eğilimi, build-or-buy kararlarını etkileyebileceği için takip etmeye değer, ancak bu metin tek başına bir sonuç çıkarmaya yetmiyor.",
+   "published": "2026-11-30T04:56:27+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "c97c5f2f",
+  "56dacba7",
+  "ae18ef12"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 49,
+   "teknoloji": 10,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 62
+  },
+  "selected": 18,
+  "sources": {
+   "Breaking Defense": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.25
+   },
+   "DroneLife": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 4.0
+   },
+   "Euromaidan Press": {
+    "candidates": 14,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 5,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 1.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.5
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.5
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "Naval News": {
+    "candidates": 2,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "SavunmaSanayiST": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   },
+   "The War Zone": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webtekno": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   }
+  }
+ }
+}
