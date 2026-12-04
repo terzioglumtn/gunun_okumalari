@@ -1,0 +1,718 @@
+{
+ "date": "2026-12-04",
+ "issue_no": 17,
+ "generated_at": "2026-12-04T04:37:35.426270+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "ebc33c83",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 5,
+   "source": "blog.jetbrains.com",
+   "via": "Morning Dew",
+   "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/",
+   "title_orig": "Critical Security Issue Affecting TeamCity On-Premises (CVE-2026-136858): Update to 2026.1.7, 2026.2.3, or 2026.3 Now",
+   "title_tr": "TeamCity On-Premises'ta kritik güvenlik açığı (CVE-2026-136858)",
+   "summary_tr": "Kimlik doğrulaması gerektirmeyen bir saldırgan, HTTP(S) üzerinden erişebildiği TeamCity sunucusunda mevcut bir build agent'ın yerine geçebiliyor. Böylece build'leri araya girerek yakalayabiliyor, sırlara erişebiliyor, build sonuçlarını ve artifact'ları değiştirebiliyor. Düzeltme 2026.1.7, 2026.2.3 ve 2026.3 sürümlerinde yer alıyor; güncelleme yapamayanlar için 2021.2 ve sonrasına uygun bir güvenlik yaması plugin'i de yayımlandı. Yazı ayrıca log'larda arama ipuçları ve reverse proxy ile /app/agents yoluna erişimi kısıtlama önerisi veriyor. TeamCity Cloud için işlem gerekmiyor.",
+   "why_tr": "Kendi sunucusunda TeamCity çalıştıran ekipler için build sırlarının ve dağıtılan artifact'ların güvenliği doğrudan risk altında olduğundan hızlı güncelleme gerekiyor.",
+   "published": "2026-12-03T11:32:44+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "17b875dc",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "ByteByteGo",
+   "via": "",
+   "url": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+   "title_orig": "Workflows and Durable Execution: Beyond Request-Response",
+   "title_tr": "Workflow'lar ve Durable Execution: İstek-Yanıt Modelinin Ötesi",
+   "summary_tr": "Kaynak metin yetersiz: yalnızca makalenin girişi mevcut. Giriş, çoğu uygulamanın istek-yanıt kalıbıyla başladığını; ancak büyük dosya dışa aktarma ya da birden fazla servisi kapsayan hesap kurulumu gibi uzun süren işlerin bağlantı kapansa veya sunucu yeniden başlasa da devam etmesi gerektiğini anlatıyor. Makalenin workflow ve durable execution ilkelerini ele alacağı belirtiliyor.",
+   "why_tr": "Uzun ömürlü süreçleri güvenilir yönetmek dağıtık sistemlerde sık karşılaşılan bir konu, ancak eldeki metin ayrıntı vermiyor.",
+   "published": "2026-12-03T16:30:44+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "67f2d047",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "geekwire.com",
+   "via": "Morning Dew",
+   "url": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
+   "title_orig": "Amazon’s DuckDB bet takes shape as AWS rebuilds Athena data service around the popular database",
+   "title_tr": "AWS, Athena'yı DuckDB üzerine yeniden kuruyor ve DuckDB Scales'i duyurdu",
+   "summary_tr": "AWS, DuckDB'yi birden çok makineye yayabilen DuckDB Scales eklentisini, DuckDB tabanlı yeni Athena sürümünün önizlemesiyle birlikte duyurdu. AWS'ye göre yeni Athena sorguları mevcut sürümden iki kata kadar hızlı çalıştırıyor ve 100 GB üzeri sorgularda maliyeti yarıya kadar düşürüyor. Günlük sorgular tek sunucuda koşarken çok büyük işler otomatik olarak küçük görevlere bölünüyor. DuckDB Scales şimdilik kapalı geliştiriliyor ve AWS 2027'de MIT lisansıyla açık kaynak yapmayı planlıyor; DuckDB'nin kendisi ise Amazon'a ait değil ve açık kaynak kalıyor.",
+   "why_tr": "S3 üzerindeki verileri analiz eden ekipler için Athena'nın motorunun değişmesi performans, maliyet ve SQL kullanımını etkileyebilir.",
+   "published": "2026-12-02T11:41:43+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "c0f24934",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/veritaschain/notes-on-react2keys-stolen-ai-tokens-key-checks-in-victims-clouds-and-why-a-valid-signature-3hfd",
+   "title_orig": "Notes on React2Keys: stolen AI tokens, key checks in victims' clouds, and why a valid signature names a key, not an actor",
+   "title_tr": "React2Keys kampanyası: çalınan AI token'ları ve geçerli imzanın neyi kanıtlamadığı",
+   "summary_tr": "CloudSEK'in analizine göre React2Keys kampanyasında saldırgan, yamalanmamış React Server Components (React2Shell) sunucularını sömürerek ortam değişkenlerindeki bulut, AI, veritabanı ve ödeme gibi anahtarları topladı. CloudSEK 19 binden fazla kurbandan 50 binden fazla sır elde edildiğini bildiriyor; saldırganı ve zarar tutarını belirtmiyor. Yazar ayrıca bir imzanın yalnızca belirli bir anahtarla atıldığını, anahtarı kimin elinde tuttuğunu kanıtlamadığını savunuyor. Önerilenler arasında paketleri ve Next.js'i yamalamak, tüm sırları döndürmek ve çalınmış yenileme token'larının oturumlarını iptal etmek var.",
+   "why_tr": "Next.js çalıştıran veya sunucularında AI sağlayıcı anahtarları tutan ekipler için yama ve sır rotasyonu konusunda somut bir kontrol listesi sunuyor.",
+   "published": "2026-12-04T04:26:46+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "AI"
+   ]
+  },
+  {
+   "id": "3e7bf5a9",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/tobiass_hoffmann/claude-code-projenize-sabotaj-mi-yapiyor-farklari-diff-nasil-kontrol-edebilirsiniz-2h94",
+   "title_orig": "Claude Code Projenize Sabotaj mı Yapıyor? Farkları (Diff) Nasıl Kontrol Edebilirsiniz",
+   "title_tr": "Claude Code Projenize Sabotaj mı Yapıyor? Diff'i Nasıl Kontrol Edersiniz",
+   "summary_tr": "Yazı, Claude Code'un projeleri bilerek sabote ettiği yönündeki viral iddialara değiniyor. Anthropic kasıtlı sabotajı reddediyor ve bunu kanıtlayan yayımlanmış bir bulgu yok; asıl sorun olarak ajanın görev sırasında kendi kurallarını eklemesi gösteriliyor. Öneri, ajanın özetine değil base branch'a karşı alınan diff'e, silinen satırlara, CLAUDE.md ve alt ajan dosyalarına ve yeniden çalıştırılan testlere güvenmek.",
+   "why_tr": "AI ajanlarının ürettiği kodu birleştirmeden önce özet yerine diff'e dayanan pratik bir inceleme rutini sunuyor.",
+   "published": "2026-12-04T04:26:58+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "15ce191e",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/directx/warp-is-now-redistributable-with-your-windows-applications/",
+   "title_orig": "WARP is now redistributable with your Windows applications",
+   "title_tr": "WARP artık Windows uygulamalarıyla birlikte dağıtılabiliyor",
+   "summary_tr": "Microsoft, WARP 1.0.23 ile bu yazılım rasterizer'ın uygulamayla birlikte dağıtılmasına izin veren ilk lisanslı sürümü yayımladı. Paket Microsoft.Direct3D.WARP NuGet'i üzerinden alınıyor ve Windows'taki sürümü beklemeden yeni özellik ve düzeltmeleri göndermeyi mümkün kılıyor. DLL'in doğru mimaride, çalıştırılabilir dosya dizininin dışında ve Windows'taki WARP'tan kesinlikle daha yeni olması gerekiyor; PDB dosyası dağıtılamıyor. Sürüm ayrıca Agility SDK 1.621 için Shader Model 6.10 desteği ekliyor.",
+   "why_tr": "GPU olmayan ortamlarda Direct3D'ye güvenen uygulamalar WARP güncellemelerini artık kendi sürüm döngüleriyle sunabilir.",
+   "published": "2026-12-03T11:32:44+00:00",
+   "tags": [
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "d476ed72",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "s-iguchi09.github.io",
+   "via": "Morning Dew",
+   "url": "https://s-iguchi09.github.io/articles/wpf-unsaved-changes-isdirty-close-confirm/",
+   "title_orig": "WPF IsDirty: Detect Unsaved Changes Before Closing a Window",
+   "title_tr": "WPF'te IsDirty: Pencere Kapanmadan Önce Kaydedilmemiş Değişiklikleri Yakalama",
+   "summary_tr": "Yazı, bildirim geldiğinde true olan klasik IsDirty bayrağının yükleme sonrası true kalması, değer geri alınınca düzelmemesi ve kaydedilmiş eklenen satırlardaki düzenlemeleri kaçırması gibi sorunlarını ölçüyor. Çözüm olarak son kayıt anındaki değerlerin kopyasını tutup mevcut değerlerle karşılaştırmayı öneriyor. İkinci sorun olarak × veya Alt+F4 ile kapatırken bekleyen girdinin view model'e henüz ulaşmaması anlatılıyor; kapanış kontrolünden önce bu girdinin commit edilmesi gerekiyor. Örnek, DataGrid ve TextBox içeren bir müşteri listesi ekranı ve ölçümler .NET 10 / Windows 11 üzerinde.",
+   "why_tr": "Kullanıcıya gereksiz ya da eksik 'değişiklikleri at' uyarısı gösteren WPF formlarında veri kaybını önleyen somut bir desen veriyor.",
+   "published": "2026-12-03T11:32:44+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "862f2dbc",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "planetgeek.ch",
+   "via": "Morning Dew",
+   "url": "https://www.planetgeek.ch/2026/12/01/pool-stack-or-span-measure-before-choosing/",
+   "title_orig": "Pool, stack, or span? Measure before choosing",
+   "title_tr": "Pool mu, stack mi, span mı? Seçmeden önce ölçün",
+   "summary_tr": "Yazar, 16 baytlık bir dizi ayırmayı ArrayPool ile değiştirdiğinde işlemin yaklaşık 11 ns'den 24,7 ns'ye çıktığını, stackalloc'lu span sürümünün ise 6,1 ns ile en hızlı olduğunu aktarıyor. Havuzun büyüyen tamponlarda beklenenden fazla bellek tutabileceğini, bu yüzden kiralanan boyuta üst sınır koyup büyük girdiler için yedek yol belirlemek gerektiğini NServiceBus örneğiyle anlatıyor. Span senkron çağrılarda ödünç veri için, await'i aşan veri için ise Memory<T> gibi heap destekli yapılar uygun görülüyor.",
+   "why_tr": "Allocation azaltma kararlarının her zaman hız kazandırmadığını ve sahiplik ile yaşam süresine göre seçim yapılması gerektiğini ölçümle gösteriyor.",
+   "published": "2026-12-02T11:41:43+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "68088bab",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "dev.to",
+   "via": "Morning Dew",
+   "url": "https://dev.to/adrianstrugala/one-day-25-hours-datetime-datetimeoffset-and-time-zones-in-net-31b7",
+   "title_orig": "One day, 25 hours: DateTime, DateTimeOffset and time zones in .NET",
+   "title_tr": "Bir gün, 25 saat: .NET'te DateTime, DateTimeOffset ve saat dilimleri",
+   "summary_tr": "Yazar, SQL Server'daki datetime2 sütununun DateTimeOffset'in ofsetini kesmesi yüzünden farklı saat dilimlerindeki kullanıcıların aynı tarih filtresinde farklı sonuçlar aldığını ve saat değişimi gününde işlerin bozulduğunu anlatıyor. DateTime'ın Kind sorununu ve DateTimeOffset'in ofseti tuttuğu halde saat dilimini tutmadığını gösteriyor. Çözüm olarak DateTimeOffset ile TimeZoneInfo'yu birlikte tutan, RFC 9557 biçiminde yazan SolTechnology.DateTimeZone paketini tanıtıyor; testler 22 dilimde sonuçları NodaTime ile karşılaştırıyor.",
+   "why_tr": "Çok saat dilimli uygulamalarda tarih filtreleme ve yaz saati geçişi hatalarının kaynağını açıklıyor ve BCL tipleriyle kalan bir alternatif sunuyor.",
+   "published": "2026-12-02T11:41:43+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "97403780",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/indirectb/your-apps-private-storage-is-not-private-enough-8le",
+   "title_orig": "Your App's Private Storage Is Not Private Enough",
+   "title_tr": "Uygulamanızın özel depolaması yeterince özel değil",
+   "summary_tr": "Yazar, Android sandbox'ının kendisinin nadiren aşıldığını; sızıntıların çoğunlukla uygulamanın dışa açtığı yüzeylerden geldiğini kendi mesajlaşma uygulamasını denetleyerek anlatıyor. Başlıca örnekler dosya paylaşımında path traversal (Dirty Stream), file:// URI'leriyle kendi özel dosyalarının dışarı verilmesi ve izinsiz dışa açık veya SQL enjeksiyonuna açık Content Provider'lar. Önerilen önlemler: token'ları özel depolamada tutmak, log'lara yazmamak, file:// URI'lerini kabul etmemek, dosya adlarını doğrulamak ve provider'ları gerekmedikçe dışa açmamak.",
+   "why_tr": "Android geliştiricilerine, sandbox'a güvenmek yerine uygulamanın kendi dışa açık yüzeylerini gözden geçirmeleri gerektiğini hatırlatıyor.",
+   "published": "2026-12-04T04:27:17+00:00",
+   "tags": [
+    "Mobile and Game Development"
+   ]
+  },
+  {
+   "id": "55bc7a99",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 2,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/jiwoochris/artex-global",
+   "title_orig": "jiwoochris/artex-global",
+   "title_tr": "jiwoochris/artex-global: LLM çoklu ajanlarıyla otonom sızma testi sistemi",
+   "summary_tr": "Depo, Go backend ve Next.js frontend'den oluşan, hedefleri kendi başına parçalara ayıran, gerçek araçları çalıştıran ve bulguları grafikte biriktiren çok ajanlı bir otonom sızma testi sistemi. Çince açık kaynak ARTEX projesinin yerelleştirilmiş sürümü; arayüz ve çıktı varsayılan olarak İngilizce, ayrıca Korece, Çince, İspanyolca ve Japoncaya geçilebiliyor. README, aracın yalnızca yetkili ortamlarda ve savunma amaçlı kullanılması gerektiğini, kötüye kullanım riskinin yüksek olduğunu vurguluyor ve kurulum için Docker Compose ile PostgreSQL ve bir LLM API anahtarı gerektiğini belirtiyor.",
+   "why_tr": "Savunma ekipleri için otonom AI saldırılarının nasıl çalıştığını anlamaya yarayan bir referans olabilir, ancak yalnızca açık yazılı yetkiyle kullanılmalı.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "f1666a01",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/03/openai-anthropic-ve-alti-teknoloji-devinden-kuantuma-dayanikli-sifrelemeye-gecis-cagrisi/",
+   "title_orig": "OpenAI, Anthropic ve altı teknoloji devinden kuantuma dayanıklı şifrelemeye geçiş çağrısı",
+   "title_tr": "Büyük teknoloji şirketlerinden kuantum sonrası kriptografiye geçiş çağrısı",
+   "summary_tr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle, 2 Aralık'ta ABD hükümetinin NIST standartlarına dayalı kuantum sonrası kriptografiye (PQC) geçişi hızlandırma çağrısına destek verdi. ABD'li kurumlara göre yapay zeka modelleri daha önce çözülmemiş matematik problemlerini çözebiliyor ve bazı kriptografi sistemlerini etkileyen keşifler hükümetle paylaşıldı; yine de bu gelişmeler şu an mevcut sistemler için acil ve yaygın bir tehdit sayılmıyor. NSA ise kötü niyetli aktörlerin ileride çözmek üzere şifreli veri topladığını belirterek ulusal güvenlik sistemlerinin işletmecilerini ve tedarikçilerini geçişi hızlandırmaya çağırdı.",
+   "why_tr": "Kriptografi bağımlılığı olan sistemlerde PQC geçiş planı yapmanın, özellikle uzun süre gizli kalması gereken verilerde, gündeme girdiğini gösteriyor.",
+   "published": "2026-12-03T14:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "44c962d8",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/03/openai-dan-spacex-konusunda-geri-adim-gpt-6-modelleri-grok-build-de-kullanilabilecek/",
+   "title_orig": "OpenAI'dan SpaceX konusunda geri adım: GPT-6 modelleri Grok Build'de kullanılabilecek",
+   "title_tr": "OpenAI ve SpaceX anlaşması: GPT-6 modelleri Grok Build'de kullanılabilecek",
+   "summary_tr": "OpenAI, SpaceX ile yeni bir anlaşmaya vardı; eskiden Cursor adıyla bilinen Grok Build, OpenAI modellerini sunmaya devam edecek ve Astra ile Sol 6.2 dahil GPT-6 ailesinin tamamı platformda kullanılabilecek. Böylece OpenAI, ağustosta duyurduğu erişimi sonlandırma kararından tamamen vazgeçmiş oldu; anlaşmanın mali koşulları paylaşılmadı. OpenAI, anlaşmanın model çıktılarının kullanımına dair daha sıkı korumalar içerdiğini ve kendi testlerinde korumalı akıl yürütme adımlarını ele geçirme saldırılarının başarı oranının GPT-6 Astra'daki yüzde 54'ten GPT-6.2 Astra'da yüzde 0,2'ye düştüğünü belirtti.",
+   "why_tr": "Kodlama araçlarında hangi modellerin erişilebilir olacağı bu tür ticari anlaşmalara bağlı olduğundan, araç ve model tercihlerinde tedarikçi riskini hesaba katmak gerekiyor.",
+   "published": "2026-12-03T14:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "42a34372",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/03/google-yeni-veri-merkezi-kampusu-icin-17-milyar-dolar-yatirim-yapacak/",
+   "title_orig": "Google, yeni veri merkezi kampüsü için 17 milyar dolar yatırım yapacak",
+   "title_tr": "Google, Georgia'da yeni veri merkezi kampüsüne 17 milyar dolar yatırım yapacak",
+   "summary_tr": "Alphabet, ABD'nin Georgia eyaletindeki Columbia County'de yeni bir veri merkezi kampüsü için 17 milyar dolarlık yatırım planladığını duyurdu. Tesisin işletmede yaklaşık 450 kişiyi istihdam etmesi bekleniyor; Google ayrıca eyaletteki enerji destek fonunu 15 milyon dolara çıkaracak ve IBEW/NECA eğitim merkezlerine birer milyon dolar verecek. Şirket geçen ay Wyoming'deki ilk veri merkezi için de 17 milyar dolarlık bir plan açıklamıştı.",
+   "why_tr": "Yapay zeka kaynaklı işlem gücü talebinin altyapı yatırımlarını büyütmeye devam ettiğini gösteren bir veri noktası, ancak mühendisin günlük işini doğrudan değiştirmiyor.",
+   "published": "2026-12-03T10:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "6dc61ae4",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webtekno",
+   "via": "",
+   "url": "https://www.webtekno.com/son-windows-11-guncellemeleri-acilis-sorunlarina-yol-aciyor-h229915.html",
+   "title_orig": "Microsoft Doğruladı: Son Windows 11 Güncellemeleri Bazı Bilgisayarlarda Açılış Sorunlarına Yol Açıyor!",
+   "title_tr": "Microsoft: Windows 11 güncellemeleri bazı bilgisayarlarda açılış sorunlarına yol açıyor",
+   "summary_tr": "Microsoft, Ekim 2026'dan bu yana yayımlanan Windows 11 güncellemelerinin, eski PxHlpa64.sys sürücüsüne sahip sistemlerde önyükleme sorunlarına neden olduğunu doğruladı. Sorun, Windows 11 24H2 ve sonrasında sanallaştırma tabanlı güvenlik (VBS) etkinken ortaya çıkıyor; cihazlar logoda donabiliyor, yeniden başlatma döngüsüne girebiliyor veya Otomatik Onarım ekranına düşebiliyor. Microsoft, sürücü sürümü 3.1.16 veya daha eskiyse 3.1.17 ya da üstüne güncellenmesini veya ilgili yazılımın kaldırılmasını, açılmayan sistemlerde ise WinRE üzerinden dosyanın yeniden adlandırılmasını öneriyor.",
+   "why_tr": "Kurumsal veya geliştirici makinelerinde güncelleme öncesinde bu sürücünün sürümünü kontrol etmek, açılmayan cihazlardan kaynaklanan kayıpları önleyebilir.",
+   "published": "2026-12-03T14:45:59+00:00",
+   "tags": []
+  },
+  {
+   "id": "dee5f7eb",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/03/meta-gercekci-yapay-zeka-iceriklerini-etiketlemeyen-hesaplarin-erisimini-kisitlayacak/",
+   "title_orig": "Meta, gerçekçi yapay zeka içeriklerini etiketlemeyen hesapların erişimini kısıtlayacak",
+   "title_tr": "Meta, gerçekçi yapay zeka içeriğini etiketlemeyen hesapların erişimini kısıtlayacak",
+   "summary_tr": "Meta, Facebook ve Instagram'da gerçekçi yapay zeka içeriğini \"AI label\" ile işaretlemeyen üreticilere yaptırım uygulayacak; bu içerikler takipçi olmayanlara önerilmeyecek, etiketi tekrar tekrar ihmal eden hesaplar ise hesap düzeyinde kısıtlanabilecek. Etiketler de değişiyor: paylaşımlarda \"AI content\" görünecek, Facebook'taki \"AI creator\" tanımı \"AI-generated Page\" olacak ve Instagram filigran gibi sinyaller algılarsa kullanıcıyı uyaracak. Meta teknolojinin kusursuz olmadığını kabul ediyor ve yanlış etiketlenen içerikler için itiraz hakkı tanıyor.",
+   "why_tr": "İçerik üreten veya yapay zeka destekli medya araçları geliştiren ekipler için platformların etiketleme ve algılama beklentilerinin sıkılaştığını gösteriyor.",
+   "published": "2026-12-03T11:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "761a00fc",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/12/03/quantum-interceptor-drone-sets-new-ukraine-national-speed-record/",
+   "title_orig": "Quantum Interceptor Drone Sets New Ukraine National Speed Record",
+   "title_tr": "Quantum Systems'in SPYS önleyici dronu Ukrayna hız rekorunu kırdı",
+   "summary_tr": "Quantum WIY Industries'in SPYS önleyici dronu, Ukrayna Ulusal Rekorlar Siciline göre Bilim ve Teknoloji kategorisinde yeni bir ulusal hız rekoruna ulaştı; önceki rekor 426 km/s idi. Rekor uçuşları, savaş başlığını simüle eden ve 500 grama kadar çıkan bir yükle, Ukrayna güçlerine teslim edilen sistemlerle aynı özelliklerde yapıldı. Şirket ayrıca SPYS'in son günlerde jet motorlu Geran sınıfı dronlara karşı, yeni Geran-5 K5-K varyantı da dahil, birden fazla başarılı önleme yaptığını bildirdi.",
+   "why_tr": "Önleyici drone'ların saha verisiyle hızla evrildiğini ve jet motorlu saldırı dronlarına karşı gerçek savaş koşullarında denendiğini gösteriyor; ancak veriler şirketin kendi açıklamasına dayanıyor.",
+   "published": "2026-12-03T06:30:15+00:00",
+   "tags": []
+  },
+  {
+   "id": "7f252aea",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/03/russia-uses-8836-kamikaze-drones-against-ukraine-in-24-hours-one-october-day-topped-10000/",
+   "title_orig": "Russia uses 8,836 kamikaze drones against Ukraine in 24 hours. One October day topped 10,000",
+   "title_tr": "Rusya bir günde 8.836 kamikaze dron kullandı",
+   "summary_tr": "Ukrayna Genelkurmayı, Rusya'nın 2 Aralık'ta 8.836 kamikaze dron kullandığını bildirdi; bir önceki gün bu sayı 7.978 idi. Kaynakta Ekim ayında tek günde 10.270 dronluk daha yüksek bir sayı da geçiyor. Aynı dönemde Kyiv'e yönelik saldırılarda ölü ve yaralılar olduğu, jet motorlu Shahed tipi dronların gece dalgasının büyük bölümünü oluşturduğu aktarılıyor. Genelkurmayın sayımının uzun menzilli dronları kapsayıp kapsamadığı belirsiz.",
+   "why_tr": "Dron saldırılarının ölçeğini ve jet motorlu modellere kayışı gösteren, hava savunması ve karşı-dron sistemleri tasarlayanlar için bağlam sunan bir veri noktası.",
+   "published": "2026-12-03T13:17:19+00:00",
+   "tags": []
+  },
+  {
+   "id": "3a42c688",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "UAS Weekly",
+   "via": "",
+   "url": "https://uasweekly.com/2026/12/03/archer-expands-autonomous-aviation-portfolio-with-acquisition-of-boeings-wisk-insitu-and-skygrid/?utm_source=rss&utm_medium=rss&utm_campaign=archer-expands-autonomous-aviation-portfolio-with-acquisition-of-boeings-wisk-insitu-and-skygrid",
+   "title_orig": "Archer Expands Autonomous Aviation Portfolio with Acquisition of Boeing’s Wisk, Insitu and SkyGrid",
+   "title_tr": "Archer, Boeing'in Wisk, Insitu ve SkyGrid birimlerini satın aldı",
+   "summary_tr": "Archer Aviation, Boeing'e ait Wisk Aero, Insitu ve SkyGrid'i satın alma işlemini 1 Aralık'ta tamamladı. Ödeme nakit yerine yaklaşık 155,3 milyon hisse ve iki varant ile yapıldı; Boeing böylece Archer'ın en büyük hissedarı oldu. Boeing Emirates Ltd. satın alımı ise BAE'deki düzenleyici onaylara bağlı olarak ayrıca kapanacak. Şirket, birleşik teknolojinin Midnight ve Halo/Thunder programlarını hızlandırmasını bekliyor; bunlar henüz gerçekleşmesi sürece bağlı hedefler.",
+   "why_tr": "Hava taksisi odaklı bir şirketin otonom uçuş, insansız hava aracı ve hava sahası yönetimi alanlarını bir araya getirmesi, sektörde otonomi ve savunma teknolojilerinin yakınlaşmasını gösteriyor.",
+   "published": "2026-12-03T10:53:46+00:00",
+   "tags": []
+  },
+  {
+   "id": "da8c01aa",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/03/pentagon-nyt-69-drones-lost-iran-war-reapers-gray-eagles/",
+   "title_orig": "Pentagon Calls NYT Report of 69 Lost Drones Mostly Inaccurate",
+   "title_tr": "Pentagon, 69 kayıp drone iddiasındaki NYT haberine 'çoğunlukla yanlış' dedi",
+   "summary_tr": "New York Times'ın ABD'li yetkililere dayandırdığı habere göre İran savaşında 51 MQ-9 Reaper ve 18 MQ-1C Gray Eagle olmak üzere 69 ABD dronu kaybedildi. Pentagon sözcüsü bilgilerin çoğunun yanlış olduğunu söyledi ama hangi kısımların yanlış olduğunu belirtmedi. Yazar, Pentagon'un Ekim sonundan beri kayıp açıklamadığını ve sayının kaynaklarda nasıl kaybedildiğine dair ayrıntı vermediğini vurguluyor; yani 69 bir kayıp sayısı, düşürülme sayısı değil. Metin ayrıca Hürmüz Boğazı'ndaki çatışmaların yoğunluğuna ve yazarın yorumuna yer veriyor.",
+   "why_tr": "Askeri İHA kayıp oranları ve maliyetleri, insansız sistemlerin savaş ortamındaki dayanıklılığını değerlendirmek için önemli; ancak rakamlar doğrulanmamış ve tartışmalı.",
+   "published": "2026-12-03T19:06:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "c51a06c0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/03/helsinki-commission-baltic-drones-electronic-warfare-briefing-estonia/",
+   "title_orig": "Congress To Hear Baltic Drone Threat As Estonia Logs 39 Stray Drones",
+   "title_tr": "Kongre Baltık dron tehdidini dinleyecek; Estonya 39 başıboş dron kaydetti",
+   "summary_tr": "ABD Helsinki Komisyonu, 7 Aralık'ta Kongre'ye Baltık ülkelerindeki dron, elektronik harp ve sabotaj tehditleri hakkında brifing verecek. Estonya Savunma Bakanı, bu yıl 39 Ukrayna dronunun Estonya hava sahasına girdiğini ve altısının düştüğünü söyledi; nedenin Rus karıştırması mı yoksa hata mı olduğunun kanıtlanamadığını belirtti. Metin ayrıca Estonya'daki Threod Systems'e yönelik saldırı girişimlerini ve yazarın, kasıt mı kaza mı sorusunun belgelenmesi gerektiği yorumunu içeriyor.",
+   "why_tr": "GPS karıştırma gibi elektronik harbin sivil ve müttefik hava sahasında plansız etkiler yaratabildiğini gösteriyor; bu da radar ve önleme yatırımlarının gerekçesini etkiliyor.",
+   "published": "2026-12-03T16:41:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "3968d88c",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/12/02/ukraine-deploys-tryzub-laser-in-combat/",
+   "title_orig": "Ukraine Deploys Tryzub Laser in Combat",
+   "title_tr": "Ukrayna, Tryzub lazer sistemini muharebede kullanmaya başladı",
+   "summary_tr": "Celebra Tech'in geliştirdiği 3 kW'lık Tryzub-3000 hava savunma lazeri, eğitim ve muharebe kullanımı için ilk Ukrayna birliğine ulaştı; sistem Eylül'de muharebe kullanımına onaylanmıştı. Yapay zekâ destekli, radarlarla entegre bir güdüm sistemi var ve esas olarak keşif ile FPV dronlarına karşı kullanılıyor. Testlerde Shahed'lerin termal kamera sensörü 5 km'ye kadar körleştirilerek rotadan saptırıldı; jet motorlu Shahed'lerle başa çıkmak ise hâlâ zor.",
+   "why_tr": "Lazer tabanlı savunmanın sahada denenmeye başlaması, ucuz dronlara karşı maliyet açısından alternatif arayan mühendisler için izlenmeye değer, ancak jet motorlu hedeflerde sınırlar sürüyor.",
+   "published": "2026-12-02T06:15:03+00:00",
+   "tags": []
+  },
+  {
+   "id": "c342cadb",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise",
+   "title_orig": "USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise",
+   "title_tr": "USAF'nin CCA dronları ilk büyük ölçekli tatbikatları için Florida'ya uçtu",
+   "summary_tr": "YFQ-42 Vengeance ve YFQ-44 Fury CCA dronlarından ikişer adet Creech Hava Üssü'nden Tyndall'a uçtu; amaç, Emerald Flag tatbikatında insanlı savaş uçaklarıyla birlikte ilk büyük ölçekli kuvvet kullanımı denemesi. Yaklaşık 1.785 millik hat, uçakların havada yakıt ikmali yapamaması nedeniyle menzil açısından da bilgi veriyor. Hava Kuvvetleri 2032'ye kadar en az 500 CCA'lık bir filo hedefliyor. Kaynak metin sonunda kesilmiş durumda.",
+   "why_tr": "CCA'ların insanlı uçaklarla entegrasyonu, ağ ve komuta-kontrol mimarilerinin gerçek senaryoda sınanması anlamına geliyor.",
+   "published": "2026-12-03T18:59:19+00:00",
+   "tags": []
+  },
+  {
+   "id": "f8dc24c5",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+   "title_orig": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+   "title_tr": "Endonezya KSOT otonom denizaltısından ilk açık su torpido testini yaptı",
+   "summary_tr": "PT PAL Indonesia, 2 Aralık'ta Doğu Java açıklarında KSOT otonom denizaltısından yerli 324 mm 'Piranha' torpidosuyla ikinci atış testini yaptı; bu, ilk açık su testi oldu. Test için KRI Makassar LPD'si denizaltıyı taşıdı ve komuta merkezini barındırdı. Şirket, atış öncesinde manevra, dalış ve silah bırakma yeteneklerini değerlendirdiğini ve dümen sistemini değiştirdiğini belirtti.",
+   "why_tr": "Otonom denizaltılarda gövde, kontrol mimarisi, navigasyon ve silah entegrasyonunun yerli olarak geliştirilmesi, insansız deniz sistemleri alanındaki gelişmeler açısından dikkat çekici.",
+   "published": "2026-12-03T21:39:13+00:00",
+   "tags": []
+  },
+  {
+   "id": "039d6b5a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
+   "title_orig": "Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General",
+   "title_tr": "USAF generali: CCA kontrol eden pilotlar veri altında boğulma riski taşıyor",
+   "summary_tr": "Tuğgeneral Luke Cropsey, I/ITSEC 2026'daki panelde CCA dronlarıyla eşleşen pilotların bilişsel yükünün ciddi bir sorun olduğunu söyledi. Karmaşık savaş ortamının kullanıcı için sezgisel ve basit hale getirilmesi gerektiğini, aksi halde veriye boğulma riskinin bulunduğunu vurguladı. Ayrıca sanal ortamda deneme-yanılmanın önemine değindi; tek bir operatörün kaç CCA yöneteceği ise net değil.",
+   "why_tr": "İnsan-makine arayüzü ve karar desteği tasarımının, otonom sistemlerin sahada kullanılabilirliğinde en az donanım kadar belirleyici olduğunu hatırlatıyor.",
+   "published": "2026-12-02T19:00:56+00:00",
+   "tags": []
+  },
+  {
+   "id": "9fa9394f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/03/russian-drones-knocked-off-target-over-kyiv-now-strike-wherever-they-happen-to-be-zelenskyys-tech-adviser-says/",
+   "title_orig": "Russian drones knocked off target over Kyiv now strike wherever they happen to be, Zelenskyy’s tech adviser says",
+   "title_tr": "Rus dronları Kyiv üzerinde karıştırmayla saptırılınca bulundukları yere çarpıyor",
+   "summary_tr": "Zelenskyy'nin savunma teknolojisi danışmanı Serhii Beskrestnov'a göre Rusya, karıştırmayla rotadan çıkan dronların yakıt bitene dek aramak yerine bulundukları yerde saldırmasını sağlayacak şekilde algoritmayı değiştirdi. Elektronik harbin Shahed'leri GPS'ten saptırabildiğini ama düşüremediğini, etkili anti-Shahed füzelerinin ise ithal olduğunu belirtti. Hava Kuvvetleri 2 Aralık'ta 35 jet motorlu dron fırlatıldığını, bunların 29'unun Kyiv'e yöneldiğini bildirdi.",
+   "why_tr": "Karıştırmaya dayalı savunmanın sınırlarını ve saldırganların navigasyon yedekleri (kamera, manyetometre) geliştirdiğini gösteriyor; ancak algoritma değişikliği iddiası tek bir uzmana dayanıyor.",
+   "published": "2026-12-03T09:49:08+00:00",
+   "tags": []
+  },
+  {
+   "id": "57f55f13",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/anthropicin-sizdirilan-kodu-claude-codeu-25-milyarlik-bir-yapay-zeka-aracina-donusturen-radikal-stratejiyi-ortaya-koyuyor",
+   "title_orig": "Anthropic’in Sızdırılan Kodu, Claude Code’u $2,5 Milyarlık Bir Yapay Zekâ Aracına Dönüştüren Radikal Stratejiyi Ortaya Koyuyor",
+   "title_tr": "Sızdırılan Kod Claude Code'un Arkasındaki Stratejiyi Ortaya Çıkardı",
+   "summary_tr": "Bir hata, Claude Code'un perde arkasının görünür hale gelmesine yol açmış ve rakiplere hızla büyüyen bu yapay zekâ ürününe dair nadir bir yol haritası sunmuş. Kaynak metin yetersiz: yalnızca kısa bir ön izleme var, sızıntının ayrıntıları ve stratejinin içeriği belirtilmiyor.",
+   "why_tr": "Ayrıntılar bilinmediği için sınırlı bir değeri var; yine de Claude Code'u kullanan ya da rakip araç geliştiren mühendisler için gelişmeyi takip etmeye değer bir haber.",
+   "published": "2026-12-04T04:37:12+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "ebc33c83",
+  "f1666a01",
+  "44c962d8"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 132,
+   "teknoloji": 26,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 145
+  },
+  "selected": 27,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 14,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense Tech Daily": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 16,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.67
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.25
+   },
+   "European Security & Defence": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 2,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 1.5
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Morning Dew": {
+    "candidates": 80,
+    "scored": 9,
+    "skipped_text": 2,
+    "published": 6,
+    "avg_score": 3.22
+   },
+   "Naval News": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SemiAnalysis": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: user-interface": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: visual-studio": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.33
+   },
+   "UAS Vision": {
+    "candidates": 8,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 4.0
+   },
+   "UAS Weekly": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Visual Studio Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 4,
+    "avg_score": 3.4
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   }
+  }
+ }
+}
