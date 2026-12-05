@@ -1,0 +1,674 @@
+{
+ "date": "2026-12-05",
+ "issue_no": 18,
+ "generated_at": "2026-12-05T04:56:15.763682+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "18f78299",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/paullovelace/cursor-is-now-grok-build-your-december-7-migration-checklist-749",
+   "title_orig": "Cursor Is Now Grok Build: Your December 7 Migration Checklist",
+   "title_tr": "Cursor artık Grok Build: 7 Aralık geçiş kontrol listesi",
+   "summary_tr": "SpaceXSI ve Cursor, Cursor'ın Grok Build adını alacağını duyurdu. Masaüstü uygulaması yeni adla devam ediyor, terminal aracı yardımcı uygulama olarak kalıyor ve Agents Window baştan yazılarak açık beta'ya çıktı. Yazara göre asıl kritik tarih 7 Aralık: Slack, GitHub, Linear ve Jira'daki @Cursor etiketleri @Build olarak değişiyor; `agent` komutunu çağıran CLI ve API otomasyonları ise değişmeden çalışmaya devam edecek.",
+   "why_tr": "Şablonlarda, otomasyonlarda ve issue formlarında @Cursor geçen ekiplerin bu tarihten önce etiketleri güncellemesi gerekiyor, aksi halde iş akışları aksayabilir.",
+   "published": "2026-12-05T04:54:09+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "dbb2285f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "huggingface.co",
+   "via": "Morning Dew",
+   "url": "https://huggingface.co/blog/qwen4",
+   "title_orig": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "title_tr": "Qwen4-35B-A3B Hugging Face'te: cihaz üzerinde çalışabilen çok kipli MoE modeli",
+   "summary_tr": "Alibaba Qwen Ekibi'nin Qwen4-35B-A3B modeli, metin, görüntü ve video girdisini destekleyen, 1M token bağlam penceresine sahip ve Apache-2.0 lisanslı bir Mixture-of-Experts modeli olarak yayımlandı. Mimaride Gated DeltaNet katmanları, Qwen Sparse Attention ve Per-Layer N-gram Embedding yer alıyor. Model transformers, llama.cpp, vLLM, SGLang ve MLX gibi araçlarda ilk günden destekleniyor; yazıda çalıştırma örnekleri ve H200 üzerinde ölçülen üretim hızları da veriliyor.",
+   "why_tr": "Açık lisanslı, uzun bağlamlı ve çok kipli bir modelin yaygın çıkarım araçlarıyla hemen kullanılabilmesi, yerel veya kendi altyapısında model çalıştıran ekipler için pratik bir seçenek sunuyor.",
+   "published": "2026-12-04T11:45:59+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "e01a236c",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "mzikmund.dev",
+   "via": "Morning Dew",
+   "url": "https://mzikmund.dev/blog/Performance-Improvements-in-Uno-Platform-7-0",
+   "title_orig": "Performance Improvements in Uno Platform 7.0",
+   "title_tr": "Uno Platform 7.0'daki performans iyileştirmeleri",
+   "summary_tr": "Yazar, Uno Platform 7.0'ın Skia veya yeni WebGPU arka ucu üzerinden ortak bir yönetilen render hattı kullanan ilk sürüm olduğunu ve performansı ön plana aldığını anlatıyor. 7.0 geliştirme sürecinde 5.219 commit yapılmış; bunların 151'i perf: türünde. Değişiklikler aynı makinede ve aynı .NET çalışma zamanında 6.7 ile BenchmarkDotNet kullanılarak karşılaştırılıyor. Kaynak metin ölçüm yöntemini anlatıyor, ayrıntılı sonuçları içermiyor (kaynak metin yetersiz).",
+   "why_tr": "Uno Platform kullanan veya değerlendiren mühendisler için sürümün performans iddialarını kendi ortamlarında tekrar ölçebilecekleri bir yöntem ve benchmark deposu sunuyor.",
+   "published": "2026-12-04T11:45:59+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "bf41d047",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/aspire/aspire-configuration-sources/",
+   "title_orig": "Give your team a paved path with Aspire configuration sources",
+   "title_tr": "Aspire yapılandırma kaynaklarıyla ekibiniz için hazır bir yol",
+   "summary_tr": "Aspire 17'deki yapılandırma kaynakları, platform ekibinin bir Git deposundaki aspire.config.json dosyasıyla şablonları, entegrasyon kaynaklarını ve ajan becerilerini tanımlamasına olanak veriyor. Geliştirici aspire new veya aspire init çalıştırdığında CLI ekibin varsayılanlarını kabul etmeyi öneriyor. Kaynak kabul edilmeden önce bir güven uyarısı gösteriliyor, çünkü içerik makinede kod çalıştırabilir veya kodlama ajanını etkileyebilir.",
+   "why_tr": "Yeni projelerde ekip standartlarını wiki'ye bakmadan tutarlı biçimde uygulamak isteyen platform ekipleri için kullanışlı bir mekanizma.",
+   "published": "2026-12-04T11:45:59+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "62a33d6a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "blog.jetbrains.com",
+   "via": "Morning Dew",
+   "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-2026-3/",
+   "title_orig": "TeamCity 2026.3: AI in Builds, Multinode Caches, Pipelines Enhancements, and More",
+   "title_tr": "TeamCity 2026.3: build'lerde AI, çok düğümlü önbellekler ve Pipelines geliştirmeleri",
+   "summary_tr": "TeamCity 2026.3, Codex ve Claude Code komutlarını build adımlarında çalıştıran AI Agents eklentisini getiriyor ve build başına token tüketimini raporluyor. Redis uyumlu dağıtık önbellekler, otomatik güvenlik yaması kurulumu, Pipelines için yürütme zaman aşımı ve ek iş sekmeleri ile Maven 4 desteği de sürümde yer alıyor. Ayrıca pull request dalları build zincirlerinde otomatik taşınıyor; bu şimdilik yalnızca GitHub VCS root'ları için geçerli.",
+   "why_tr": "Çok düğümlü kurulum kullananlar için dağıtık önbellek 2027.2 sürümünden itibaren zorunlu olacağı için önceden planlanması gerekiyor.",
+   "published": "2026-12-03T11:32:44+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    "AI"
+   ]
+  },
+  {
+   "id": "05ab38a3",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+   "title_orig": "Customize Visual Studio with our latest settings updates!",
+   "title_tr": "Visual Studio ayarlarında yeni özelleştirme güncellemeleri",
+   "summary_tr": "Visual Studio 2026'nın birleşik ayarlar deneyimine Fonts & Colors eklendi ve Visual Studio November güncellemesiyle herkese açıldı. Keyboard Shortcuts ise en son Insiders sürümünde deneniyor. Her iki ekran da arama ve kategori gezintisi sunuyor; Fonts & Colors ayrıca settings.json ile senkron çalışıyor, bu sayede değişiklikler dosya üzerinden de düzenlenebiliyor.",
+   "why_tr": "Editör ayarlarını paylaşılabilir ve dosya tabanlı yönetmek isteyen Visual Studio kullanıcıları için kullanışlı bir gelişme.",
+   "published": "2026-12-03T11:32:44+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "4625fcbf",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "bartwullems.blogspot.com",
+   "via": "Morning Dew",
+   "url": "https://bartwullems.blogspot.com/2026/12/managing-copilot-plugins-and.html",
+   "title_orig": "Managing Copilot plugins and marketplaces for your GitHub team",
+   "title_tr": "GitHub ekibiniz için Copilot eklentilerini ve marketplace'leri yönetmek",
+   "summary_tr": "GitHub Copilot, ekip yöneticilerinin ve organizasyon sahiplerinin onaylı Agent Plugin'leri ekip varsayılanı olarak seçmesine izin veriyor. Seçilen eklentiler ekibin doğrudan üyeleri için VS Code, GitHub Copilot app ve Copilot CLI'da varsayılan olarak etkinleşiyor. Kurumsal ve organizasyon politikaları ekip seçimlerinden önce geliyor, üyeler de izin verilen yerde eklentiyi kendi istemcilerinde kapatabiliyor. Yazar, istemciler arasında bazı tutarsızlıklar gördüğünü belirtiyor.",
+   "why_tr": "Eklentileri herkesin elle kurması yerine ekip düzeyinde ortak bir başlangıç noktası tanımlamayı mümkün kılıyor.",
+   "published": "2026-12-04T11:45:59+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "913225f2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "blog.jetbrains.com",
+   "via": "Morning Dew",
+   "url": "https://blog.jetbrains.com/research/2026/12/forecasting-ai-swe/",
+   "title_orig": "Forecasting AI in Software Development: What the Results Show",
+   "title_tr": "Yapay zekâ ve yazılım geliştirme tahminleri: JetBrains yarışmasının sonuçları",
+   "summary_tr": "JetBrains'in Metaculus üzerindeki tahmin yarışmasında 296 katılımcı 6.039 tahmin gönderdi; bu tahminler 2026 Developer Ecosystem Survey sonuçlarıyla karşılaştırıldı. Geliştiricilerin yeniden düzenleme (refactoring) görevini yapay zekâya devretmeye hazır olma oranı tahmin edilen %44 yerine %60, hata ayıklama için ise %34 yerine %46 çıktı. Bulut tabanlı üretken yapay zekâ kullanımına hazırlık ise tahmin edilen %69'un altında, %62 olarak ölçüldü.",
+   "why_tr": "Geliştirici topluluğunun yapay zekâya görev devretme konusundaki tutumunun göreve göre değiştiğini ve genel varsayımların yanıltıcı olabileceğini gösteriyor.",
+   "published": "2026-12-04T11:45:59+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ae0dd6c6",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "commandline.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://commandline.microsoft.com/continuous-improvement-of-agents-evaluation-of-evals/",
+   "title_orig": "Continuous improvement of agents and the evolution of evaluations: From reference answers to definitions of good",
+   "title_tr": "Ajanların sürekli iyileştirilmesi ve değerlendirmelerin evrimi: referans cevaplardan \"iyi\"nin tanımına",
+   "summary_tr": "Yazı, tek doğru cevap varsayan altın veri setlerinin üretken modeller ve ajanlar için yetersiz kaldığını savunuyor. Bunun yerine üretim izlerinden başlayan, alan uzmanlarının rubrik ve görev bazlı kriterler yazdığı, insan odaklı bir öğrenme döngüsü öneriliyor. Değerlendirmede deterministik kontroller, LLM-as-a-judge ve uzman incelemesi birlikte kullanılıyor; yalnızca çıktı değil, ajanın izlediği yol da değerlendiriliyor.",
+   "why_tr": "Üretimde ajan geliştiren ekipler için, referans cevap yerine kriter ve rubrik tabanlı değerlendirme kurmaya dair somut bir çerçeve sunuyor.",
+   "published": "2026-12-04T11:45:59+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "4b38ae31",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/israr-kundi/16-kb-page-size-1-february-2027-fix-your-update-311i",
+   "title_orig": "16 KB page size 1 February 2027: fix your update",
+   "title_tr": "16 KB sayfa boyutu için 1 Şubat 2027: güncellemenizi düzeltin",
+   "summary_tr": "Google'ın rehberine göre API seviyesi 35 ve üzerini hedefleyen uygulamaların 64-bit cihazlarda 16 KB bellek sayfa boyutunu desteklemesi gerekiyor; desteklemeyen güncellemeler 1 Şubat 2027'den itibaren yayımlanamayacak. Gereksinim özellikle yerel (native) kod kullanan uygulamaları ilgilendiriyor. Yazı, APK Analyzer ile .so dosyalarını bulmayı, Android Gradle Plugin ve NDK sürümlerini güncellemeyi, zipalign ile doğrulamayı ve 16 KB emülatörde test etmeyi öneriyor.",
+   "why_tr": "Native kütüphane veya SDK içeren Android uygulamalarının güncellemeleri bu tarihten sonra Play'de engellenebileceği için derleme ve bağımlılıkların şimdiden kontrol edilmesi gerekiyor.",
+   "published": "2026-12-05T04:53:09+00:00",
+   "tags": [
+    "Mobile and Game Development"
+   ]
+  },
+  {
+   "id": "2046f5e5",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 4,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/obra/superpowers",
+   "title_orig": "obra/superpowers",
+   "title_tr": "obra/superpowers: kodlama ajanları için beceri tabanlı geliştirme metodolojisi",
+   "summary_tr": "Superpowers, kodlama ajanlarına birleştirilebilir beceriler ve başlangıç talimatları sağlayan bir yazılım geliştirme metodolojisi. Ajan kod yazmaya atlamak yerine önce amacı soruyor, tasarımı onaylatıyor, ardından plan çıkarıp alt ajanlarla görevleri yürütüyor; süreçte TDD, YAGNI ve DRY vurgulanıyor. Claude, Codex, Cursor ve diğer birçok ortam için kurulum seçenekleri sunuluyor.",
+   "why_tr": "Kodlama ajanlarını plansız çalıştırmak yerine tasarım, test ve inceleme adımlarına bağlayan hazır bir iş akışı arayan mühendisler için bir başlangıç noktası olabilir.",
+   "published": null,
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "956bebda",
+   "topic": "teknoloji",
+   "kind": "preview",
+   "score": 3,
+   "source": "SemiAnalysis",
+   "via": "",
+   "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+   "title_orig": "No Red Flags: Jensen Is Back, But Things Have Changed",
+   "title_tr": "Nvidia çip kaçakçılığı ve ABD'nin yeni ihracat kuralları: Jensen yeniden koltukta, ama ortam değişti",
+   "summary_tr": "SemiAnalysis, ticaret istatistiklerindeki Tayvan–Çin uyuşmazlığına dayanarak kısıtlı Nvidia çiplerinin önemli bir bölümünün Güneydoğu Asya üzerinden Çin'e ulaştığını savunuyor. Yazıya göre 2026'da en az ~11 milyar dolarlık bir değer söz konusu. BIS'in 19 Kasım tarihli geçici kuralı uzaktan erişimi de ihracat sayıp beş ülkeyi lisans kapsamına ekliyor. Kaynak metin yarıda kesildiği için çip, fab ve model bazındaki analiz ile tahminler görünmüyor.",
+   "why_tr": "AI donanımı tedarik zincirini ve bulut kapasitesini etkileyebilecek lisans ve uzaktan erişim kurallarını önceden görmek, altyapı planlayan mühendisler için işe yarar.",
+   "published": "2026-12-04T22:19:30+00:00",
+   "tags": []
+  },
+  {
+   "id": "1d35184a",
+   "topic": "teknoloji",
+   "kind": "preview",
+   "score": 3,
+   "source": "SemiAnalysis",
+   "via": "",
+   "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+   "title_orig": "Cybersecurity Monday: The COVID Moment Is Here",
+   "title_tr": "Siber güvenlik için \"COVID anı\": RSA söylentileri ve yapay zekâ destekli savunma pazarı",
+   "summary_tr": "SemiAnalysis, RSA ve post-kuantum algoritmalarına dair söylentilerin doğrulanması hâlinde aceleyle yapılacak, büyük ölçüde yapay zekâ eliyle yazılan bir kriptografik geçişin riskli olacağını ve FAA ile NSA örneklerindeki gibi kesintilere yol açabileceğini öne sürüyor. Yazar, AI laboratuvarlarının siber savunmayı 2027'de 50 milyar doları aşan bir gelire dönüştüreceğini tahmin ediyor. RSA'nın TLS sertifikalarında, kod imzalamada, girişlerde ve DNS/e-posta doğrulamasında kullanıldığı anlatılıyor. Kaynak metin yarıda kesildiği için kalan ayrıntılar yok. Söylentiler ve tahminler kanıtlanmış olgu olarak sunulmuyor.",
+   "why_tr": "RSA tabanlı imza ve sertifika bağımlılıklarını envanterleyip kriptografik çeviklik planı yapmak için somut bir gerekçe sunuyor, ancak iddialar henüz doğrulanmış değil.",
+   "published": "2026-11-30T13:22:31+00:00",
+   "tags": []
+  },
+  {
+   "id": "24857bae",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+   "title_orig": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
+   "title_tr": "Türk Donanması TCG İstanbul'dan SIPER-1D kalifikasyon atışı yaptı",
+   "summary_tr": "Türk Donanması, TCG İstanbul fırkateynindeki MİDLAS dikey fırlatma sisteminden uzun menzilli SIPER-1D hava savunma füzesiyle test ve kalifikasyon atışı yaptı. Atış Sinop açıklarında Karadeniz'de gerçekleşti ve bakanlık füzenin hedef uçağı vurduğu görüntüleri paylaştı. Angajman menzili, irtifa ve hedef profili açıklanmadı. Eylül 2025'teki önceki MİDLAS atışı ise karadan yapılmıştı.",
+   "why_tr": "Standart arayüzlü, gemi altı konteynerli bir fırlatıcının farklı füze türlerini entegre edebilmesi, modüler silah entegrasyonu mimarisi açısından ilgi çekici bir örnek.",
+   "published": "2026-12-04T14:02:27+00:00",
+   "tags": []
+  },
+  {
+   "id": "bfe0d0c8",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Air & Space Forces Magazine",
+   "via": "",
+   "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+   "title_orig": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
+   "title_tr": "ABD F-16'sı Hürmüz Boğazı yakınında düştü, pilot insansız deniz aracıyla kurtarıldı",
+   "summary_tr": "Bir ABD Hava Kuvvetleri F-16'sı 4 Aralık'ta Hürmüz Boğazı yakınında düştü. Pilot bir insansız deniz aracı tarafından kurtarıldı, ardından arama-kurtarma helikopterleri tarafından alındı. Uçağın İran tarafından vurulup vurulmadığı ya da başka bir arıza nedeniyle mi düştüğü belli değil. Haberde, çatışma boyunca en az 80 uçağın hasar gördüğü de belirtiliyor.",
+   "why_tr": "Bu madde doğrudan yazılım mühendisliğiyle ilgili değil; bölgesel çatışmanın seyrini ve insansız araçların kurtarma görevlerindeki rolünü izlemek isteyenler için bağlam sunuyor.",
+   "published": "2026-12-04T23:23:33+00:00",
+   "tags": []
+  },
+  {
+   "id": "caf59a62",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+   "title_orig": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+   "title_tr": "NATO, 2027'de ilk operasyonel kabiliyet hedefiyle Doğu Kanadı insansız hava aracı karşıtı girişimini başlatıyor",
+   "summary_tr": "NATO'nun Eastern Flank Deterrence Initiative girişimi, 2027'de drone karşıtı operasyonlar için ilk operasyonel kabiliyete ulaşmayı hedefliyor. Girişim açık kaynaklı bir veri omurgasına dayanıyor; 12 müttefik ülke bu omurgaya alındı ve Romanya'da üç sensör, beş kişilik bir ekiple yaklaşık dört günde entegre edildi. Sensör, karıştırıcı veya önleyici üreten firmaların verisinin NATO'da bu omurgaya aktarılması bekleniyor.",
+   "why_tr": "Kodu GitHub'da herkese açık bir veri omurgası ve üreticilere getirilen veri entegrasyonu beklentisi, birlikte çalışabilirlik ve açık standartlarla ilgilenen mühendisler için önemli.",
+   "published": "2026-12-04T10:34:46+00:00",
+   "tags": []
+  },
+  {
+   "id": "340050a2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
+   "title_orig": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+   "title_tr": "Fransız Donanması Brest'te SLAM-F insansız deniz araçları filosunu kurdu",
+   "summary_tr": "Fransız Donanması, 2 Aralık 2026'da Brest'te Atlantik İnsansız Deniz Araçları Filosu'nu (FADN) ve Thales'in teslim ettiği kıyı operasyon merkezini açtı. Merkez, SLAM-F programı kapsamında insansız yüzey ve su altı araçlarının mayın karşı tedbir görevlerini yönetiyor. Thales'e göre sistem bölge temizleme süresini dörde bir azaltıyor ve mayınları yüzde 99 doğrulukla sınıflandırıyor. Amiral Cluzel, insansız sistemleri mevcut savaş gemilerinin yerine değil onlarla birlikte kullanma yaklaşımını vurguladı.",
+   "why_tr": "Yapay zekâ destekli analiz ve açık mimarili görev planlamayı birleştiren, sahada çalışan bir insansız sistem yığını örneği sunuyor.",
+   "published": "2026-12-04T09:28:54+00:00",
+   "tags": []
+  },
+  {
+   "id": "88c00750",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/leonardo-uk-demonstrates-mips-defeating-drones-and-rpgs-in-ajax-and-jackal-live-fire-trials/",
+   "title_orig": "Leonardo UK demonstrates MIPS defeating drones and RPGs in Ajax and Jackal live-fire trials",
+   "title_tr": "Leonardo UK'in MIPS sistemi Ajax ve Jackal denemelerinde drone ve RPG'leri etkisiz hale getirdi",
+   "summary_tr": "Leonardo UK'e göre İngiltere için geliştirilen Modular Integrated Protection System (MIPS), Ajax ve Jackal araçlarındaki canlı atış denemelerinde küçük drone'ları ve roketatar mühimmatını etkisiz hale getirdi. Sistem, farklı sensör ve karşı tedbirleri ortak bir tasarımda birleştiriyor. Programın mevcut aşaması, ileride yeni koruma ekipmanlarının eklenmesine izin verecek bir kontrolcü modül sunmayı hedefliyor.",
+   "why_tr": "Açık mimariyle sonradan yeni bileşen eklenebilen modüler bir kontrol katmanı tasarımı, uzun ömürlü sistemlerde genişletilebilirlik açısından öğretici.",
+   "published": "2026-12-04T16:37:57+00:00",
+   "tags": []
+  },
+  {
+   "id": "9832a15c",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/",
+   "title_orig": "Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems",
+   "title_tr": "Naval Group ve ASMAR otonom deniz sistemleri için mutabakat zaptı imzaladı",
+   "summary_tr": "Naval Group ve ASMAR, 2 Aralık 2026'da işbirliklerini denizaltıların ötesine taşıyarak insansız deniz sistemlerini kapsayan bir mutabakat zaptı imzaladı. ASMAR gemi inşa, bakım ve modernizasyon deneyimini, Naval Group ise insansız sistemler ve karmaşık sistem entegrasyonu uzmanlığını getirecek. Metin somut bir ürün, takvim veya bütçe belirtmiyor; yalnızca çözümlerin araştırılacağını söylüyor.",
+   "why_tr": "Kaynak metin yetersiz olduğundan teknik ayrıntı yok; yalnızca sektördeki otonom sistemler yönündeki ortaklık eğilimini gösteriyor.",
+   "published": "2026-12-03T18:38:42+00:00",
+   "tags": []
+  },
+  {
+   "id": "308d5cb0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
+   "title_orig": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
+   "title_tr": "Orta Doğu'ya onlarca VAMPIRE drone savar sistemi ve APKWS roketi gönderiliyor",
+   "summary_tr": "ABD Ordusu, Ukrayna'ya verilen silahların yerine koyma programından kalan tasarrufla yaklaşık 30 milyon dolar yeniden programlayarak 35 VAMPIRE sistemi için 840 lazer güdümlü APKWS roketi alıyor. Bütçe belgesine göre roketlerin birim maliyeti yaklaşık 35.000 dolar olup bu, AIM-120 ve AIM-9X gibi füzelere kıyasla çok daha ucuz. Sevkiyat, ABD ile İran arasındaki çatışmanın yeniden şiddetlendiği bir dönemde yapılıyor. Kaynak metin sonunda kesilmiş durumda.",
+   "why_tr": "Ucuz mühimmatla ucuz drone'lara karşı savunmanın maliyet dengesi, savunma sistemleri tasarımında birim maliyetin neden belirleyici olduğunu gösteriyor.",
+   "published": "2026-12-03T21:01:06+00:00",
+   "tags": []
+  },
+  {
+   "id": "94e762c0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DefenseScoop",
+   "via": "",
+   "url": "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations/",
+   "title_orig": "AFWERX moves to operationalize counter-drone analytics prototype as unauthorized incursions surge",
+   "title_tr": "AFWERX, drone ihlallerini analiz eden platformu operasyonel hale getirmeye çalışıyor",
+   "summary_tr": "Hava Kuvvetleri, Base Operations adlı girişimin drone karşıtı analitik platformuyla olan sözleşmeyi 2028 başına kadar en fazla 2 milyon dolar artırdı. Platform, farklı üslerden gelen sensör ve telemetri verisini yapay zekâyla ilişkilendirip sınıflandırarak komutanlara öneri sunmayı amaçlıyor. Şirket, bugün bu işin çoğunun elektronik tablolar ve elle hazırlanan sunumlarla yapıldığını belirtiyor.",
+   "why_tr": "Çok sayıda dağınık sensör verisini tek bir analiz katmanında birleştirme sorunu, veri entegrasyonu ve korelasyon çalışan mühendisler için tanıdık bir problem.",
+   "published": "2026-12-04T21:39:08+00:00",
+   "tags": []
+  },
+  {
+   "id": "b1ac9d12",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+   "title_orig": "US Army to prioritize plug-and-play features in spending on new weapons",
+   "title_tr": "ABD Ordusu yeni silah alımlarında tak-çalıştır modülerliğe öncelik verecek",
+   "summary_tr": "Ordu Müsteşarı Mike Obadal, kapalı tescilli arayüzlerin tek tedarikçiye bağımlılık yarattığını söyleyerek modülerlik ve açık sistem mimarisini edinim stratejisinin temeli yaptıklarını açıkladı. Sensör, drone ve drone karşıtı sistemler için kısa geliştirme döngüleri ve erken sahaya sürme öngörülüyor. Üç yatırım önceliği uzun menzilli ağ destekli ateş, yapay zekâ destekli yazılım ve taktik otonomi olarak sıralandı.",
+   "why_tr": "Açık mimari ve değiştirilebilir bileşenler konusundaki kurumsal tercih, tedarikçi bağımlılığından kaçınma tartışmalarına somut bir örnek oluşturuyor.",
+   "published": "2026-12-04T19:10:10+00:00",
+   "tags": []
+  },
+  {
+   "id": "a6d46d41",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/dominion-dynamics-to-build-drone-minehunter-for-royal-canadian-navy-citing-lessons-from-ukraine-and-iran/",
+   "title_orig": "Dominion Dynamics to build drone minehunter for Royal Canadian Navy, citing lessons from Ukraine and Iran",
+   "title_tr": "Dominion Dynamics, Kanada Kraliyet Donanması için insansız mayın avlama aracı geliştirecek",
+   "summary_tr": "Geçen yıl kurulan Dominion Dynamics, Kanada Kraliyet Donanması için mürettebatsız bir mayın avlama aracı yapmak üzere 17 milyon Kanada doları değerinde sözleşme kazandı; seçenekler kullanılırsa tutar 67,3 milyon dolara çıkabilir. İlk çalışır prototipin 11 ay içinde teslimi hedefleniyor. Sistemin görev otonomisi, komuta kontrol ve planlamayı yürüten Kanada kontrollü AuraNet yazılımına dayanıyor ve en az 10 yıl boyunca güncellenebilecek.",
+   "why_tr": "Egemen kontrolde, ömür boyu güncellenebilir otonomi yazılımı yaklaşımı ve kısa teslim süresi, hızlı yazılım odaklı savunma projelerinin nasıl kurgulandığını gösteriyor.",
+   "published": "2026-12-04T23:07:30+00:00",
+   "tags": []
+  },
+  {
+   "id": "a780bd0e",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/resenteeism-cagi-beden-ofiste-ruh-baska-bir-yerde",
+   "title_orig": "Resenteeism Çağı: Beden Ofiste, Ruh Başka Bir Yerde",
+   "title_tr": "Resenteeism Çağı: Bedeni Ofiste, Zihni Başka Yerde Çalışanlar",
+   "summary_tr": "Kaynak metin yetersiz; yalnızca kısa bir ön izleme var. Bu ön izlemeye göre iş dünyasındaki asıl risk çalışanların işten ayrılması değil, kurumda kalmayı sürdürürken organizasyonla bağlarını sessizce yitirmesi.",
+   "why_tr": "Ekip bağlılığı ve çalışan katılımı konusuyla ilgilenen mühendisler için ilgi çekici olabilir, ancak ön izleme ayrıntı vermediği için içerik hakkında kesin bir değerlendirme yapılamıyor.",
+   "published": "2026-12-05T04:55:43+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "2046f5e5",
+  "24857bae",
+  "bfe0d0c8"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 141,
+   "teknoloji": 24,
+   "jeopolitik": 1,
+   "liderlik": 20,
+   "savunma": 146
+  },
+  "selected": 24,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Breaking Defense": {
+    "candidates": 15,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Defense Tech Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "DroneLife": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "European Security & Defence": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 4.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Morning Dew": {
+    "candidates": 79,
+    "scored": 8,
+    "skipped_text": 0,
+    "published": 8,
+    "avg_score": 3.0
+   },
+   "Naval News": {
+    "candidates": 9,
+    "scored": 6,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "SavunmaSanayiST": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SemiAnalysis": {
+    "candidates": 3,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: visual-studio": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: winforms": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "UAS Weekly": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Visual Studio Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
