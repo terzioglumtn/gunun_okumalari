@@ -1,0 +1,525 @@
+{
+ "date": "2026-12-07",
+ "issue_no": 20,
+ "generated_at": "2026-12-07T04:56:15.045786+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "795d680d",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/anbowork/why-claude-code-ignores-your-claudemd-and-what-to-use-instead-3gn8",
+   "title_orig": "Why Claude Code Ignores Your CLAUDE.md (and What to Use Instead)",
+   "title_tr": "Claude Code CLAUDE.md'yi Neden Yok Sayıyor ve Yerine Ne Kullanılmalı",
+   "summary_tr": "CLAUDE.md modele bağlam sağlar ancak bir cümleyi otomatik olarak zorunlu bir kurala çevirmez. Yazı, repo genelindeki bilgiler için CLAUDE.md'yi, yola özgü kurallar için paths filtreli .claude/rules/ dosyalarını, istek üzerine çalışan görevler için skill'leri, modelin karar vermesine gerek kalmadan çalışacak komutlar için hook'ları önerir. Hook'lar araç adlarıyla eşleşir ve işlem sonrası çalışır; birleştirilmeden önce zorunlu olması gereken kontroller için ise CI'da zorunlu kontrol önerilir.",
+   "why_tr": "Claude Code'a yazdığınız talimatların hangi durumda yalnızca rehberlik, hangi durumda gerçek bir zorlama olduğunu ayırt etmek, kalite kontrollerinin atlanmasını önler.",
+   "published": "2026-12-07T04:49:22+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "1fb256ce",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/cursor/plugins",
+   "title_orig": "cursor/plugins",
+   "title_tr": "cursor/plugins: Cursor için resmi eklentiler",
+   "summary_tr": "Depo, popüler geliştirici araçları, framework'ler ve SaaS ürünleri için resmi Cursor eklentilerini barındırıyor. Her eklenti, depo kökünde kendi .cursor-plugin/plugin.json manifestosuna sahip ayrı bir dizindir. Kökteki marketplace.json ise tüm eklentileri listeleyen çoklu eklenti marketplace'i işlevi görür; kaynak metin bunun dışında ayrıntı vermediği için yetersizdir.",
+   "why_tr": "Cursor kullanan mühendisler için eklenti yapısının ve resmi eklenti kaynağının nerede olduğunu gösterir, ancak ayrıntılar için deponun incelenmesi gerekir.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "b2f70309",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/nvidia-ceosu-jensen-huangin-komite-oturumunun-ozeti-hatirlamiyorum-ve-bilmiyorum-oldu/",
+   "title_orig": "Nvidia CEO’su Jensen Huang’ın komite oturumunun özeti “hatırlamıyorum” ve “bilmiyorum” oldu",
+   "title_tr": "Jensen Huang'ın Kongre komitesi oturumunda sık sık 'hatırlamıyorum' demesi",
+   "summary_tr": "Nvidia CEO'su Jensen Huang, ABD Temsilciler Meclisi Dış İlişkiler Komitesi ile Çin Özel Komitesi'nin kapalı oturumunda yeminli ifade verdi. Komitenin açıklamasına göre Huang 138 kez 'hatırlamıyorum', 122 kez 'bilmiyorum' diyerek soruları geçiştirdi. Huang daha önceki ifadesinde Nvidia'nın ihracat kontrollerine uyduğunu, çipleri yasa dışı yollarla Çin'e sokan müşterilere satış yapmadığını söylemişti. Singapur merkezli Megaspeed ve eski yöneticisi Alice Huang ile ilgili sorulara da bu çerçevede yanıt verdi.",
+   "why_tr": "Yapay zeka çiplerinin ihracat kontrolleri ve olası kaçakçılığı, bu donanıma bağımlı altyapı ve tedarik planlarını doğrudan etkileyebilecek bir düzenleme ve itibar riski taşıyor.",
+   "published": "2026-12-06T10:01:18+00:00",
+   "tags": []
+  },
+  {
+   "id": "2c6a4ff3",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Yapay Bülten",
+   "via": "",
+   "url": "https://bulten.yapaybulten.com/p/yapay-bulten-130",
+   "title_orig": "Yapay Bülten: 130",
+   "title_tr": "Yapay Bülten 130: NSA'nın şifreleme uyarısı, Nvidia soruşturması ve model duyuruları",
+   "summary_tr": "Haftalık bültende NSA'nın, öncü yapay zeka şirketlerinin şifreleme sistemlerini etkileyen keşiflerini bildirmesi üzerine kurumlara post-kuantum kriptografiye acil geçiş çağrısı yaptığı aktarılıyor. OpenAI ve Anthropic bu zayıflıkları bağımsız olarak bulduklarını doğrulayıp sistemlerini 2027'nin ilk yarısına kadar taşıyacaklarını duyurdu. Nvidia tarafında Huang'ın ifadesi, SEC'e bildirilen iç kontrol zayıflıkları ve hisse düşüşü öne çıkıyor. Bültende ayrıca Amazon'un açık ağırlıklı Ergo modeli, DeepSeek'in risk politikası, Qwen4-35B-A3B ve Gemini 4 Live gibi duyurulara yer veriliyor.",
+   "why_tr": "Post-kuantum şifrelemeye geçiş takvimi ve yeni açık ağırlıklı modellerin çıkışı, güvenlik ve model seçimi kararlarını yakından ilgilendiriyor.",
+   "published": "2026-12-06T07:01:50+00:00",
+   "tags": []
+  },
+  {
+   "id": "35733073",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/sivil-teknolojilerin-silahlastirilmasi",
+   "title_orig": "Sivil Teknolojilerin Silahlaştırılması",
+   "title_tr": "Sivil Teknolojilerin Silahlaştırılması: Küme Vakfı yuvarlak masa değerlendirmesi",
+   "summary_tr": "Yuvarlak masa toplantısında sivil ve askeri teknoloji arasındaki ayrımın fiilen ortadan kalktığı, siber güvenliğin ulusal güvenlik ve egemenlik ekseninde şekillendiği vurgulandı. Bağımlılığın tamamen giderilmesi gerçekçi bulunmadı. Bunun yerine riskleri yönetmeye dayanan bir siber dayanıklılık yaklaşımı önerildi. Orta ölçekli aktörler için tam kapanma ile sınırsız açıklık arasında 'seçici geçirgenlik' ve büyük teknoloji şirketleriyle seçici ortaklıklar öne çıktı. Kurumsal kapasitenin, hukuki ve sivil uzmanlığın ve çalışan farkındalığının güçlendirilmesi de gerekli görüldü.",
+   "why_tr": "Teknoloji bağımlılığı, dayanıklılık ve sağlayıcı çeşitlendirmesi konusunda politika düzeyindeki tartışmaları, mimari ve tedarikçi kararlarının bağlamı olarak görmek açısından faydalı.",
+   "published": "2026-12-05T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "dc84fd27",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/youtube-artik-tamamen-yapay-zekayla-uretilen-sarkilara-abonelik-gelirlerinden-pay-vermeyecek/",
+   "title_orig": "YouTube artık tamamen yapay zekayla üretilen şarkılara abonelik gelirlerinden pay vermeyecek",
+   "title_tr": "YouTube, tamamen yapay zekayla üretilen şarkıları abonelik gelirinden çıkarıyor",
+   "summary_tr": "YouTube Music Premium ve YouTube Premium abonelik ücretlerinden oluşan telif havuzundan artık yalnızca insan emeğiyle üretilen ya da kısmen yapay zeka desteği alan parçalar pay alabilecek. Tamamen yapay zekayla üretilen şarkılara bu gelirlerden ödeme yapılmayacak. Platform ayrıca sanatçıların seslerini taklit eden yapay zeka içeriklerini tespit etmek için otomatik tarama altyapısını devreye almaya başladığını belirtiyor.",
+   "why_tr": "Üretken yapay zeka çıktılarının platformlarda nasıl para kazanabileceğine dair somut bir politika örneği olduğu için, bu alanda ürün geliştiren mühendisler açısından dikkate değer.",
+   "published": "2026-12-06T09:41:44+00:00",
+   "tags": []
+  },
+  {
+   "id": "76c67294",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/g-skillin-resmi-internet-sitesi-uzerinden-kotu-amacli-yazilim-dagitildi/",
+   "title_orig": "G.SKILL’in resmi internet sitesi üzerinden kötü amaçlı yazılım dağıtıldı",
+   "title_tr": "G.SKILL'in resmi sitesi üzerinden zararlı yazılım dağıtıldı",
+   "summary_tr": "G.SKILL'in internet sitesine yapılan saldırıda, Trident Z, Trident Z5 ve Ripjaws M5 serisi RAM'lerin aydınlatmasını yöneten 'Trident Z Lighting Control' yazılımının resmi indirme bağlantısı değiştirildi. Saldırganların yönlendirdiği zararlı yazılım uzaktan kod çalıştırıp önemli bilgileri çalabiliyor. Şirketin indirme bağlantılarını kaldırdığı aktarılıyor, ancak henüz resmi bir açıklama yapmadığı belirtiliyor.",
+   "why_tr": "Resmi kaynaktan indirilen sürücü ve yardımcı yazılımların da tedarik zinciri saldırısı vektörü olabileceğini ve bu tür araçların doğrulanması gerektiğini hatırlatıyor.",
+   "published": "2026-12-06T09:19:40+00:00",
+   "tags": []
+  },
+  {
+   "id": "067c48fb",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Air & Space Forces Magazine",
+   "via": "",
+   "url": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+   "title_orig": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+   "title_tr": "CENTCOM: İran yakınında düşen F-16'yı başka bir ABD uçağı vurdu",
+   "summary_tr": "CENTCOM, 4 Aralık'ta İran yakınında düşen F-16'nın başka bir ABD uçağının hatalı hedeflemesi yüzünden düştüğünü açıkladı. Olayı bilenlere göre vuran uçak da büyük olasılıkla bir F-16'ydı ve iki uçak Hürmüz Boğazı çevresinde İran füze ve dronlarına karşı gemileri ve ABD güçlerini koruyordu. Pilot kurtarıldı ve durumu iyi. Pentagon bundan sonra \"friendly fire\" yerine \"incorrect targeting\" terimini kullanacağını duyurdu. Soruşturma sürüyor.",
+   "why_tr": "Yoğun tehdit ortamında hedefleme hatalarının ve dost ateşinin operasyonel bir risk olarak öne çıktığını gösteriyor; olayın teknik nedeni ise henüz açıklanmadı.",
+   "published": "2026-12-07T01:24:47+00:00",
+   "tags": []
+  },
+  {
+   "id": "e4cfdd45",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+   "title_orig": "New Details On China’s Orbital Missile Interceptor Test From America’s Top  Commander In The Pacific",
+   "title_tr": "Pasifik Komutanı: Çin'in uzaydan füze önleme testi doğrulandı",
+   "summary_tr": "Adm. Paparo, Çin'in Shiyan-33 uydusundan yaptığı füze önleyici silah denemesini doğruladı. Denemenin Ekim'de yapıldığı bildirilmişti. Çin'in bunu bir karadan havaya atışla gizlemeye çalıştığını söyledi, ancak denemenin işe yarayıp yaramadığı belirsiz. Hava Kuvvetleri Bakanı Meink de Çin'in kabiliyetlerinden çok teslim hızının şaşırtıcı olduğunu belirtti. Meink'e göre ABD yılın son üç ayında 200'den fazla uydu fırlatıyor.",
+   "why_tr": "Uzayın silahlanması artık somut bir test verisine dayanıyor ve bu durum uydu tabanlı sistemlere bağımlı yazılım ve altyapı için tehdit modelini etkileyebilir.",
+   "published": "2026-12-05T20:53:01+00:00",
+   "tags": []
+  },
+  {
+   "id": "bf144ab4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-air-force-moves-to-arm-f-15ex-with-lrasm-giving-the-combat-proven-eagle-family-a-new-anti-ship-role/",
+   "title_orig": "U.S. Air Force moves to arm F-15EX with LRASM, giving the combat-proven Eagle family a new anti-ship role",
+   "title_tr": "ABD Hava Kuvvetleri F-15EX'i LRASM ile donatmaya hazırlanıyor",
+   "summary_tr": "ABD, Boeing'in F-15EX uçağına Lockheed Martin'in AGM-158C LRASM gemi savar füzesini entegre etmek için çalışma başlattı. Yüklenicilerle görüşmelerin Aralık'ın ikinci yarısında başlaması bekleniyor. Haberde ayrıca Boeing ile 131,2 milyar dolara kadar çıkan çerçeve anlaşma, İsrail'e F-15IA siparişi, yedinci üretim partisi ve Kadena'daki ilk kalıcı yurt dışı konuşlanma anlatılıyor. Kaynak metin sonunda kesilmiş.",
+   "why_tr": "F-15EX'in hava savunmasından deniz ve yer taarruzuna uzanan rolü, platformun entegrasyon ve tedarik yükünün büyüdüğünü gösteriyor.",
+   "published": "2026-12-06T23:07:48+00:00",
+   "tags": []
+  },
+  {
+   "id": "8cce125c",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/akinci-200-km-oteden-dev-kargo-ucagini-vurdu/",
+   "title_orig": "AKINCI 200 Km Öteden Dev Kargo Uçağını Vurdu",
+   "title_tr": "Sudan Ordusu'nun AKINCI'sı Nyala'da RSF'ye ait Il-76'yı vurdu",
+   "summary_tr": "Sudan ordusu, 6 Aralık sabahı Nyala Havalimanı'nda RSF'ye malzeme taşıdığını söylediği bir kargo uçağını imha ettiğini duyurdu. Ordu yanlısı kaynaklar saldırıyı AKINCI TİHA'ya, yaklaşık 200 km mesafeye ve uçaktaki tüm mürettebatın ölümüne bağlıyor. Kullanılan mühimmat resmen açıklanmadı. Uçak, BAE bağlantılı Batot Air'in işlettiği Il-76TD olarak anılıyor. BAE, RSF'ye silah verdiği iddialarını reddediyor.",
+   "why_tr": "Bu bilgiler büyük ölçüde ordu yanlısı kaynaklara dayanıyor; yine de silahlı İHA'ların lojistik hedeflere karşı kullanımına dair bir örnek sunuyor.",
+   "published": "2026-12-06T15:04:36+00:00",
+   "tags": []
+  },
+  {
+   "id": "d851634f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/06/hangars-were-meant-to-protect-russias-kinzhal-carriers-at-savasleyka-they-burned-reportedly-with-the-aircraft-still-inside/",
+   "title_orig": "Hangars were meant to protect Russia’s Kinzhal carriers. At Savasleyka they burned, reportedly with the aircraft still inside",
+   "title_tr": "Savasleyka'daki hangarlar yandı, Kinzhal taşıyıcı uçaklar kaybedilmiş olabilir",
+   "summary_tr": "Ukraynalı bir izleme kanalı, uydu görüntülerine dayanarak Savasleyka hava üssündeki hangarların yandığını bildirdi. Kanala göre üç MiG-31I ve bir Su-34 hangarda imha oldu, ikinci bir Su-34 de hasar gördü. Bu rakamlar Ukrayna Genelkurmayı'nın 25 Kasım'daki ön açıklamasındaki beş uçakla örtüşüyor. Haberde ayrıca Kinzhal üretiminin azaldığı yönündeki Ukrayna istihbaratı iddialarına yer veriliyor.",
+   "why_tr": "Kayıplar tek bir kanalın verilerine dayanıyor ve bağımsız olarak doğrulanmış değil; bu yüzden bir iddia olarak okunmalı.",
+   "published": "2026-12-06T16:56:45+00:00",
+   "tags": []
+  },
+  {
+   "id": "dd056cc3",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/06/fbi-local-police-578-drones-detected-32-mitigated-since-july/",
+   "title_orig": "FBI: Local Police Detected 578 Drones Since July, Mitigated 32",
+   "title_tr": "FBI: Yerel polis Temmuz'dan beri 578 dron tespit etti, 32'sine müdahale etti",
+   "summary_tr": "FBI yetkilisi Kowalski'ye göre 14 eyalette yerel polis, SAFER SKIES Yasası'nın yetkisiyle 73 operasyon yürüttü. Bu operasyonlarda 578 dron tespit edildi ve 32 müdahale yapıldı. Yetki için gereken akreditasyonu şu ana kadar yalnızca 43 kurum tamamladı. Daha ileri müdahale eğitimini 95 kurumdan 125 memur bitirdi. Yazar, 32 müdahalenin ne olduğunun açıklanmasını ve akreditasyondaki yavaşlığın sorgulanmasını istiyor.",
+   "why_tr": "Dron karşı önlemlerinin hukuki ve idari süreçlerinin sahada nasıl uygulandığını gösteriyor; dron geliştiren veya uçuran mühendisler için düzenleyici bir bağlam sağlıyor.",
+   "published": "2026-12-06T21:43:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "34428eb3",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/05/dji-mandamus-fcc-ordered-to-answer/",
+   "title_orig": "FCC Ordered to Answer DJI's Bid to Force a Covered List Ruling",
+   "title_tr": "Ninth Circuit, FCC'den DJI'ın Covered List başvurusuna yanıt vermesini istedi",
+   "summary_tr": "Ninth Circuit, 3 Aralık'ta FCC'ye DJI'ın mandamus dilekçesine yanıt verme emri verdi. Dilekçe, DJI'ın 21 Ocak'ta yaptığı yeniden değerlendirme talebine karar verilmesini istiyor. Emir esasa dair bir karar değil ve DJI listeden çıkmış olmuyor. FCC ayrıca davadan ABD'nin çıkarılmasını talep etti. DJI, listenin 2026'da kendisine 1,56 milyar dolara mal olacağını öngörüyor.",
+   "why_tr": "Listede kaldığı sürece DJI'ın yeni ekipmanları FCC onayı alamıyor; bu durum dron donanımına dayanan ürün ve projeleri etkiliyor.",
+   "published": "2026-12-05T16:29:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "3c92e39b",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/covenant-raises-500-million-at-4-billion-valuation-to-build-10000-anthem-strike-missiles-a-year/",
+   "title_orig": "Covenant raises $500 million at $4 billion valuation to build 10,000 Anthem strike missiles a year",
+   "title_tr": "Covenant 4 milyar dolar değerlemeyle 500 milyon dolar yatırım aldı",
+   "summary_tr": "Washington merkezli Covenant, Andreessen Horowitz liderliğinde 500 milyon dolar yatırım aldı ve değerlemesi 4 milyar dolara ulaştı. Şirket, Anthem uzun menzilli saldırı silahını seri üretmeyi ve yakında binlerce adet teslim etmeyi hedefliyor. ABD Ordusu, ABD Donanması ve Danimarka müşteri, Almanya ise son eklenen alıcı. Dallas, Leipzig ve İsrail'deki üç tesisle yılda 10.000 Anthem üretmek amaçlanıyor.",
+   "why_tr": "Savunma sektöründe seri üretim ve düşük maliyetli tasarımın yatırımcı çekmeye başladığını gösteriyor.",
+   "published": "2026-12-06T17:40:22+00:00",
+   "tags": []
+  },
+  {
+   "id": "2ece06f8",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+   "title_orig": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+   "title_tr": "SIPRI: Küresel silah sanayii geliri 2025'te rekora ulaştı",
+   "summary_tr": "SIPRI'ye göre en büyük 100 silah üreticisinin toplam geliri 2025'te yüzde 7,7 artarak 766 milyar dolara çıktı. Avrupalı şirketler yüzde 13 büyüyerek 182 milyar dolara, ABD'li şirketler ise yüzde 3,6 artışla 352 milyar dolara ulaştı. Anduril ve Palantir ilk kez listeye girdi ve en hızlı büyüyenler arasında yer aldı. Rakamların tahmin olduğu ve belirsizlik taşıdığı da belirtiliyor.",
+   "why_tr": "Savunma sektöründe yapay zekâ odaklı yazılım şirketlerinin payının arttığını gösteriyor; bu durum sektörde mühendislik talebini etkileyebilir.",
+   "published": "2026-12-06T23:01:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "55276254",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/06/5th-heavy-mechanized-brigade/",
+   "title_orig": "Drones turned tanks into prey. These Ukrainian units decided to attack with them anyway",
+   "title_tr": "Dronlar tankları av yaptı; bazı Ukrayna birlikleri yine de tankla saldırıyor",
+   "summary_tr": "FPV dronlar yüzünden iki taraf da tanklarını büyük oranda geride tutarken, Ukrayna'nın 5. Ağır Mekanize Tugayı Leopard 1A5'leri yakın çatışmada kullanmayı sürdürüyor. Oryx'e göre 39 Ukrayna Leopard 1A5'i imha edildi, hasar gördü veya terk edildi. 475. Taarruz Alayı ise tankları FPV ve bombalayıcı dronlarla birlikte kullanıyor; dronlar tankları korumaya çalışıyor. Yazara göre bu tür koruma tankların işe yararlığını uzatabilir.",
+   "why_tr": "Dron tehdidine karşı zırh, karşı dron ve birleşik harekât yaklaşımının birlikte değerlendirildiğini gösteren sahadan bir örnek sunuyor.",
+   "published": "2026-12-06T18:17:54+00:00",
+   "tags": []
+  },
+  {
+   "id": "06b0ac04",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Middle East Politics",
+   "via": "",
+   "url": "https://mideastpolitics.substack.com/p/gadi-eisenkot-nears-government-formation",
+   "title_orig": "Gadi Eisenkot nears government formation, Syrian military personnel killed in Saudi Arabia, and Hezbollah protests in Beirut. This week’s four stories",
+   "title_tr": "Eisenkot hükümet kurmaya yaklaşıyor, Suudi Arabistan'da Suriyeli askerler öldü, Beyrut'ta Hizbullah protestoları",
+   "summary_tr": "Gadi Eisenkot, 6 Aralık son tarihi yaklaşırken Netanyahu ile görüşmelerin çökmesinin ardından Bennett'in B'Yachad'ı ile koalisyon anlaşması açıkladı ve bloğunun müzakereleri neredeyse tamamladığını söyledi. Ancak Bennett azınlık hükümeti seçeneğini reddetti ve B'Yachad'ın diğer altı milletvekili Eisenkot'un grubuyla bağımsız müzakere yürüteceğini duyurdu. Gazze'de İsrail, ABD destekli Uluslararası İstikrar Gücü'nün (ISF) ilk pilot birimine, Hamas'ı silahsızlandırma görevi için giriş izni verdi; güç 60 gün içinde en fazla 500 personel konuşlandıracak. Metin başlıktaki Suriyeli askerler ve Beyrut'taki Hizbullah protestoları konusunda ayrıntı vermiyor, bu nedenle kaynak metin bu konularda yetersiz.",
+   "why_tr": "Bölgesel siyaset ve güvenlik gelişmelerini izleyen bir mühendis için genel bağlam sağlar, ancak doğrudan teknik içerik taşımaz.",
+   "published": "2026-12-04T15:01:58+00:00",
+   "tags": []
+  },
+  {
+   "id": "c31d5cfc",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/10-startup-deneyimli-bir-kurucunun-kotu-fikirleri-eleme-yontemi-3-kritik-soru",
+   "title_orig": "10 Startup Deneyimli Bir Kurucunun Kötü Fikirleri Eleme Yöntemi: 3 Kritik Soru",
+   "title_tr": "Deneyimli Bir Kurucunun Kötü Startup Fikirlerini Eleme Yöntemi: 3 Kritik Soru",
+   "summary_tr": "Credit Karma'nın erken dönem danışmanlarından John Witchel yazılım ve enerji alanlarında birçok şirket kurdu. Son girişimi King Energy, tek bir çerçeveyi izleyerek 400 milyon doları aşan yatırım topladı; kaynak metin yetersiz olduğundan çerçevenin içeriği (3 soru) belli değil.",
+   "why_tr": "Yalnızca giriş paragrafı mevcut olduğundan pratik bir çıkarım sunmuyor; ancak fikir doğrulama çerçeveleriyle ilgilenen mühendisler için konuya dair bir başlangıç noktası olabilir.",
+   "published": "2026-12-07T04:55:48+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "067c48fb",
+  "e4cfdd45",
+  "bf144ab4"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "UAS Weekly: akış okunamadı: <unknown>:2:119: not well-formed (invalid token)",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 47,
+   "teknoloji": 18,
+   "jeopolitik": 2,
+   "ekonomi": 1,
+   "liderlik": 20,
+   "savunma": 60
+  },
+  "selected": 19,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Anafikir": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.33
+   },
+   "Defense News": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 13,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Dünya Trendleri": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Euromaidan Press": {
+    "candidates": 15,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "European Security & Defence": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 11,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Middle East Politics": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Naval News": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "SemiAnalysis": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: visual-studio": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Off the Charts": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Webtekno": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   }
+  }
+ }
+}
