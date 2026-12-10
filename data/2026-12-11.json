@@ -1,0 +1,647 @@
+{
+ "date": "2026-12-11",
+ "issue_no": 24,
+ "generated_at": "2026-12-10T22:42:20.889169+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "8c966532",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "learn.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes#december-update-18130",
+   "title_orig": "Visual Studio 2026 December Update v18.13.0 Release Notes",
+   "title_tr": "Visual Studio 2026 Aralık güncellemesi (v18.13.0) sürüm notları",
+   "summary_tr": "Aralık güncellemesi Solution Explorer'a, Solution Items altındaki dosyaları File Explorer'da gösterme komutunu getiriyor. File System görünümü artık birden fazla çalışma alanı kökünü destekliyor. Options sayfaları, klavye kısayolu düzenleyicisi, Azure hesap seçici, Extension Manager ve Dark tema erişilebilirlik açısından iyileştirildi. Markdown düzenleyicisi yerel bağlantılar için Go To Definition ve Peek Definition desteği alıyor. Metin sonunda kesildiği için görsel yapıştırma özelliğinin ayrıntıları eksik.",
+   "why_tr": "Çok depolu çözümlerde gezinmeyi ve günlük IDE ayarlarını doğrudan etkileyen değişiklikler içeriyor.",
+   "published": "2026-12-10T11:35:53+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "8c1be17c",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The GitHub Blog",
+   "via": "",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "title_orig": "Update on the May 2026 GitHub security incident",
+   "title_tr": "GitHub'ın Mayıs 2026 güvenlik olayı: kök neden ve etkiler",
+   "summary_tr": "Bir GitHub çalışanının yüklü olan Nx Console eklentisi otomatik olarak kötü amaçlı sürüme güncellendi ve GitHub CLI OAuth token'ı çalındı. Saldırgan bu token ve sonradan edindiği bot kimlik bilgileriyle iç depolara Actions workflow'ları gönderip secret'ları yazdırdı. Yaklaşık 4.300 özel iç depoyu indirdi. GitHub, müşteri kurumlarına, organizasyonlarına veya depolarına erişim kanıtı bulmadığını, iç depolarda ise sınırlı miktarda operasyonel nitelikte müşteri bilgisi bulunduğunu ve etkilenen müşterilere doğrudan ulaşıldığını bildiriyor.",
+   "why_tr": "Editör eklentilerinin geliştirici yetkileriyle çalıştığını ve kod bağımlılıkları kadar dikkatle ele alınması gerektiğini somut bir olayla gösteriyor.",
+   "published": "2026-12-10T22:01:44+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "2f5d1ae9",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/zeroday_xyton/your-ai-fixed-the-security-bug-but-how-do-you-know-its-actually-fixed-4fe6",
+   "title_orig": "Your AI Fixed the Security Bug. But How Do You Know It's Actually Fixed?",
+   "title_tr": "AI'ın yazdığı güvenlik yamasının gerçekten işe yaradığını nasıl anlarsınız?",
+   "summary_tr": "Mart 2026'daki bir çalışmada 64 Java açığı için üretilen 319 yamadan 33'ü tüm işlevsel testleri geçmesine rağmen hâlâ savunmasızdı. Yalnızca %24,8'i çalışmanın tüm doğruluk ölçütlerini karşıladı. Yazar, açığı önce yeniden üretmeyi, yamadan sonra aynı güvenlik testini tekrar çalıştırmayı ve meşru işlevlerin bozulmadığını ayrıca doğrulamayı öneriyor. Yazı aynı zamanda yazarın ekibinin geliştirdiği ZeroDay Certified yaklaşımını tanıtıyor.",
+   "why_tr": "CI'daki mevcut testlerin güvenlik düzeltmelerini kanıtlamaya yetmeyebileceğini hatırlatıyor.",
+   "published": "2026-12-10T22:31:52+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "a11d57f9",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "title_orig": "GitLab Pushes a Prompt Injection to Every Instance",
+   "title_tr": "GitLab her instance'a gizli bir prompt injection ekliyor",
+   "summary_tr": "Yazara göre GitLab 19.2 ve sonrası sürümlerde issue sayfalarına kullanıcıya görünmeyen, yönetici tarafından kapatılamayan bir blok ekleniyor. Blok, AI ajanlarını glab CLI'yı gerekli araç olarak görmeye ve gitlab.com'daki bir dosyaya yönlendiriyor. Yazar bunu risk olarak değerlendiriyor ve bir nginx sub_filter geçici çözümü öneriyor. GitLab'dan bir mühendislik yöneticisi, ifade ve bağlantıyı değiştirmek için bir merge request açtığını belirtmiş.",
+   "why_tr": "Kendi barındırdığınız forge sayfalarının bile ajanlar için güvenilmez girdi olabileceğini gösteriyor.",
+   "published": "2026-12-10T20:13:06+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "c4edc79a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "ByteByteGo",
+   "via": "",
+   "url": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+   "title_orig": "How Spotify Used Portal to Reduce Claude Code Tokens by 90%",
+   "title_tr": "Spotify, Portal ile Claude Code token kullanımını %90 nasıl azalttı",
+   "summary_tr": "Spotify, ana işi Claude'da bırakıp toplu dosya okuma ve tekrarlı kod üretimi gibi sınırlı işleri daha ucuz bir çalışan modele (örneklerde Gemini 2.5 Flash) devrediyor. Bu yönlendirme, Backstage tabanlı Portal'daki AiKA modlarıyla yapılıyor. Toplu okuma senaryolarında Claude token kullanımı %90 düşmüş. Çalışan model de hata yapabildiği için fark, sınırlı işler ile derin muhakeme gerektiren işlerin ayrılmasından geliyor.",
+   "why_tr": "Kodlama ajanlarında maliyeti model yönlendirmesiyle düşürmeye yönelik pratik bir yaklaşım sunuyor.",
+   "published": "2026-12-09T16:31:01+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "26005cd2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "huggingface.co",
+   "via": "Morning Dew",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "title_orig": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "title_tr": "recall-eval: Ajan belleği cevabı bulabiliyor mu?",
+   "summary_tr": "Hugging Face, kodlama ajanı oturum kayıtlarında bellek araçlarının cevap bulma başarısını ölçmek için recall-eval veri setini yayımladı. Veri seti İngilizce, Çince ve Portekizce 676 soru ve altı küme içeriyor. Puanlayıcı, cevabın ilk 8 sonuç içinde bulunmasını (found@8) ve yanıt boyutunu raporluyor. Ekibin kendi aracı funes bu veri setine göre ayarlanmış olduğundan sonuçları kendi sahasında oynadığı için dikkatle okunmalı.",
+   "why_tr": "Ajan belleği araçlarını sohbet geçmişi yerine araç çağrısı ağırlıklı gerçek kodlama oturumlarıyla karşılaştırmak için ortak bir ölçüm sağlıyor.",
+   "published": "2026-12-10T11:35:53+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "c02dd478",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "github.com",
+   "via": "Morning Dew",
+   "url": "https://github.com/CloudNimble/Breakdance",
+   "title_orig": "Breakdance - A testing framework for managing the dangerous dance of shipping public APIs",
+   "title_tr": "Breakdance: Genel API değişikliklerini derlemede yakalayan test çatısı",
+   "summary_tr": "Breakdance, kütüphanenin genel API yüzeyini bir baseline dosyasıyla karşılaştırır ve API değiştiğinde testin başarısız olmasını sağlar. MSTest, NUnit, xUnit ve TUnit ile çalışıyor. Baseline'lar dotnet aracıyla üretilip depoya commit ediliyor. 10.0 sürümü .NET 10 SDK ve C# 14 gerektiriyor ve eski sürümler için bir upgrade komutu var.",
+   "why_tr": "Kütüphane geliştiren ekiplerin kırıcı API değişikliklerini kullanıcılar fark etmeden önce yakalamasına yardım ediyor.",
+   "published": "2026-12-10T11:35:53+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "20999865",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "developer.chrome.com",
+   "via": "Morning Dew",
+   "url": "https://developer.chrome.com/docs/ai/webmcp/updates",
+   "title_orig": "WebMCP API updates",
+   "title_tr": "WebMCP API güncellemeleri",
+   "summary_tr": "Chrome sayfası WebMCP API'sindeki eklemeleri ve kırıcı değişiklikleri sürüm sürüm listeliyor. document.modelContext'e waitForToolsUntil(promise) eklendi. getTools() artık Tool arayüzü örnekleri döndürüyor. registerTool() outputSchema destekliyor, ToolAnnotations ise debugging ve consequentialHint üyelerini kazandı. executeTool() girdiyi doğrudan nesne olarak alıyor ve inputSchema nesne olarak dönüyor.",
+   "why_tr": "WebMCP araçları kaydeden veya ajan tarafında tüketen geliştiriciler için API şekli değiştiğinden geriye dönük uyumluluk kontrolü gerekiyor.",
+   "published": "2026-12-10T11:35:53+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "AI"
+   ]
+  },
+  {
+   "id": "caf2e5e7",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "winuihub.com",
+   "via": "Morning Dew",
+   "url": "https://winuihub.com/blog/isodesk/",
+   "title_orig": "isodesk: let your coding agent test your WinUI app without taking over your screen",
+   "title_tr": "isodesk: Kodlama ajanınız ekranınızı ele geçirmeden WinUI uygulamanızı test etsin",
+   "summary_tr": "isodesk, ajana ayrı bir Windows masaüstü sağlayan bir MCP sunucusu. Ajan uygulamayı burada başlatıp kontrolleri okuyabiliyor, tıklayabiliyor ve ekran görüntüsü alabiliyor. Gerçek fare ve klavyeniz etkilenmiyor. Yönetici hakkı, RDP veya Hyper-V gerekmiyor. Arka plan masaüstü klavye ve fare girdisi almadığı için gerçek yazma ve sürükle-bırak gerektiren akışlar için Windows Sandbox içinde çalışabilen WinApp CLI öneriliyor.",
+   "why_tr": "Ajanın arayüz değişikliklerini kendi başına doğrulamasını sağlarken geliştiricinin makinesini kullanmaya devam etmesine izin veriyor.",
+   "published": "2026-12-10T11:35:53+00:00",
+   "tags": [
+    "Windows Development",
+    "AI"
+   ]
+  },
+  {
+   "id": "d524da7f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "mzikmund.dev",
+   "via": "Morning Dew",
+   "url": "https://mzikmund.dev/blog/winui-3-on-xbox",
+   "title_orig": "How I got WinUI 3 to run on Xbox",
+   "title_tr": "WinUI 3'ü Xbox'ta çalıştırmak",
+   "summary_tr": "Yazar, Uno Platform'un deneysel bir dalıyla WinUI 3 uygulamalarını Xbox'ta yerel olarak çalıştırdı. Retail Xbox yalnızca UWP uygulamalarını kabul ettiği için Uno'nun WinRT yüzeyi ile gerçek WinRT projeksiyonları arasındaki tür çakışması iki ayrı assembly ile çözüldü. Yaklaşık 4.000 satırlık host, uygulamayı UWP başlığına paketlenmiş bir yük olarak taşıyor. İlk sürüm yazılım render ediyordu ve yoğun bir sayfada yaklaşık 18 fps verdi. Metin GPU geçişinin anlatıldığı yerde kesiliyor. Çalışma birleştirilmemiş ve desteklenmiyor.",
+   "why_tr": "Aynı XAML ve C# kod tabanını konsol hedefine taşımanın mümkün olduğunu gösteriyor, ancak şimdilik yalnızca bir deney.",
+   "published": "2026-12-09T11:45:31+00:00",
+   "tags": [
+    "Mobile and Game Development",
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "6f06697f",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/anthropic-muse-ve-dotsa-rakip-olarak-gelistirdigi-claude-dueti-turkiyedeki-kullanicilara-acti/",
+   "title_orig": "Anthropic, Muse ve Dots’a rakip olarak geliştirdiği Claude Duet’i Türkiye’deki kullanıcılara açtı",
+   "title_tr": "Anthropic, kişisel ajan Claude Duet'i Türkiye dahil 150'den fazla ülkeye açtı",
+   "summary_tr": "Anthropic, Meta'nın Muse'una ve OpenAI'ın Dots'una rakip olarak geliştirdiği Claude Duet'i bekleme listesi olmadan Pro, Max, Ultra ve Team planlarına açtı. Opus 5.5 modeliyle çalışan Duet, bağlı uygulamalar üzerinden görevleri sürekli olarak yürütüyor. Standart Claude'la aynı hafıza, beceri ve bağlayıcıları kullanıyor, geçmiş sohbetlerde arama yapabiliyor ve bulutta çalıştığı için uygulama kapansa da işini sürdürüyor. Stripe, Link ve Shop Pay (yalnızca ABD) entegrasyonları, sabah özetleri, eklenti desteği ve bulut tarayıcısı sunuyor. Masaüstünde ve mobilde ayrı bir uygulama olarak geliyor.",
+   "why_tr": "Bağlı araçlar üzerinden kendi başına iş yürüten bir ajan Türkiye'de de kullanılabilir hale geldi. İş akışlarına nasıl oturacağını ve hangi izinleri isteyeceğini değerlendirmek için bir başlangıç noktası.",
+   "published": "2026-12-10T19:53:56+00:00",
+   "tags": []
+  },
+  {
+   "id": "88d8b2d1",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/10/openai-siddet-riskine-karsi-chatgptde-yeni-guvenlik-onlemlerini-devreye-aliyor/",
+   "title_orig": "OpenAI, şiddet riskine karşı ChatGPT'de yeni güvenlik önlemlerini devreye alıyor",
+   "title_tr": "OpenAI, ChatGPT'de şiddet riskine karşı yeni güvenlik önlemleri getiriyor",
+   "summary_tr": "OpenAI, şiddete yönelik sürekli ve endişe verici ilgi gösteren kullanıcılara erken müdahale etmek için Moonshot iş birliğiyle yeni önlemler geliştirdi. ChatGPT bu konuşmalarda uyarı verebilecek, sohbeti sonlandırabilecek ve riskli davranış farklı sohbetlerde sürerse hesabı 24 saat kısıtlayabilecek. Haber ya da korunma yolları gibi bağlamlarda şiddetin konuşulması tek başına müdahale gerekçesi olmayacak. OpenAI, önlemlerin zarar riski taşıyan mesajları ortalama yüzde 43 azalttığını söylüyor. Önlemler kademeli olarak kullanıma sunulacak.",
+   "why_tr": "ChatGPT üzerine ürün geliştiren mühendisler için, platform tarafında hesap kısıtlama ve sohbet sonlandırma gibi davranışların artabileceğini gösteren bir güvenlik politikası değişikliği.",
+   "published": "2026-12-10T13:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "35d85524",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/silikon-kalkan-in-ekonomi-politigi",
+   "title_orig": "Silikon Kalkan’ın Ekonomi Politiği",
+   "title_tr": "Silikon Kalkan'ın Ekonomi Politiği: Tayvan'ın yarı iletken stratejisi",
+   "summary_tr": "Yazı, 1960'larda ABD'li çip şirketlerinin düşük ücretler nedeniyle Asya'ya yönelmesini bağımlılık okulu ve bağımlı kalkınma kavramlarıyla ele alıyor. Tayvan'ın, Texas Instruments'ın fabrikasını bir tür güvenlik sigortası olarak görüp teknolojiyi içselleştirdiğini ve devletin bağımlılığı bilinçli yönettiğini anlatıyor. Metne göre Tayvan bugün mantık çiplerinin yüzde 37'sini üretiyor ve Türkiye gibi yarı-çevre ülkeler için bağlanma şartlarını devlet eliyle belirleme dersi taşıyor. Kaynak metin yetersiz: yazı TSMC'nin kuruluşu anlatılırken yarıda kesiliyor, sonuç bölümü yok.",
+   "why_tr": "Yarı iletken tedarik zincirinin ekonomik ve jeopolitik arka planını anlamak isteyen bir mühendis için bağlam sağlıyor, ancak metin eksik olduğundan yazının tamamına bakmak gerekir.",
+   "published": "2026-12-10T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "63acb9e9",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/10/russia-knocks-out-ukrainian-troops-starlink-for-up-to-hour-on-parts-of-front-drone-commander-says-device-behind-it-is-still-unknown/",
+   "title_orig": "Russia knocks out Ukrainian troops’ Starlink for up to hour on parts of front, drone commander says. Device behind it is still unknown",
+   "title_tr": "Rusya, Ukrayna birliklerinin Starlink bağlantısını cephenin bazı bölümlerinde bir saate kadar kesiyor",
+   "summary_tr": "Ulusal Muhafız Rubizh tugayının insansız sistemler birimi başkanı Yevhen Oropai'ye göre Rusya, kimliği henüz belirlenemeyen bir cihazla cephenin bazı kesimlerinde Starlink bağlantısını 30-60 dakika boyunca engelliyor. Cihaz menzilindeki tüm Starlink terminallerini etkiliyor; Ukrayna birlikleri karşı önlem arıyor ama cihazı henüz tespit edemedi. Oropai ayrıca aynı bölgede Rusya'nın ağır yük taşıyabilen küçük dronlar kullandığını ve savaşın giderek drone'ların birbiriyle çarpıştığı bir yapıya evrildiğini söylüyor.",
+   "why_tr": "Uydu bağlantısına bağımlı drone ve iletişim sistemleri geliştiren mühendisler için bağlantı kaybına dayanıklı tasarımın (ör. bağlantı koptuğunda üsse dönme) pratik bir gereklilik olduğunu gösteriyor.",
+   "published": "2026-12-10T10:43:11+00:00",
+   "tags": []
+  },
+  {
+   "id": "833cb267",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/10/helsing-first-us-military-hx-2-drone-contract/",
+   "title_orig": "Helsing Wins First US Military HX-2 Deal For Special Ops Exercise",
+   "title_tr": "Helsing, ABD ordusundan ilk HX-2 sözleşmesini aldı",
+   "summary_tr": "Helsing, Pentagon'un ilgili ofisiyle OTA kapsamında, özel harekât birliklerinin Sonic Spear tatbikatında kullanacağı ilk parti HX-2 loitering munition için sözleşme imzaladı. Sözleşmenin değeri ve adedi açıklanmadı; Batı Virginia'daki hattan çıkacak bu uçaklar Alman alt montajları yerine ABD tedarik zinciriyle üretilen ilk HX-2'ler olacak. Şirket, ABD'de bazı alt bileşenlerin tedarik zinciri bulunmadığını kabul ediyor ve %80 vuruş oranı iddiası şirket beyanı olarak kalıyor.",
+   "why_tr": "Savunma sektöründe donanım üretimi ve tedarik zinciri yerelleştirmenin, ürünün kendisinden daha zor olabileceğini somut bir örnekle gösteriyor.",
+   "published": "2026-12-10T15:21:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "329c791f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/ejderha-envantere-gun-sayiyor-cok-sayida-ihracat-talebi/",
+   "title_orig": "EJDERHA Envantere Gün Sayıyor: Çok Sayıda İhracat Talebi",
+   "title_tr": "ASELSAN'ın EJDERHA sistemi 2027'de envantere giriyor",
+   "summary_tr": "ASELSAN Genel Müdürü Ahmet Akyol'a göre EJDERHA, füze veya mermi kullanmadan yüksek güçlü mikrodalga sinyalleriyle dronların elektronik devrelerini devre dışı bırakıyor; seri üretime geçildi ve sistem 2027'de TSK envanterine girecek. Akyol, 1 kilometrede imha, 4,5-5 kilometrede tespit menzilini ve testlerde 51 dronun tek tuşla etkisiz hale getirildiğini belirtti. Ayrıca 198 uyduluk Astralink projesinde 2028'de fırlatmaya başlanacağını, ilk dokuz ayda dolar bazında %42 büyüme ve 30 milyar dolarlık sipariş seviyesine ulaşıldığını aktardı.",
+   "why_tr": "Dron karşıtı savunmada mermi yerine elektromanyetik yaklaşımın seri üretime geçmesi, maliyet ve yere düşen parça riski açısından dikkat çekici bir yön; rakamlar ise şirket yöneticisinin beyanı.",
+   "published": "2026-12-09T09:22:37+00:00",
+   "tags": []
+  },
+  {
+   "id": "e01dddd4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+   "title_orig": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+   "title_tr": "ABD Hava Kuvvetleri, Çin yapımı kod bulunmasının ardından Platform One erişimini kısıtladı",
+   "summary_tr": "Kaynaklara göre ABD Hava Kuvvetleri, American Intelligence adlı bir yapay zekâ firmasının bazı programlarda Çin yapımı kod bulduğunu bildirmesinin ardından Platform One'a erişimi kısıtladı. Reuters kısıtlamanın bu keşiften kaynaklandığını doğrulayamadı. Platform One'ı barındıran Cloud One da geçen ay bir ihlal sonrası kilitlenmişti; Pentagon ise planlı modernizasyon çalışmalarından söz etti.",
+   "why_tr": "Yazılım tedarik zincirinde üçüncü taraf kodun doğrulanmasının, kritik platformlarda erişimin kısıtlanmasına yol açabilecek bir risk olduğunu hatırlatıyor.",
+   "published": "2026-12-10T18:24:15+00:00",
+   "tags": []
+  },
+  {
+   "id": "621d6a18",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
+   "title_orig": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
+   "title_tr": "USAF'nin YFQ-42 ve YFQ-44 CCA dronları 1.700 deniz mili boyunca eskortsuz uçtu",
+   "summary_tr": "İki YFQ-42 ve iki YFQ-44 CCA, 3 Aralık'ta Creech Hava Üssü'nden kalkıp yaklaşık 1.700 deniz mili eskortsuz ve ara iniş yapmadan Florida'daki Tyndall'a ulaştı; amaç Emerald Flag tatbikatına katılmaktı. Hava Kuvvetleri, uçuşun FAA'nın mevcut izin prosedürlerine uyularak planlandığını söyledi. Ancak özel koridor kurulup kurulmadığı ve çarpışmadan kaçınma (sense and avoid) adımlarının neler olduğu belirsiz.",
+   "why_tr": "Insansız hava araçlarının ulusal hava sahasında uzun mesafe operasyonu için gereken düzenleyici ve teknik koordinasyonun nasıl işleyebileceğine dair bir ön örnek sunuyor.",
+   "published": "2026-12-09T20:58:55+00:00",
+   "tags": []
+  },
+  {
+   "id": "defcd563",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
+   "title_orig": "UK selects Anduril for Apache drone wingman project",
+   "title_tr": "Birleşik Krallık, Apache için drone wingman projesinde Anduril'i seçti",
+   "summary_tr": "Birleşik Krallık Savunma Bakanlığı, AH-64E Apache helikopterleriyle birlikte çalışacak 'loyal wingman' prototipleri ve otonomi yazılımı için Anduril UK ile 27 milyon sterlinlik (35 milyon dolar) sözleşme imzaladı. Proje NYX kapsamındaki sistemlerin keşif, hedef tespiti, taarruz ve elektronik harp gibi görevler üstlenmesi bekleniyor; ilk operasyonel kullanım 2030 için planlanıyor. Anduril, tasarımın gelecek yıl tanıtılacağını ve uçuş testlerinin sürdüğünü belirtti.",
+   "why_tr": "Mürettebatlı-mürettebatsız birlikte harekât (manned-unmanned teaming) kavramının helikopter filolarına da yayıldığını ve otonomi yazılımının bu işin merkezinde olduğunu gösteriyor.",
+   "published": "2026-12-10T18:44:14+00:00",
+   "tags": []
+  },
+  {
+   "id": "e7bfbbdb",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/",
+   "title_orig": "Auterion Raises $150M As 100,000 Drones Ship With Its Software",
+   "title_tr": "Auterion 150 milyon dolar yatırım aldı; yazılımı 100 bin drone'da kullanıldı",
+   "summary_tr": "Auterion, Valor Equity Partners liderliğindeki Series C turunda 150 milyon dolar topladı; Resilience Media şirket değerinin 1,75 milyar dolar olduğunu bildiriyor, şirketin kendi açıklamasında değerleme yok. Şirket, otopilot yazılımı ve aviyonik sağladığı 100 bin drone'un 2026'da muharebe için sevk edildiğini söylüyor; bunun yalnızca bir kısmı (Ukrayna'ya giden 50 binden fazla Shrike ve Airlogix ile 5 binden fazla sistem) açıklamada ayrıştırılmış. Fon, ABD ve Almanya'daki üretim tesisleri ile Auterion Fabric yazılımı için kullanılacak, kapasite ve açılış tarihi verilmedi.",
+   "why_tr": "Drone donanımından bağımsız bir yazılım katmanının konsolide olması, tedarikçi bağımlılığının ortadan kalkmak yerine bir katman aşağıya kayabileceği sorusunu gündeme getiriyor.",
+   "published": "2026-12-10T13:24:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "4d256d54",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/peru-imzayi-atti-24-adet-f-16-blok-70-aliyor/",
+   "title_orig": "Peru İmzayı Attı: 24 Adet F-16 Blok 70 Alıyor",
+   "title_tr": "Peru, 24 adet F-16 Block 70 için Lockheed Martin ile sözleşme imzaladı",
+   "summary_tr": "Peru, Lockheed Martin ile ABD'nin Greenville tesisinde üretilecek 24 F-16 Block 70 için sözleşme imzaladı; ikinci 12 uçaklık sözleşmeyle toplam alım tamamlandı. DSCA Eylül 2025'te 12 uçak için 3,42 milyar dolarlık olası satışı onaylamıştı, sonradan yaklaşık 3,5 milyar dolara 24 uçaklık paket sunulduğu bildirildi. Süreç Nisan 2026'da Peru'da, savunma ve dışişleri bakanlarının istifasına yol açan bir siyasi krize neden olmuştu.",
+   "why_tr": "Doğrudan yazılım odaklı olmasa da AESA radar, Auto GCAS gibi aviyonik güvenlik sistemleriyle modern bir savaş uçağı konfigürasyonunun ne içerdiğine dair bir bakış sunuyor.",
+   "published": "2026-12-09T07:37:46+00:00",
+   "tags": []
+  },
+  {
+   "id": "84863e02",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/turkish-pilots-complete-first-solo-eurofighter-typhoon-flights-in-uk-ahead-of-2030-deliveries/",
+   "title_orig": "Turkish pilots complete first solo Eurofighter Typhoon flights in UK ahead of 2030 deliveries",
+   "title_tr": "Türk pilotlar İngiltere'de ilk solo Eurofighter Typhoon uçuşlarını tamamladı",
+   "summary_tr": "İki Türk Hava Kuvvetleri pilotu, Lincolnshire'daki RAF 29. Filo'da eğitim alarak Typhoon ile ilk solo uçuşlarını yaptı. Typhoon'a geçiş dokuz aya kadar sürecek, ardından üç aylık eğitmenlik eğitimi gelecek. Türkiye'nin 2025'te 8 milyar sterlinlik sözleşmeyle 20 Typhoon alımı kararlaştırdığı, uçakların teslimatının 2030'da başlayacağı belirtiliyor.",
+   "why_tr": "Doğrudan mühendislik konusu değil; Türkiye'nin hava gücü modernizasyonuna dair bir arka plan bilgisi sunuyor.",
+   "published": "2026-12-10T10:15:37+00:00",
+   "tags": []
+  },
+  {
+   "id": "bdcab298",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/hisar-odan-zirhli-tanksavar-aracina-tskya-yeni-takviyeler/",
+   "title_orig": "HİSAR-O’dan Zırhlı Tanksavar Aracına: TSK’ya Yeni Takviyeler",
+   "title_tr": "MSB: HİSAR-O ve ZTA-UC kabulleri tamamlandı, TCG Muratreis geçici kabul edildi",
+   "summary_tr": "MSB'nin haftalık bilgilendirmesine göre Kara Kuvvetleri için muhtelif miktarda HİSAR-O hava savunma füze sistemi ile ZTA-UC'nin muayene ve kabul faaliyetleri tamamlandı. TCG Muratreis denizaltısı 3 Aralık'ta geçici kabul edildi; böylece Reis sınıfı 6 denizaltıdan 3'ü envantere girdi. MKE ayrıca E-ZPT ve çeşitli topçu, havan, bombaatar ve zırh delici mühimmat teslim etti.",
+   "why_tr": "Türkiye'nin yerli savunma projelerinin teslimat ve envantere alım ilerlemesini izleyenler için güncel bir durum özeti sunuyor.",
+   "published": "2026-12-10T10:25:18+00:00",
+   "tags": []
+  },
+  {
+   "id": "30b4431b",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/zorlanan-yoneticiyi-gelistirmek-mi-degistirmek-mi-kararinizi-kolaylastiracak-4-adim",
+   "title_orig": "Zorlanan Yöneticiyi Geliştirmek mi, Değiştirmek mi? Kararınızı Kolaylaştıracak 4 Adım",
+   "title_tr": "Zorlanan Yönetici: Geliştirmek mi, Görevden Almak mı?",
+   "summary_tr": "Yazar, zorlanan her yöneticinin daha fazla liderlik eğitimine ihtiyaç duymadığını, bazılarının liderlik rolünü bırakması gerektiğini savunuyor. Metin, en iyi performans gösterenleri yönetici yapmanın riskini, üst düzey liderlerin geri bildirim balonunda kalma ihtimalini ve görevden alma kararından önce net beklenti, koçluk ve süre tanınması gerektiğini anlatıyor.",
+   "why_tr": "Teknik uzmanlıkla yöneticiliğin aynı şey olmadığını ve ekibi etkileyen yönetim sorunlarında ne zaman gelişim, ne zaman karar gerektiğini düşünmek için pratik bir çerçeve sunuyor.",
+   "published": "2026-12-09T13:45:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "8c966532",
+  "8c1be17c",
+  "2f5d1ae9"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "GitHub Trending: 504 Server Error: Gateway Time-out for url: https://github.com/trending?since=weekly",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 132,
+   "teknoloji": 26,
+   "jeopolitik": 1,
+   "liderlik": 6,
+   "savunma": 142
+  },
+  "selected": 24,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 15,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "ByteByteGo": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 9,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Defense Tech Daily": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneLife": {
+    "candidates": 7,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Morning Dew": {
+    "candidates": 79,
+    "scored": 7,
+    "skipped_text": 1,
+    "published": 6,
+    "avg_score": 3.14
+   },
+   "Naval News": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 9,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: visual-studio": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "The GitHub Blog": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 4,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 3.25
+   },
+   "The War Zone": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "UAS Vision": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "UAS Weekly": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
