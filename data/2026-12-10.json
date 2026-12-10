@@ -1,0 +1,717 @@
+{
+ "date": "2026-12-10",
+ "issue_no": 23,
+ "generated_at": "2026-12-10T04:55:59.479144+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "17791176",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "title_orig": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "title_tr": "Kimi K3.1 Pro, yeni siber test ortamlarında Claude Mythos 5 ile benzer performans gösterdi",
+   "summary_tr": "AISI, açık ağırlıklı Kimi K3.1 Pro'nun üç yeni siber test ortamında (cyber range) Claude Mythos 5 ile karşılaştırılabilir sonuçlar verdiğini bildiriyor. Kimi, Doing Life ortamını 10 denemenin 3'ünde uçtan uca çözerken Mythos 5 bunu 2 denemede yaptı. İki model de en zor ortam olan Zero Energy'yi tamamlayamadı. Kimi hiçbir görevi reddetmedi ve jailbreak gerekmedi. Test ortamlarında aktif savunmacı yok ve kasıtlı bir saldırı yolu var, bu yüzden sonuçlar gerçek dünyadaki iyi korunan ağları temsil etmiyor.",
+   "why_tr": "Açık ağırlıklı modellerin ofansif siber yetenekte kapalı modellere yaklaşması, tehdit modeli ve savunma planlaması yapan mühendisler için somut bir gösterge sunuyor.",
+   "published": "2026-12-09T18:24:12+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "db511d78",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "blog.elmah.io",
+   "via": "Morning Dew",
+   "url": "https://blog.elmah.io/new-in-c-15-replacing-result-class-hierarchies-with-union-types-2/",
+   "title_orig": "New in C# 15: Replacing result-Class hierarchies with union types",
+   "title_tr": "C# 15'te union tipleriyle result sınıf hiyerarşilerinin yerine geçmek",
+   "summary_tr": "C# 15 ile gelen union tipleri, bir değerin kapalı ve sabit bir tip kümesinden birini taşıyabilmesini sağlıyor. Derleyici switch ifadelerinde tüm durumların ele alındığını denetliyor. Yeni bir tip eklenip işlenmediğinde derleme zamanında uyarı veriyor. Yazı; başarı/hata sonuçları, komut işleme ve [Union] özniteliğiyle struct tanımlama gibi kullanımları, nullability analizini de içerecek şekilde örneklerle anlatıyor.",
+   "why_tr": "Sonuç ve hata durumlarını object ya da sınıf hiyerarşisi yerine derleyici denetimiyle modellemek, eksik durum hatalarını çalışma zamanından geliştirme zamanına çeker.",
+   "published": "2026-12-09T11:45:31+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "9f4a43a0",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+   "title_orig": "A2A Agent for .NET Reaches Release Candidate",
+   "title_tr": ".NET için A2A Agent Release Candidate aşamasına geldi",
+   "summary_tr": "Microsoft Agent Framework içindeki Microsoft.Agents.AI.A2A paketi Release Candidate oldu. API'nin tamamlandığı ve GA öncesinde yalnızca hedefli düzeltmelerin bekleneceği belirtiliyor. Paket, A2A uyumlu uzak ajanları yerel AIAgent gibi çağırmayı sağlıyor. Agent card çözümleme, yalnızca izinli https host'larına bağlanma, oturumlar, ajanı araç olarak kullanma ve uzun görevlerde polling destekleniyor. Hosting paketleri ise hâlâ preview aşamasında.",
+   "why_tr": "Farklı ekip veya framework'lerde yazılmış ajanları .NET'ten ortak bir arayüzle kullanmayı düşünenler için API'nin sabitlendiğini gösteriyor.",
+   "published": "2026-12-09T11:45:31+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "f3df771a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "learn.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://learn.microsoft.com/windows/apps/windows-app-sdk/release-notes/windows-app-sdk-2-0?pivots=stable#version-272",
+   "title_orig": "Windows App SDK Version 2.7.2 Stable Channel Release Notes",
+   "title_tr": "Windows App SDK 2.7.2 Stable kanalı sürüm notları",
+   "summary_tr": "Sürüm notları, Windows ML bağımlılığının ve ONNX Runtime sürümünün güncellendiğini, WebGPU execution provider'ın artık varsayılan olarak döndüğünü belirtiyor. Language Model API'leri için Limited Access Feature kilidi gereksinimi kalkıyor. Önceki sürümlerde AppContentIndex, Structured JSON Output, VideoScaler, ApplicationData.GetForUnpackaged ve TitleBar sürükleme bölgeleri gibi eklemeler de yer alıyor. Metin sonunda kesildiği için notların tamamı görülemiyor.",
+   "why_tr": "Windows App SDK ile uygulama geliştirenler için yerel yapay zekâ API'lerindeki erişim ve davranış değişikliklerini takip etmeye yarıyor.",
+   "published": "2026-12-09T11:45:31+00:00",
+   "tags": [
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "474adca6",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The GitHub Blog",
+   "via": "",
+   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "title_orig": "GitHub availability report: November 2026",
+   "title_tr": "GitHub erişilebilirlik raporu: Kasım 2026",
+   "summary_tr": "GitHub, Kasım'da beş olay yaşadığını ve altyapısının büyük kısmını Azure'a taşıdığını bildiriyor. 5 Aralık'ta altı çekirdek veritabanı Azure Central US'e taşındı. Bu taşımayla 51 üretim MySQL primary'sinin 46'sı Azure'da çalışır hale geldi. Olaylardan biri, bölge taşıma sırasında düşük ayarlı rate limit'ler ve backoff yapmayan yeniden denemeler yüzünden Actions'ı etkiledi. Bir diğeri Azure Cosmos DB kaynaklı bölgesel kesintiydi. Öncelik tabanlı yük atma da tüm compute sitelerine devreye alındı.",
+   "why_tr": "Büyük ölçekli bir bulut geçişinde rate limit ve retry davranışının zincirleme arızaya nasıl yol açabildiğini somut olaylarla gösteriyor.",
+   "published": "2026-12-10T01:36:41+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "ccc7a0c3",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/sloanewinterbourne/syncjacking-cve-2026-20961-links-ad-write-rights-to-entra-administrator-access-97n",
+   "title_orig": "Syncjacking CVE-2026-20961 links AD write rights to Entra administrator access",
+   "title_tr": "Syncjacking (CVE-2026-20961): AD yazma yetkisinden Entra yöneticiliğine yükselme",
+   "summary_tr": "Microsoft Entra Connect'teki bu yetkilendirme açığı, 7.2 puanla derecelendirilmiş. Kaynak çapa (source anchor) ile yapılan sert eşleştirme adımında, şirket içi AD'de belirli nesneleri değiştirebilen kimliği doğrulanmış bir saldırgan hesabını ayrıcalıklı bir bulut kimliğine yönlendirebiliyor. Güncelleme, rol atanmış ya da uygun (eligible) hesaplara ve zaten bağlı hesaplara eşleştirmeyi engelliyor. Yazı InvalidHardMatch hatalarını izlemeyi, yönetici rollerini yalnızca bulut hesaplarında tutmayı ve dizin ile bulut olaylarını birlikte korele etmeyi öneriyor.",
+   "why_tr": "Hibrit kimlik altyapısı işleten ekipler için, düşük yetkili bir AD ayrıcalığının bulut yöneticiliğine dönüşebildiğini ve hangi önlemlerin gerektiğini gösteriyor.",
+   "published": "2026-12-10T04:49:10+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "0fd77dbf",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "title_orig": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "title_tr": "Cisco Secure Email Gateway'de kimlik doğrulamasız root RCE aktif olarak istismar ediliyor",
+   "summary_tr": "Cisco AsyncOS'un Anti-Spam motoru, SMTP başlıklarının ayrıştırılmasındaki yetersiz korumalar nedeniyle uzaktan ve kimlik doğrulamasız kod enjeksiyonuna açık. Başarılı istismar root yetkisiyle komut çalıştırmaya yol açıyor. 3.13.3-118'den eski Anti-Spam sürümleri etkileniyor ve geçici çözüm yok. Düzeltme, yeniden başlatma gerektirmeyen bir Anti-Spam motoru güncellemesiyle dağıtılıyor. Cloud müşterilerinin işlem yapması gerekmiyor.",
+   "why_tr": "Bu cihazları işletenlerin antispamstatus ile sürümü kontrol etmesi ve root erişim nedeniyle cihaz dışındaki ağ kayıtlarını da incelemesi gerekiyor.",
+   "published": "2026-12-10T00:10:33+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "32bd2eb2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "title_orig": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "title_tr": "Fortinet, FortiManager kimlik doğrulama atlatma açığının sahada istismar edildiğini doğruladı",
+   "summary_tr": "FortiManager ve FortiAnalyzer'daki hatalı kimlik doğrulama açığı, kimliği doğrulanmamış bir saldırganın hazırlanmış HTTP/HTTPS istekleriyle yetkisiz kod veya komut çalıştırmasına izin verebiliyor. Açığın FortiManager üzerinde sahada kullanıldığı belirtiliyor. Metinde örnek IP adresleri ve /tmp altında eklenen bir dosya gösterge olarak listeleniyor. Geçici önlem olarak local-in politikası, tüm yöneticiler için trusted host kısıtı ya da HTTP/HTTPS arayüzünü kapatma anılıyor. Kaynak metin yetersiz olduğundan etkilenen sürümler ve yama bilgisi görülemiyor.",
+   "why_tr": "FortiManager işletenlerin yönetim arayüzü erişimini kısıtlaması ve bildirilen göstergeleri kontrol etmesi gerekiyor.",
+   "published": "2026-12-10T01:10:32+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "4bc9ddc7",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": ".NET Blog",
+   "via": "",
+   "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+   "title_orig": "Serve open models with vLLM, .NET, and Aspire",
+   "title_tr": "vLLM, .NET ve Aspire ile açık modelleri sunmak",
+   "summary_tr": "Aspire Community Toolkit'teki vLLM entegrasyonları, Hugging Face modellerini .NET uygulamalarının yanında yerelde veya Azure'da çalıştırmayı birkaç satır C# ile mümkün kılıyor. Yazı, AI Chat Web App şablonunda Ollama yerine AddVLLM ve AddModel ile iki ayrı sunucu (sohbet ve embedding) kurmayı adım adım gösteriyor. Model kullanan kod IChatClient ve IEmbeddingGenerator üzerinden çalıştığı için değişmiyor. Taranmış PDF'ler için, preview aşamasındaki DocumentExtractionClient ile VLM tabanlı çıkarım da ekleniyor.",
+   "why_tr": "Verisini kendi altyapısında tutmak isteyen .NET ekipleri için açık modelleri GPU üzerinde sunmanın pratik bir yolunu gösteriyor.",
+   "published": "2026-12-09T18:05:00+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "3817a4ff",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "github.com",
+   "via": "Morning Dew",
+   "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+   "title_orig": "Microsoft Agent Framework for Python v1.27.0 Release",
+   "title_tr": "Microsoft Agent Framework for Python v1.27.0 sürümü",
+   "summary_tr": "Sürüm notlarında çok sayıda geriye dönük uyumsuz değişiklik var. Bunlar arasında FileCheckpointStorage kimliklerinin sınırlandırılması, shell ve Docker çalıştırıcıları için tam yol zorunluluğu, confine_workdir seçeneğinin yeniden adlandırılması ve Foundry embedding istemcilerinin yeni rotaya taşınması yer alıyor. Monty için varsayılan 30 saniyelik yürütme sınırı getirildi. Hosting paketlerinde ise varsayılanlar sıkılaştırıldı. Birçok maddede geçiş (migration) adımları da veriliyor.",
+   "why_tr": "Framework'ü kullanan ekipler, yükseltmeden önce kırıcı değişiklikleri ve verilen geçiş adımlarını gözden geçirmeli.",
+   "published": "2026-12-09T11:45:31+00:00",
+   "tags": [
+    "Python",
+    "AI"
+   ]
+  },
+  {
+   "id": "c9baa337",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/tt-a1i/archify",
+   "title_orig": "tt-a1i/archify",
+   "title_tr": "tt-a1i/archify: AI ajanından etkileşimli HTML diyagramlar",
+   "summary_tr": "Archify, açık kaynaklı ve ücretsiz bir araç. Bir fikri ya da bir kod deposunu, AI ajanı aracılığıyla gezilebilir ve paylaşılabilir tek dosyalık bir HTML diyagrama dönüştürüyor. Cursor, Claude Code, Codex CLI ve OpenCode ile çalıştığı belirtiliyor. 10 diyagram türü, mimari teşhis (bağımlılık döngüleri, karmaşıklık odakları), PR anlatımları ve video dışa aktarımı sunuyor. Kurulum için bir skill olarak yükleniyor.",
+   "why_tr": "Kod tabanı mimarisini görselleştirmek veya PR'ları anlatmak isteyen mühendisler için ajan tabanlı bir yardımcı araç seçeneği.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "cd402f91",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/siber-guvenlik-baskanligindan-kritik-siber-guvenlik-uyarisi/",
+   "title_orig": "Siber Güvenlik Başkanlığı’ndan kritik siber güvenlik uyarısı",
+   "title_tr": "Siber Güvenlik Başkanlığı'ndan ASP.NET için kritik RCE uyarısı: NemesIIS (CVE-2026-142748)",
+   "summary_tr": "Siber Güvenlik Başkanlığı, Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkileyen, \"NemesIIS\" adlı ve kritik seviyede bir uzaktan kod çalıştırma zafiyeti (CVE-2026-142748) duyurdu. Başkanlığa göre internete açık ASP.NET tabanlı IIS sunucularında kimlik doğrulaması olmadan yetkisiz kod çalıştırılabilir. Kurum ulusal ölçekte tarama başlattı. Etkilenen kurumlardan Microsoft güncellemelerini hızla uygulamaları, sistem kayıtlarını geriye dönük incelemeleri ve şüpheli bulguları bildirmeleri isteniyor.",
+   "why_tr": "İnternete açık IIS/ASP.NET sunucusu işletiyorsanız etkilenip etkilenmediğinizi kontrol etmeniz, yamayı uygulamanız ve logları geriye dönük gözden geçirmeniz gerekir.",
+   "published": "2026-12-09T19:59:28+00:00",
+   "tags": []
+  },
+  {
+   "id": "87d7fb61",
+   "topic": "teknoloji",
+   "kind": "preview",
+   "score": 4,
+   "source": "SemiAnalysis",
+   "via": "",
+   "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+   "title_orig": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+   "title_tr": "VLSI 2026: TSMC A16, Intel 18A-P ve Samsung SF2P karşılaştırması",
+   "summary_tr": "Üç foundry de GAA nanosheet platformlarına geçtiği için VLSI 2026 yeni transistör mimarilerinden çok yarım-düğüm türevlerine odaklandı. TSMC'nin 2026'nın dördüncü çeyreğinde seri üretimi planlanan A16'sı doğrudan backside kontaklarla (DBC) güç iletiyor. Intel 18A-P, PowerVia'yı temel alıp en hızlı transistörlerde ek bir backside kaynak kontağı kullanıyor. Samsung SF2P ise frontside power'da kalıyor. Kaynak metin yarıda kesildiği için yazının geri kalanı (CFET, 1000 katmanlı NAND, 3D DRAM vb.) özete yansımadı.",
+   "why_tr": "Backside power yaklaşımları arasındaki fark, gelecek çip nesillerinin performans, güç ve alan dengesini belirleyeceği için donanım yol haritasını izleyen mühendisler açısından ilgi çekici.",
+   "published": "2026-12-10T02:40:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "b1f8f621",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Hardware Plus",
+   "via": "",
+   "url": "https://hwp.com.tr/ab-made-in-europe-duzenlemesi-toyota-mudahelesi-335622",
+   "title_orig": "AB Made in Europe Düzenlemesi Türkiye’deki Otomotiv Üretimini Tehdit Ediyor: Toyota Devreye Girdi!",
+   "title_tr": "AB \"Made in Europe\" düzenlemesi Türkiye'nin otomotiv üretimini tehdit ediyor, Toyota itiraz ediyor",
+   "summary_tr": "AB'nin Sanayi Hızlandırma Yasası kapsamındaki \"Made in Europe\" yaklaşımı, kamu alımları ve bazı teşviklerde Avrupa'da üretim şartı arıyor. Son uzlaşma metnine göre elektrikli araçlarda nihai montajın AB, EFTA ülkeleri veya Birleşik Krallık'ta yapılması öngörülüyor. Bu durum Türkiye'de üretilen araçları ve yan sanayiyi dezavantajlı hale getirebilir, ancak düzenleme Türkiye'den ithalatı doğrudan yasaklamıyor. Toyota, \"Made with Europe\" yaklaşımını savunuyor. Ticaret Bakanı Ömer Bolat da konuyu Toyota Motor Europe yöneticisiyle görüştü. Kaynak metin yarıda kesildiği için görüşmenin ayrıntıları yok.",
+   "why_tr": "Türkiye'deki otomotiv ve yan sanayi tedarik zincirinde çalışan ya da bu sektöre yazılım sunan mühendisler için yatırım ve üretim kararlarındaki olası değişimi anlamak açısından faydalı.",
+   "published": "2026-12-09T13:12:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "26d2916b",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/denizlerde-gorunmez-suru-aselsan-kilic-seri-uretimde/",
+   "title_orig": "Denizlerde Görünmez Sürü: ASELSAN KILIÇ Seri Üretimde",
+   "title_tr": "ASELSAN KILIÇ Kamikaze Otonom Su Altı Aracı Seri Üretimde",
+   "summary_tr": "Deniz Kuvvetleri Komutanı, ASELSAN'daki KILIÇ ailesinin üretim faaliyetlerini yerinde inceledi. KILIÇ10 (132 cm uzunluk, 10 deniz mili menzil, tek kişi taşıyabiliyor) ve KILIÇ200 (350 cm uzunluk, 100 deniz mili menzil, ilave bataryayla 200) olmak üzere iki versiyon var. İkisi de entegre harp başlığı taşıyor, otonom görev yapabiliyor ve sürü harekatı kabiliyetine sahip.",
+   "why_tr": "Küçük, düşük maliyetli ve sürü halinde çalışan otonom su altı sistemlerinin seri üretime geçmesi, deniz harbinde otonomi ve yapay zeka destekli hedef tespitinin geldiği noktayı gösteriyor.",
+   "published": "2026-12-09T13:06:07+00:00",
+   "tags": []
+  },
+  {
+   "id": "b5a9181e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneLife",
+   "via": "",
+   "url": "https://dronelife.com/2026/12/08/federal-drone-battery-restrictions/",
+   "title_orig": "New Federal Drone Rule Puts Foreign Batteries in the Crosshairs",
+   "title_tr": "ABD'de Yeni Federal Kural: Yabancı Menşeli Drone Bataryaları Kısıtlama Kapsamında",
+   "summary_tr": "Federal Acquisition Security Council'in 8 Aralık'ta yayımladığı geçici kural, American Security Drone Act kapsamında kısıtlanan drone bileşenlerini belirliyor. Liste batarya ve motorları da içeriyor. Konsey, programlanabilir yazılımı veya iki yönlü iletişimi olmayan bataryaların doğrudan siber risk taşımadığını kabul ediyor, ancak sınırlı yerli üretim nedeniyle tedarik zinciri riski gördüğü için bunları da kapsama alıyor. Kural 7 Ocak 2027'de yürürlüğe girecek ve yorumlar aynı tarihe kadar alınacak. Batarya hücreleri ve ham maddeler konusu ise belirsiz kalıyor.",
+   "why_tr": "Federal kurumlara veya federal fonla alım yapan kurumlara drone sağlayan üreticiler için batarya ve motor tedarik zincirinin yeniden gözden geçirilmesi gerekebilir.",
+   "published": "2026-12-08T20:15:30+00:00",
+   "tags": []
+  },
+  {
+   "id": "f62bf589",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+   "title_orig": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+   "title_tr": "ABD Ordusu Ukrayna'nın Karşı-Drone Derslerini Öğrenemedi, Uzmanlar Kongre'ye Anlattı",
+   "summary_tr": "2 Aralık'taki Temsilciler Meclisi alt komite oturumunda uzmanlar, ABD'nin Ukrayna savaşından çıkan dersleri, özellikle karşı-drone savunmasında, yeterince uygulamadığını söyledi. Emekli Amiral Mark Montgomery, ABD'nin Körfez'deki üslere yönelik Shahed tipi saldırılara karşılık veremediğini belirtti. Tanıklar ayrıca Ukrayna'nın drone, önleyici ve elektronik harbi birleştiren asimetrik taktiklerini örnek gösterdi. Oturumda Avrupa'nın savunma harcamaları ve ABD desteği de tartışıldı.",
+   "why_tr": "Ucuz drone tehditlerine karşı savunma açığı, hem ordu mühendisliği hem de karşı-drone sistemlerinin geliştirilmesi açısından güncel bir ihtiyaç olarak öne çıkıyor.",
+   "published": "2026-12-09T17:42:57+00:00",
+   "tags": []
+  },
+  {
+   "id": "25fa4ef3",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/12/09/leidos-to-boost-pentagons-gps-denied-navigation-by-mapping-earths-magnetic-field/",
+   "title_orig": "Leidos to Boost Pentagon’s GPS-Denied Navigation by Mapping Earth’s Magnetic Field",
+   "title_tr": "Leidos, Dünya'nın Manyetik Alanını Haritalayarak GPS'siz Navigasyona Katkı Sağlayacak",
+   "summary_tr": "Leidos, DIU ile yaptığı en fazla 24,8 milyon dolarlık prototip sözleşme kapsamında GAUSS projesini yürütecek. Uzun dayanımlı insansız hava araçlarıyla Dünya'nın manyetik alanındaki değişimler ölçülüp haritalanacak. Manyetik navigasyon, uydu sinyallerini etkileyen karıştırma ve sahteciliğe karşı dirençli olduğu için çekişmeli ortamlara uygun görülüyor.",
+   "why_tr": "GPS'e bağımlı olmayan konumlandırma çözümleri arayan mühendisler için manyetik navigasyonun doğruluğu geniş ölçekli harita verisine bağlı olduğundan, bu proje veri toplama tarafındaki adımı temsil ediyor.",
+   "published": "2026-12-09T06:45:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "ae411500",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-tethered-flight-2027/",
+   "title_orig": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
+   "title_tr": "Shield AI X-BAT'ın Motorunu Kansas'ta Çalıştırdı, Serbest Uçuş 2027'ye Kaydı",
+   "summary_tr": "Shield AI, kuyruk üstünde duran X-BAT prototipinin motorunu Kansas'ta çalıştırmaya başladı. İlk uçuş, vinçle bağlı bir askı (hover) testi olacak. Bağsız dikey kalkış ve iniş ise Ekim 2025'te duyurulan 2026 sonbaharı yerine Şubat veya Mart 2027'ye ertelendi. Motor, F-15 ve F-16'larda uçan General Electric F110, ve proje Donanma'nın RIMES programından finanse ediliyor.",
+   "why_tr": "Dikey kalkış-iniş yapan bir savaş drone'unun test sırası ve takvim kaymaları, yeni nesil insansız platform geliştirmenin zorluklarını gösteriyor.",
+   "published": "2026-12-08T12:11:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "b96b4378",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/08/fcc-xcraft-nano-black-ops-flykr-covered-list-exemption/",
+   "title_orig": "FCC Clears xCraft's $599 FLYKR, a Consumer Drone Headed to Kickstarter",
+   "title_tr": "FCC, xCraft'ın 599 Dolarlık FLYKR Tüketici Drone'una Onay Verdi",
+   "summary_tr": "FCC, 2 Aralık'ta Idaho merkezli xCraft'ın Nano Black Ops 3.0 ve FLYKR 1.0 drone'larını Covered List'ten muaf tuttu. FLYKR, sesle kontrol edilen, katlanabilir ve Kickstarter'da satışa çıkması planlanan bir tüketici drone'u. Onay, şirketin başvurusundaki yerlileştirme planına uyulmasına bağlı. Kaynakta FLYKR için yalnızca konsept görseli ve sınırlı özellik bilgisi bulunuyor.",
+   "why_tr": "Muafiyet sürecinden geçen ilk tüketici drone'u olması, ancak onayın yerlileştirme planına bağlı olması, bu alanda ürün seçen alıcılar için dikkate değer bir koşul.",
+   "published": "2026-12-08T13:46:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "e0b07926",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+   "title_orig": "Germany Revives Army Air Defense Force To Counter Drone Threat",
+   "title_tr": "Almanya, Drone Tehdidine Karşı Kara Ordusu Hava Savunma Birliğini Yeniden Kurdu",
+   "summary_tr": "Almanya, 2012'de lağvedilen Heeresflugabwehrtruppe'yi 7 Aralık'ta Lüneburg'da düzenlenen törenle yeniden kurdu ve özel bir karşı-drone bataryası da devreye aldı. İlk kabiliyet, Luftwaffe'den Ordu'ya devredilen Ozelot sistemine dayanıyor. İlerleyen yıllarda Skyranger 30, IRIS-T SLS ve IRIS-T SLM sistemleri eklenecek, ancak Skyranger tesliminde gecikme bildirildi. Ordu ayrıca tabur düzeyine kadar drone savunma müfrezeleri kurmayı planlıyor.",
+   "why_tr": "Karşı-drone yeteneğinin merkezi birimlerden her tabura yayılması, bu alandaki sistem ve yazılım taleplerinin yönünü gösteriyor.",
+   "published": "2026-12-09T17:08:26+00:00",
+   "tags": []
+  },
+  {
+   "id": "88ad9251",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/12/08/autonomous-soaring-flight-from-theory-to-reality-darpa/",
+   "title_orig": "Autonomous Soaring Flight: from Theory to Reality – DARPA",
+   "title_tr": "DARPA Albatross: Otonom Süzülme Uçuşu Teoriden Pratiğe",
+   "summary_tr": "DARPA'nın Albatross programı, 2 ve 4 metrelik İHA'ların termal ve yamaç yükselmesi gibi atmosferik enerjiyi kullanarak menzil ve dayanımı iki katından fazla artırmasını sağladı. New Mexico'daki testte uçak, Silver Badge düzeyine eşdeğer performans gösterdi. Yazılım mevcut otopilot donanımında ek sensör gerektirmeden çalışıyor. Özel platformlarda test için yayımlanan RFI'ye yanıtlar 17 Aralık'a kadar verilebiliyor.",
+   "why_tr": "Salt yazılımla uçuş dayanımını artırmak, batarya ve donanım maliyetine dokunmadan performans kazanımı sağlayan bir yaklaşım olarak mühendisler için ilgi çekici.",
+   "published": "2026-12-08T06:30:24+00:00",
+   "tags": []
+  },
+  {
+   "id": "3ac80d83",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/overland-ai-hits-1-5-billion-valuation-as-investors-pour-360-million-into-self-driving-military-vehicles/",
+   "title_orig": "Overland AI hits $1.5 billion valuation as investors pour $360 million into self-driving military vehicles",
+   "title_tr": "Overland AI, 360 Milyon Dolar Yatırımla 1,5 Milyar Dolar Değerlemeye Ulaştı",
+   "summary_tr": "ABD'li otonom askeri kara aracı üreticisi Overland AI, Benchmark liderliğindeki B Serisi turunda 360 milyon dolar topladı ve 1,5 milyar dolar değerlendi. Tutarın 60 milyon doları risk sermayesi borcu. Şirket parayı yeni bir robotik fabrikasına, yurt dışı genişlemeye ve yeni ürünlere ayıracak. Araçlar OverDrive yazılımıyla uzaktan sürülmeden kendi yolunu buluyor.",
+   "why_tr": "Kara araçlarında otonominin yatırım çekmesi, zorlu arazi ve GPS'siz ortamlarda çalışan yazılım alanında talep olduğunu gösteriyor.",
+   "published": "2026-12-10T00:41:06+00:00",
+   "tags": []
+  },
+  {
+   "id": "b0969685",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+   "title_orig": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
+   "title_tr": "Kraliyet Donanması Project 'Mako' Otonom Mayın Etkisizleştirme Sistemini Göreve Hazırlıyor",
+   "summary_tr": "Birleşik Krallık Kraliyet Donanması, Valor ROV tabanlı otonom mayın karşı tedbir sistemi Project 'Mako'nun görev için hazır olduğunu duyurdu. Sistem altı ayda hizmete alındı. REMUS insansız su altı araçları şüpheli nesneleri tespit ediyor, ardından insansız yüzey aracı üzerindeki Valor ROV bunları kamerayla belirleyip patlayıcı yükle etkisizleştiriyor. Operasyon, 20 fitlik konteyner boyutundaki uzak kontrol merkezinden yönetiliyor.",
+   "why_tr": "Hızla hizmete alınan, insansız yüzey ve su altı araçlarını birleştiren bu mimari, hibrit filo yaklaşımının pratik bir örneği olarak incelemeye değer.",
+   "published": "2026-12-08T10:51:51+00:00",
+   "tags": []
+  },
+  {
+   "id": "bb7a0022",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/gri-bolge-60",
+   "title_orig": "Gri Bölge #60",
+   "title_tr": "Gri Bölge #60: Kim Jong-un'un Pekin Ziyareti ve Çin–Kuzey Kore İlişkilerindeki Ayrışan Öncelikler",
+   "summary_tr": "Kim Jong-un'un 1-3 Aralık'taki Pekin ziyareti, 1982'den bu yana bir Kuzey Kore liderinin Çin'e yaptığı ilk resmi devlet ziyareti olarak öne çıkıyor. Yazıya göre iki ülke ittifakın tarihsel ve ideolojik bağlarını vurgulasa da nükleer program, ekonomik bağımlılık ve ABD ile yürütülen müzakereler konusunda öncelikleri farklı. Nükleer meselenin kamuya açık açıklamalarda yer almaması, Kuzey Kore'ye programından vazgeçmeden Çin'le ilişkilerini güçlendirme alanı tanıyor. Metnin sonunda Putin'in Moskova'yı 'Üçüncü Roma' olarak tanımlamasına dair bir bölüm başlıyor, ancak metin bu noktada kesildiği için kaynak metin yetersiz.",
+   "why_tr": "Doğrudan yazılım mühendisliğiyle ilgili değil; ancak bölgesel jeopolitik gelişmeleri takip etmek isteyen bir mühendis için Doğu Asya'daki güç dengelerine dair genel bir bağlam sunuyor.",
+   "published": "2026-12-09T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "55a26c73",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/yapay-zekanin-isinizi-elinizden-alacagindan-mi-endiseleniyorsunuz-isverenlere-gore-giris-seviyesi-ise-alimlar-bu-sayede-artiyor",
+   "title_orig": "Yapay Zekânın İşinizi Elinizden Alacağından mı Endişeleniyorsunuz? İşverenlere Göre Giriş Seviyesi İşe Alımlar Bu Sayede Artıyor",
+   "title_tr": "Gallup: İşverenlerin Üçte Biri Yapay Zekâ Sayesinde Giriş Seviyesi İşe Alımın Arttığını Söylüyor",
+   "summary_tr": "Gallup araştırmasına göre işverenlerin yüzde 34'ü yapay zekâ sayesinde giriş seviyesinde daha fazla kişi işe aldığını, yüzde 23'ü işe alımın azaldığını, yüzde 44'ü ise bir etki olmadığını belirtiyor. İşverenler işe alımda en çok iletişim becerisine (yüzde 83) değer veriyor; yapay zekâ araçlarını kullanabilme yüzde 30'la listenin sonunda kalıyor. Çalışanlar ise daha karamsar: Pew Research'e göre Amerikalıların yüzde 71'i yapay zekânın iş sayısını azaltacağını düşünüyor.",
+   "why_tr": "Yapay zekâ araç bilgisinin tek başına işe alımda öne çıkan bir ölçüt olmadığını, iletişim ve eleştirel düşünme gibi becerilerin daha ağır bastığını gösteriyor; ancak veriler anket temelli ve ABD odaklı.",
+   "published": "2026-12-08T08:22:22+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "17791176",
+  "db511d78",
+  "9f4a43a0"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 148,
+   "teknoloji": 24,
+   "jeopolitik": 2,
+   "liderlik": 6,
+   "savunma": 147
+  },
+  "selected": 26,
+  "sources": {
+   ".NET Blog": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Air & Space Forces Magazine": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 15,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Defense Tech Daily": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneLife": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "DroneXL": {
+    "candidates": 17,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "European Security & Defence": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 1,
+    "published": 3,
+    "avg_score": 3.5
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Inc. Türkiye": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Morning Dew": {
+    "candidates": 79,
+    "scored": 8,
+    "skipped_text": 0,
+    "published": 4,
+    "avg_score": 3.38
+   },
+   "Naval News": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "SemiAnalysis": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: entity-framework": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: user-interface": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow: visual-studio": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The GitHub Blog": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 8,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.33
+   },
+   "UAS Weekly": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
