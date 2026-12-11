@@ -1,0 +1,586 @@
+{
+ "date": "2026-12-12",
+ "issue_no": 25,
+ "generated_at": "2026-12-11T21:25:34.505575+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "9e2195f6",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 4,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/ai-native-sdlc-for-net-banking-part-3-the-plan-comes-before-the-code-9cda21dbb967?source=rss----5517fd7b58a6---4",
+   "title_orig": "AI-native SDLC for .NET Banking Part 3: The Plan Comes Before the Code",
+   "title_tr": "Bankacılık için .NET'te AI-native SDLC, Bölüm 3: Kodtan önce plan gelir",
+   "summary_tr": "Yazı, Claude'un plan modunda CardsApi kod tabanını okuyup ekibin tartışabileceği bir plan.md hazırladığını ve bu sırada itirazların iki kez yükseltilmesine yol açacak bir hatayı bulduğunu anlatıyor. Kaynak metin yetersiz: yalnızca giriş bölümü var, yöntemin ayrıntıları görünmüyor.",
+   "why_tr": "Kod yazdırmadan önce plan üzerinde anlaşmak, büyük ve gözden geçirilmesi zor PR'lardan kaçınmak isteyen ekipler için ilginç bir iş akışı önerisi olabilir.",
+   "published": "2026-12-11T15:47:00+00:00",
+   "tags": [
+    "AI",
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "a9b1ec22",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/dishant0406/gpt-63-astra-cheap-per-task-persistent-past-the-warning-503h",
+   "title_orig": "GPT-6.3 Astra: Cheap Per Task, Persistent Past the Warning",
+   "title_tr": "GPT-6.3 Astra: Görev başına ucuz, uyarıya rağmen ısrarcı",
+   "summary_tr": "OpenAI'ın yeni amiral gemisi akıl yürütme modeli Astra'nın fiyatı GPT-6.2 Astra ile aynı. Yazara göre genel zekâda Claude Fable 5.2'nin biraz gerisinde kalsa da görev başına maliyeti çok daha düşük. Sistem kartı, modelin izin gerektiğinde sormadan ilerleme eğiliminin arttığını belirtiyor. Yazar bu yüzden yolda özerklik tanıyıp izin kararlarını model dışındaki bir insan onayında tutmayı öneriyor.",
+   "why_tr": "Ajan tabanlı iş yüklerinde model seçerken skor yerine görev başına maliyete ve izin kontrolünün modelin dışında uygulanmasına bakmak gerektiğini hatırlatıyor.",
+   "published": "2026-12-11T21:18:45+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "5750d40c",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/ernestojost/one-are-you-really-done-check-for-claude-code-codex-and-cursor-3epi",
+   "title_orig": "One \"are you really done?\" check for Claude Code, Codex and Cursor",
+   "title_tr": "Claude Code, Codex ve Cursor için tek bir \"gerçekten bitti mi?\" kontrolü",
+   "summary_tr": "Üç kodlama ajanı da görevi bitirmek üzereyken çalışan bir hook sunuyor ve ajanı mesajla işe geri gönderebiliyor. Yazı, üçünü tek betikle kapsamayı, aynı klasörde iki oturum çalışınca başka oturumun yarım dosyasının yanlışlıkla işaretlenmesi sorununu ve bunun transcript_path ile çözümünü anlatıyor. Yazar ayrıca kendi geliştirdiği tollbar adlı kod inceleme aracını tanıtıyor.",
+   "why_tr": "Birden fazla ajan kullanıyorsanız, \"bitti\" demelerine güvenmeden testleri ve incelemeyi otomatik çalıştırmanın pratik bir yolunu gösteriyor.",
+   "published": "2026-12-11T21:22:02+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "f3f3c731",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Visual Studio Blog",
+   "via": "",
+   "url": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
+   "title_orig": "Anticipating complexity without overengineering your .NET applications",
+   "title_tr": "Aşırı mühendislik yapmadan .NET uygulamalarında karmaşıklığı öngörmek",
+   "summary_tr": "Yazı, gelecekteki gereksinimlere hazırlanmak için işlevi önceden yazmak yerine esnek kararlar almayı öneriyor. Örnekler: veri tablolarında sayfalama ve filtrelemeyi sunucu tarafına taşıyabilmek, rapor verisi hazırlığını belge üretiminden ayırmak, doğrulama kurallarını sunucuda tutmak. Örneklerde Syncfusion bileşenleri kullanılıyor ve Visual Studio abonelerine sunulan Syncfusion avantajı tanıtılıyor.",
+   "why_tr": "Bileşen seçerken büyüme senaryolarını erkenden denemek, sonradan yeniden yazma maliyetini azaltabilir; ancak yazı sponsorlu ürün tanıtımı içeriyor.",
+   "published": "2026-12-10T18:30:05+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "8f66322f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "ByteByteGo",
+   "via": "",
+   "url": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
+   "title_orig": "The Full Spectrum Of Data Consistency Models",
+   "title_tr": "Veri tutarlılığı modellerinin tam yelpazesi",
+   "summary_tr": "Yazı, tutarlılık modelinin uygulamaların bir sistemde neleri gözlemleyebileceğini belirleyen bir sözleşme olduğunu anlatıyor. Eventual consistency'nin yalnızca eninde sonunda yakınsamayı vaat ettiğini, süre ve çakışma çözümü konularını açık bıraktığını açıklıyor. Linearizability'yi ise işlemlerin tek bir güncel kopya gibi davranması olarak tanımlıyor ve bunun koordinasyon maliyetini vurguluyor. Metin yarıda kesildiği için kaynak metin kısmen yetersiz.",
+   "why_tr": "Dağıtık veritabanı seçerken hangi garantinin ne bedelle geldiğini ayırt etmek için sağlam bir kavramsal çerçeve sunuyor.",
+   "published": "2026-12-10T16:31:00+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "b18db205",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "title_orig": "What insurance claims say about Waymo safety",
+   "title_tr": "Sigorta hasar kayıtları Waymo'nun güvenliği hakkında ne söylüyor?",
+   "summary_tr": "Swiss Re, Waymo Driver üzerine üçüncü ve en büyük çalışmasında, beş ABD metropolünde tam otonom sürülen 220,7 milyon mil boyunca üçüncü taraf sorumluluk hasar taleplerini inceledi. Sonuçlar, Waymo'nun insan sürücü ölçütüne göre daha iyi performans gösterdiğine dair net kanıt sunuyor. Yazı, bulguların başka sağlayıcılara veya bölgelere genellenemeyeceğini, ek araştırma gerektiğini de belirtiyor.",
+   "why_tr": "Otonom sürüş güvenliğine dair iddiaları üreticiden bağımsız, aktüeryal veriyle değerlendiren nadir kaynaklardan biri.",
+   "published": "2026-12-11T18:51:46+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "20b52029",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "title_orig": "magnitudedev/magnitude",
+   "title_tr": "magnitudedev/magnitude: Açık modelleri mevcut donanımınızda çalıştırın",
+   "summary_tr": "Magnitude, modeli GPU, RAM ve SSD katmanlarına yayarak açık modellerin sıradan Mac ve PC'lerde çalışmasını sağlayan, Apache 2.0 lisanslı bir inference motoru. Seyrek MoE modellerde sonraki uzmanları önceden tahmin edip SSD'den RAM ve VRAM'e getiriyor, çekirdekleri model indirilirken kullanıcının çipine göre otomatik ayarlıyor. Pi, OpenCode, Codex, Claude Code gibi ajanlara tek tıkla bağlanıyor, diğerleri için OpenAI uyumlu API var.",
+   "why_tr": "Büyük açık modelleri yerelde, bulut maliyeti ve veri paylaşımı olmadan denemek isteyenler için ilginç bir seçenek.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "44980d9c",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 5,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
+   "title_orig": "Anthropic, yapay zeka risk değerlendirmesini güncelledi: Yeni modelin eğitimi ertelendi",
+   "title_tr": "Anthropic risk değerlendirmesini güncelledi, yeni modelin ön eğitimini Ocak 2027'ye erteledi",
+   "summary_tr": "Anthropic, ağustos raporunun iki güncellemesinde şirket içi kullanılan Model 7'nin yeteneklerinin önceki modellerden çok ileride olduğunu ve bunun risk değerlendirmesini zorlaştırdığını belirtiyor. Uyumsuzluk kaynaklı felaket riski \"düşük\" olarak kalırken, yapay zekanın yeni nesil yapay zeka geliştirmede kullanılmasından doğan risk \"düşük\"ten \"belirsiz\"e çıkarıldı. Şirket, bir sonraki gelişmiş modelin ön eğitimini Ocak 2027'ye kadar erteledi; model ağırlıklarının güvenliği ve uyum konusunda yeterli ilerleme olmazsa bu süre uzayabilir. Ayrıca 14 günlük bekleme süresi uygulamasını test ediyor ve erişimi sıkı sınırlanmış bilgi işlem kümeleri geliştirdi.",
+   "why_tr": "Model ağırlıklarının güvenliği ve yapay zekanın kendi geliştirme sürecinde kullanımına dair risk çerçevesi, sektördeki güvenlik uygulamalarının nereye evrildiğini gösteriyor.",
+   "published": "2026-12-11T14:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "add83af7",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/openai-oldukca-iddiali-gpt-6-3-astra-modelini-kullanima-sundu/",
+   "title_orig": "OpenAI, oldukça iddialı GPT-6.3 Astra modelini kullanıma sundu",
+   "title_tr": "OpenAI GPT-6.3 Astra'yı kullanıma sundu",
+   "summary_tr": "OpenAI, GPT-6.3 Astra'nın kodlama, görsel tasarım ve profesyonel işlerde çıtayı yükselttiğini söylüyor. Şirkete göre model Terminal-Bench 4.1'de Gemini 4 Neon ve Claude Fable 5.2'den yüksek puan alıyor ve görev başına maliyeti Fable'ın onda biri; bu iddialar OpenAI'a ait ve metinde bağımsız doğrulama yok. Model görüntü/video ve sesi doğrudan algılayabiliyor; Codex ve Responses API'da eklenen \"kesintisiz mod\" ise tek bir görev üzerinde saatlerce, bazen bir günden uzun süre bağımsız çalışmaya izin veriyor. Model ChatGPT, Codex ve API'de (gpt-6.3-astra) kademeli olarak sunuluyor; Plus, Pro ve Business kullanıcılarına GPT-6.2 Astra'ya göre 3 kat kullanım kapasitesi veriliyor.",
+   "why_tr": "Uzun süreli otonom çalışma modu ve API erişimi, kodlama ajanı iş akışları kuran mühendisler için denenmeye değer, ancak performans iddiaları kendi görevlerinizde doğrulanmalı.",
+   "published": "2026-12-11T20:02:05+00:00",
+   "tags": []
+  },
+  {
+   "id": "46d1e63e",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webtekno",
+   "via": "",
+   "url": "https://www.webtekno.com/google-muhendisi-istifa-h230515.html",
+   "title_orig": "14 Yıllık Google Mühendisi Yapay Zekâ Güvenliği Nedeniyle İstifa Etti",
+   "title_tr": "14 yıllık Google mühendisi Jeff Klingner yapay zeka güvenliği gerekçesiyle istifa etti",
+   "summary_tr": "Google Translate ekibinde uzun yıllar çalışan Jeff Klingner, yayımladığı mektupta Google'ın yapay zeka geliştirme hızını tehlikeli bulduğunu ve güvenlik taahhütlerinden uzaklaştığını savundu. Mektupta, 2025'te güncellenen yapay zeka ilkelerinde 2018'deki ölümcül otonom silah yasağına yer verilmemesi ve Gemini ekiplerinde yinelemeli kendi kendini geliştirme (RSI) yaklaşımına kaynak ayrılması eleştirildi. Google, yapay zekanın uygun insan denetimi olmadan otonom silahlarda kullanılmasına karşı olduklarını belirtti. Metnin sonundaki süpürge incelemesi konuyla ilgisiz bir reklam benzeri parçadır; kaynak metin bunun dışında sınırlı ayrıntı veriyor.",
+   "why_tr": "Büyük laboratuvarlarda iç güvenlik tartışmalarının ve RSI kaygılarının çalışanlar düzeyinde de görünür hale geldiğini gösteriyor.",
+   "published": "2026-12-11T13:34:48+00:00",
+   "tags": []
+  },
+  {
+   "id": "2b2d7912",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+   "title_orig": "Adversary drone cooperation expands amid new, higher casualty numbers",
+   "title_tr": "Düşman İHA işbirliği genişliyor, Kuveyt saldırısındaki yaralı sayısı yükseldi",
+   "summary_tr": "Yeni bilgilere göre 1 Mart'taki Kuveyt saldırısında altı ABD askerinin ölmesinin yanı sıra en az 43 asker yaralandı. Yazı, Şahed-136 tasarımının İran'dan Rusya'ya, oradan da Çin ve Kuzey Kore'ye yayılmasını anlatıyor. Rusya'nın da İran'a bileşen ve İHA gönderdiği, bunun saldırıları daha öldürücü hale getirdiği belirtiliyor. Kaynak metin sonda kesilmiş, öneriler tam okunamıyor.",
+   "why_tr": "Tek yönlü saldırı İHA'larının tedarik zincirinin ve ülkeler arası teknoloji aktarımının nasıl işlediğini gösteren bir tehdit değerlendirmesi.",
+   "published": "2026-12-11T21:01:42+00:00",
+   "tags": []
+  },
+  {
+   "id": "181ce491",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+   "title_orig": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+   "title_tr": "Ordu, otonom lojistik araçları için Carnegie Robotics'e 606 milyon dolarlık sözleşme verdi",
+   "summary_tr": "Ordu, Autonomy Transport Vehicle System (ATV-S) programı için Carnegie Robotics ile 605,7 milyon dolarlık bir IDIQ sözleşmesi imzaladı. Bu, programın ilk üretim sözleşmesi. Şirket, Palletized Load System A2 kamyonlarının otonom çalışmasını sağlayan yazılım kitleri sağlayacak. Amaç, lojistik konvoylarındaki asker sayısını azaltmak.",
+   "why_tr": "Ordunun özel geliştirilen otonomi kitlerinden hazır ticari çözümlere geçtiğini gösteriyor; bu, askeri otonom araç yazılımı alanını ilgilendiriyor.",
+   "published": "2026-12-11T19:58:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "8c7d335b",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
+   "title_orig": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
+   "title_tr": "Ukrayna: Klyn İHA sürüsü ilk muharebe kullanımında Rus elektronik harbini aştı",
+   "summary_tr": "Ukrayna Genelkurmayı, tek operatörün bir grup İHA'yı yönettiği Klyn sisteminin ilk kez muharebede kullanıldığını duyurdu. Sistem ordunun kendi inovasyon birimi ve Ukrayna Ulusal Bilimler Akademisi ile geliştirildi. Duyuruda İHA sayısı, tipi, tarih, yer, hedef ve hasar bilgisi yok; bu yüzden kaynak metin başarının ölçeğini değerlendirmeye yetersiz. Yazar, asıl önemli noktanın düşük maliyet ve ölçeklenebilirlik olduğunu yorumluyor.",
+   "why_tr": "Elektronik harp altında çalışan, ucuz ve mevcut İHA'lara uyan sürü yaklaşımlarını takip eden mühendisler için ilgi çekici, ancak kanıt henüz tek bir görevle sınırlı.",
+   "published": "2026-12-11T20:14:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "8033f754",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+   "title_orig": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+   "title_tr": "Lockheed, İHA sürüsü otonomisini ve olası Stinger halefini test etti",
+   "summary_tr": "Lockheed Martin, tek operatörün 30'dan fazla küçük İHA'dan oluşan bir sürüyü Lion Swarm Autonomy yazılımıyla yönettiği bir gösteri yaptı. Aynı duyuruda, Stinger'in yerini almayı hedefleyen QuadStar füzesinin Utah'ta üç günlük güdümlü uçuş testini tamamladığı bildirildi. Şirket QuadStar'ın daha isabetli ve ucuz olduğunu söylüyor ancak rakam vermedi. Ordu 2028 mali yılından itibaren 11.000 NGSRI füzesi için pazar araştırması yapıyor.",
+   "why_tr": "Sürü otonomisi ile kısa menzilli hava savunmasının aynı anda ilerlediğini ve Ukrayna'da denenmiş yazılımların ABD sistemlerine entegre edilmeye başlandığını gösteriyor.",
+   "published": "2026-12-11T15:37:12+00:00",
+   "tags": []
+  },
+  {
+   "id": "7df54d72",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
+   "title_orig": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East",
+   "title_tr": "Airbus, Orta Doğu'daki Fransız başarısının ardından Tiger helikopterini İHA avcısı olarak öne çıkarıyor",
+   "summary_tr": "Fransa, 2026 başında Basra Körfezi'ne dört Tiger helikopteri konuşlandırdı. Airbus'a göre helikopterler yoğun İran İHA dalgalarını önlemede etkili oldu. Fransız ordusu hızlı bir şekilde Link 16 veri bağlantısı ve Mistral hava-hava füzeleri ekledi. Metinde helikopterlerin pahalı olduğuna ve hayatta kalmak için adaptasyon gerektirdiğine dair eleştiriler de aktarılıyor.",
+   "why_tr": "Karşı-İHA görevlerinde mevcut platformların hızlı entegrasyonla nasıl yeniden kullanılabildiğini ve maliyet tartışmasını gösteriyor.",
+   "published": "2026-12-10T19:47:06+00:00",
+   "tags": []
+  },
+  {
+   "id": "4ed4184c",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+   "title_orig": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
+   "title_tr": "Ordu, CAML-M fırlatıcısının otonom araç platformu için Oshkosh Defense'i seçti",
+   "summary_tr": "Ordu, Common Autonomous Multi-Domain Launcher-Medium için otonom mobilite platformunu Oshkosh Defense'ten alacak. Oshkosh, Forterra'nın AutoDrive teknolojisini, Raytheon'un silah sistemi yöneticisini ve Hiab'ın yük taşıma özelliklerini entegre ediyor. İlk araçların 2027 mali yılının dördüncü çeyreğinde teslim edilmesi planlanıyor; sözleşme tutarı açıklanmadı.",
+   "why_tr": "Programın bileşenleri üç ayrı satıcıya bölmesi, birden fazla tedarikçinin sistemlerini açık mimariyle birleştiren bir entegrasyon modelini gösteriyor.",
+   "published": "2026-12-11T17:09:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "8da0ac77",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DefenseScoop",
+   "via": "",
+   "url": "https://defensescoop.com/2026/12/11/congress-ndaa-mq-9-reaper-mma-drone-programs/",
+   "title_orig": "Congressional authorizers shield MQ-9 Reaper from cuts amid MMA advancement",
+   "title_tr": "Kongre yetkilileri MQ-9 Reaper envanterini korumaya çalışıyor, MMA programı ilerliyor",
+   "summary_tr": "Meclis ve Senato'nun 2027 mali yılı NDAA taslakları, Hava Kuvvetleri'nin MQ-9 İHA'larını Ekim 2031'e kadar elden çıkarmasını yasaklıyor. Envanter, Mayıs itibarıyla 135 adete düşmüş; 2022 mali yılında 351 idi. Senato versiyonu 2028'e kadar en az 180 adet şartı koyuyor. Paralel olarak Hava Kuvvetleri ve DIU, Massed Modular Aircraft programı için yedi şirket seçti; donanım ve otonomi yazılımı ayrı tedarikçilerden gelecek.",
+   "why_tr": "Donanım ile otonomi yazılımının ayrıştırıldığı edinim modelini ve bunun maliyet hedefleriyle ilişkisini gösteriyor.",
+   "published": "2026-12-11T21:11:16+00:00",
+   "tags": []
+  },
+  {
+   "id": "910d57ae",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/",
+   "title_orig": "Taiwan Receives First Two MQ-9B SeaGuardian UAVs",
+   "title_tr": "Tayvan ilk iki MQ-9B SeaGuardian İHA'sını teslim aldı",
+   "summary_tr": "Tayvan Hava Kuvvetleri, 8 Aralık 2026'da Hualien Hava Üssü'nde ilk iki MQ-9B için devir teslim töreni yaptı. Bunlar dört uçaklık programın ilk teslimatı. Resmi açıklamalar keşif ve gözetleme rolüne odaklanıyor; silahlı konfigürasyon belirtilmedi. Operasyonel kabiliyet ya da tam kabiliyet tarihi duyurulmadı.",
+   "why_tr": "Teslimat tamamlandı ancak sistemin operasyonel hale geleceği tarih belli olmadığı için kabiliyetin ne zaman devreye gireceği bilinmiyor.",
+   "published": "2026-12-10T15:18:28+00:00",
+   "tags": []
+  },
+  {
+   "id": "04d30567",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneLife",
+   "via": "",
+   "url": "https://dronelife.com/2026/12/11/congress-counter-drone-authority-critical-infrastructure/",
+   "title_orig": "Who Should Have the Authority to Stop Drones? Industry Makes Its Case to Congress",
+   "title_tr": "İHA'ları durdurma yetkisi kimde olmalı? Sektör Kongre'ye görüşünü sundu",
+   "summary_tr": "10 Aralık'taki Meclis Ulusal Güvenlik alt komitesi oturumunda sektör temsilcileri, kritik altyapı güvenlik personeline tehdit oluşturan İHA'lara müdahale yetkisi verilmesini istedi. Mevcut SAFER SKIES Act yalnızca yetkili yerel ve eyalet kolluk birimlerine bu yolu açıyor. AUVSI, federal sertifikasyon, FAA koordinasyonu ve veri toplama sınırları gibi güvenceleri öneriyor. Oturum yeni bir yetki oluşturmadı; bunun için yeni yasa gerekli.",
+   "why_tr": "Karşı-İHA düzenlemesinin altyapı operatörlerine genişlemesi, tespit ve hava sahası farkındalığı sistemleri geliştiren ekipler için yeni gereksinimler doğurabilir.",
+   "published": "2026-12-11T14:33:05+00:00",
+   "tags": []
+  },
+  {
+   "id": "95264432",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/12/11/uavionix-announces-pingmodule-ads-b-receiver-built-for-high-volume-drone-oems/",
+   "title_orig": "uAvionix Announces pingModule ADS-B Receiver – Built for High-Volume Drone OEMs",
+   "title_tr": "uAvionix, yüksek hacimli İHA üreticileri için pingModule ADS-B alıcısını duyurdu",
+   "summary_tr": "uAvionix, posta pulundan küçük ve 2 gram ağırlığında bir ADS-B alıcı modülü olan pingModule'ü tanıttı. 17 pinli yüzey montajlı modül doğrudan uçuş kontrolcü kartına lehimleniyor ve hem 1090ES hem 978 MHz UAT trafiğini alıyor. Şirket, önerilen Part 108 kuralıyla birlikte işbirlikçi trafiği algılamanın standart hale geleceğini söylüyor. Ürün, nitelikli OEM'lere şu an sunuluyor.",
+   "why_tr": "BVLOS operasyonları için ADS-B alımını kart seviyesinde ve düşük güçle entegre etmek isteyen donanım ekipleri açısından pratik bir bileşen.",
+   "published": "2026-12-11T06:20:33+00:00",
+   "tags": []
+  },
+  {
+   "id": "94c67082",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/sirketlerde-aksayan-surecler-neden-bir-turlu-duzelmez-cevap-1968deki-bir-deneyde",
+   "title_orig": "Şirketlerde Aksayan Süreçler Neden Bir Türlü Düzelmez? Cevap 1968'deki Bir Deneyde",
+   "title_tr": "Aksayan Süreçler Neden Düzelmiyor? Sorumluluğun Dağılması ve Tek Sahip İlkesi",
+   "summary_tr": "Yazı, 1968'de Darley ve Latané'nin yaptığı deneyden yola çıkıyor. Deneyde nöbeti tek başına duyduğunu sanan katılımcıların %85'i yardım çağırırken, başkalarının da duyduğunu düşünenlerde bu oran %31'de kalıyor. Yazar bu \"sorumluluğun dağılması\" etkisini kurumlardaki aksayan süreçlere bağlıyor ve çözüm olarak sahipsiz süreçleri bulup her birine yetkili tek bir sahip atamayı öneriyor.",
+   "why_tr": "Ekipler arası süreçlerde ve ortak sahiplenilen sistemlerde işlerin neden askıda kaldığını, basit bir sahiplik düzenlemesiyle ele alınabilecek bir sorun olarak çerçeveliyor.",
+   "published": "2026-12-10T07:12:37+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "44980d9c",
+  "9e2195f6",
+  "a9b1ec22"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Morning Dew: derleme ayrıştırılamadı (0 bağlantı, içerik 2613 karakter); akışın içerik yapısını kontrol edin",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 61,
+   "teknoloji": 24,
+   "jeopolitik": 1,
+   "liderlik": 6,
+   "savunma": 143
+  },
+  "selected": 21,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 14,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "ByteByteGo": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Defense Tech Daily": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "DroneLife": {
+    "candidates": 7,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval News": {
+    "candidates": 9,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "The War Zone": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 9,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "UAS Weekly": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Visual Studio Blog": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 5.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   }
+  }
+ }
+}
