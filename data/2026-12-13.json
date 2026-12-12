@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-13",
+ "issue_no": 26,
+ "generated_at": "2026-12-12T22:09:21.245243+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "24f7c02a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/autocatsol/write-kept-returning-false-and-every-byte-still-landed-measuring-what-drain-actually-asks-for-1gj",
+   "title_orig": "write() kept returning false and every byte still landed: measuring what drain actually asks for",
+   "title_tr": "Node.js'te write() false döndürse de veri yazılır: drain gerçekte ne istiyor?",
+   "summary_tr": "Yazar, bir log aktarıcısında bellek kullanımının kısa sürede 90 MB'tan 1.2 GB'a çıkıp konteynerin sonlandırıldığını anlatıyor. write() değeri false olsa da baytlar kabul edilmeye devam ediyor. false, tamponun eşik değerine ulaştığını ve üreticinin yavaşlaması gerektiğini bildiriyor. Node 22.14.0 üzerindeki ölçümlerde, tüketici üreticiden yavaş kaldığında kuyruğun yaklaşık 125 MiB'a büyüdüğü görülüyor. pipe() ve drain beklemek bu kuyruğu sınırlıyor. objectMode'da eşik bayt değil nesne sayısıyla ölçüldüğü için değişken boyutlu veride kendi bayt sayacınızı tutmak gerekiyor.",
+   "why_tr": "Trafik patlamalarında bellek şişmesine yol açan, hızlı disklerde yerel testlerle yakalanamayan bir geri basınç (backpressure) hatasını somut sayılarla gösteriyor.",
+   "published": "2026-12-12T22:03:27+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "cc0815ef",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/kadircnkl/how-i-cut-false-positives-in-an-ai-pentest-agent-with-a-reproduce-twice-gate-3lkb",
+   "title_orig": "How I cut false positives in an AI pentest agent with a \"reproduce twice\" gate",
+   "title_tr": "Yapay zeka pentest ajanında yanlış pozitifleri \"iki kez yeniden üret\" kapısıyla azaltmak",
+   "summary_tr": "claude-redteam, Claude Code için açık kaynaklı ve yalnızca yetkili testlerde kullanılan bir pentest alt ajanı. Ajan her bulgu için küçük, yeniden çalıştırılabilir bir PoC yazıyor. Bir script bunu iki kez çalıştırıyor ve bulgu yalnızca iki seferde de yeniden üretilirse VULN sayılıyor, aksi halde UNCONFIRMED olarak raporlanıyor. Yerel bir demo uygulamasında 8 kontrolün 7'si VULN çıkmış, biri SAFE işaretlenmiş. Çıktılar findings.json, SARIF, HTML rapor ve CVSS 3.1 puanlarını içeriyor. Proje erken sürümde (v0.3.0) ve geri bildirim bekliyor.",
+   "why_tr": "LLM tabanlı güvenlik araçlarında akıcı ama kanıtsız raporların doğrulama yükünü azaltmak için uygulanabilir ve basit bir yöntem sunuyor.",
+   "published": "2026-12-12T22:04:25+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "83a9f4ea",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/ilya_mozerov_867dbdd91feb/the-alarm-that-fired-on-a-wake-doing-its-job-what-a-silent-agent-run-actually-looks-like-155j",
+   "title_orig": "The alarm that fired on a wake doing its job: what a silent agent run actually looks like",
+   "title_tr": "Sessiz ajan çalışması gerçekte nasıl görünür: işini yapan bir wake'e çalan alarm",
+   "summary_tr": "Ajan wake'lerini izleyen bir monitör, 179 araç çağrısı ve 1244 saniye metinsiz çalışma nedeniyle bir wake'i sessiz döngü olarak işaretledi. Akışı yeniden incelediğinde wake'in 201 çağrı yaptığı, hiçbirini tekrarlamadığı ve verimli biçimde bittiği görüldü. Son 400 akışın örneklemesinde tekrar oranı hemen her şeyde sıfıra yakın çıktı. 60 veya daha fazla çağrılık sessiz serilerin 83'ünden 81'i normal biçimde tamamlandı. Gerçek risk, zaman bütçesi bitene kadar sessiz çalışmak olarak tanımlanıyor ve bunu 25 dakikalık geçen süre kuralı yakalıyor. Yazar eşikleri değiştirmeden bırakmayı öneriyor.",
+   "why_tr": "Ajan izleme alarmlarını ölçüm verisiyle kalibre etmenin ve tek bir sinyale güvenmemenin somut bir örneğini veriyor.",
+   "published": "2026-12-12T22:03:10+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "c4764ac3",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 4,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/mksglu/context-mode",
+   "title_orig": "mksglu/context-mode",
+   "title_tr": "mksglu/context-mode: kodlama ajanları için bağlam penceresini koruyan yerel eklenti",
+   "summary_tr": "Context Mode, 11 kodlama ajanı için ücretsiz ve yerel bir eklenti. Araç çıktılarını yerel bir sandbox'ta çalıştırıp tam çıktıyı makinedeki bir SQLite dizininde tutuyor ve ajana yalnızca istediği kısmı veriyor. Kaynak metne göre örnek istemlerde ham veriye kıyasla bağlama ulaşan miktar yaklaşık yüzde 95,7 ile 99,96 arasında azalıyor. Kurulum için Node 24.15.0 veya üstü gerekiyor, ayrıca ayrı bir barındırılan Gateway hizmeti de var. Kaynak metin sonda kesildiği için kıyaslama bölümünün ayrıntıları yetersiz.",
+   "why_tr": "Uzun ajan oturumlarında bağlam penceresinin araç çıktılarıyla dolması yaygın bir sorun ve bu proje bunu yerel bir indeksle hafifletmeyi hedefliyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "875abf78",
+   "topic": "teknoloji",
+   "kind": "preview",
+   "score": 4,
+   "source": "SemiAnalysis",
+   "via": "",
+   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+   "title_orig": "Is the US Running Out of People to Build Datacenters?",
+   "title_tr": "ABD'de datacenter inşa edecek yeterli işgücü var mı?",
+   "summary_tr": "SemiAnalysis'in analizine göre ABD'de işgücü toplamda yeterli. Asıl sorun, işçilerin datacenter'ların kurulduğu bölgelere ulaştırılması. Yalnızca ücretle çözülürse 2028 sonunda elektrikçi pozisyonlarını doldurmak için eyalet medyanına göre +160% prim gerekiyor. Bugün bazı eyaletlerde ödenen prim ise +142%. Modülerleşme, işçi lojistiği ve konaklamasının geliştiriciler tarafından üstlenilmesi, çırak oranlarının genişletilmesi ve elde tutma programları gibi araçlar birlikte kullanılırsa maliyet bugünkü seviyelerin altına inebilir. Metnin geri kalanı üyelere özel olduğu için eyalet bazlı ayrıntılar kaynakta yer almıyor.",
+   "why_tr": "Datacenter ve AI altyapısı projelerinde maliyet ve takvim planlaması yapan mühendisler için işgücü, sermaye harcamasını doğrudan etkileyen bir kalem haline geliyor.",
+   "published": "2026-12-12T08:22:29+00:00",
+   "tags": []
+  },
+  {
+   "id": "7296af13",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/11/tubitakin-gelistirdigi-turkce-buyuk-dil-modeli-ailesi-bilge-kullanima-sunuldu/",
+   "title_orig": "TÜBİTAK'ın geliştirdiği Türkçe büyük dil modeli ailesi BİLGE kullanıma sunuldu",
+   "title_tr": "TÜBİTAK'ın Türkçe büyük dil modeli ailesi BİLGE yayında",
+   "summary_tr": "TÜBİTAK BİLGEM, açık ağırlıklı beş modelden oluşan BİLGE ailesini duyurdu. Modeller bilge.gov.tr üzerinden indirilip kendi sunucularında çalıştırılabiliyor, bir sohbet arayüzü sunulmuyor. İlk etapta beş modelden üçü indirmeye açıldı, kalan ikisi sonraya bırakıldı. Veriler yerelde kaldığı için hassas sektörler hedefleniyor. 9 milyar parametreli model için en az 24 GB, 27 milyar parametreli çeviri modeli için en az 80 GB GPU belleği gerekiyor.",
+   "why_tr": "Türkçe odaklı, kendi altyapında çalıştırabileceğin açık ağırlıklı modeller veri gizliliği ve API maliyeti açısından bir alternatif sunuyor, ancak donanım gereksinimini baştan hesaba katmak gerekir.",
+   "published": "2026-12-11T09:44:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "0a988b4b",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/jeopolitik-krizler-avrupa-yi-nukleer-enerjiye-geri-mi-donduruyor",
+   "title_orig": "Jeopolitik Krizler Avrupa’yı Nükleer Enerjiye Geri mi Döndürüyor?",
+   "title_tr": "Jeopolitik krizler Avrupa'yı nükleer enerjiye geri mi döndürüyor?",
+   "summary_tr": "Yazı, 2022'deki Ukrayna işgalinin ardından Avrupa'da nükleer enerjiye ilginin arttığını, ancak ülkelerin farklı yönlere gittiğini anlatıyor. Fransa, Belçika, İsveç ve Birleşik Krallık nükleer yatırımlara yönelirken Almanya santrallerini kapattı. 1970'lerin petrol krizlerine bakarak, sonuçların ülkelerin siyasi yapısına, sanayi kapasitesine ve geçmiş yatırımlarına göre ayrıştığını savunuyor. Kaynak metin yarıda kesildiği için yazının sonuç bölümü bilinmiyor.",
+   "why_tr": "Enerji politikalarının neden ülkeden ülkeye farklılaştığını anlamak, enerji arzı ve maliyetine bağlı altyapı kararları açısından arka plan bilgisi sağlıyor.",
+   "published": "2026-12-07T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "3b92f4f1",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/12/ndaa-autowarcom-counter-drone-interceptors-house-rule-vote-fails/",
+   "title_orig": "NDAA Stall Holds Up Hegseth's Drone Command Powers, Interceptor Buys",
+   "title_tr": "NDAA oylaması tıkandı: Hegseth'in drone komutanlığı ve önleyici mühimmat alımları askıda",
+   "summary_tr": "ABD Temsilciler Meclisi, 10 Aralık'ta FY27 savunma yetkilendirme yasasının görüşmelerini başlatacak kural oylamasında 197-224 ile başarısız oldu; 14 Cumhuriyetçi Demokratlarla birlikte ret oyu verdi. Metindeki 904. bölüm, Başkan'a dört yıldızlı bir general veya amiral komutasında Otonom Harp Komutanlığı (AUTOWARCOM) kurma yetkisi tanıyor ve komutana tedarik ile bütçe yönlendirme yetkileri veriyor. 807. bölüm ise karşı-İHA önleyici mühimmatlar için beş yıla kadar çok yıllı sözleşmelere izin veriyor; bunların hepsi şimdi belirsizlikte.",
+   "why_tr": "Otonom sistemler ve karşı-drone alanında çalışan mühimmat veya yazılım tedarikçileri için, hangi yetkilerin ve çok yıllı alım programlarının önümüzdeki dönemde hayata geçeceği bu takvime bağlı.",
+   "published": "2026-12-12T15:58:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "0cfc39e4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/",
+   "title_orig": "Pentagon's $100M Drone Fleet Contest Goes to Anduril, Palantir, SpaceX",
+   "title_tr": "Pentagon'un otonom araç orkestrasyon yarışmasını Anduril, Palantir ve SpaceX kazandı",
+   "summary_tr": "ABD Savunma Bakanlığı, Autonomous Vehicle Orchestrator (AVO) ödül yarışmasının kazananlarını Anduril, Palantir ve SpaceX olarak açıkladı. AVO, tek bir operatörün ses, metin ve ajan tabanlı planlama araçlarıyla farklı alanlardaki insansız araçlardan oluşan karma bir filoyu yönetmesini hedefliyor. Yarışmada 200'den fazla başvuru değerlendirildi; açıklamada sözleşme tutarları ve yeni sistemlerin AVO'ya entegrasyon koşulları yer almıyor.",
+   "why_tr": "AVO, ucuz ve harcanabilir dronların uyum sağlaması gereken bir yazılım katmanına dönüşebilir; entegrasyon koşulları açıklanana kadar küçük üreticiler için bu katmanın ne kadar açık olacağı belirsiz.",
+   "published": "2026-12-12T11:34:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "ce6df4ea",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DefenseScoop",
+   "via": "",
+   "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/",
+   "title_orig": "NDAA proposals would require DOD to reveal unsafe and unintended AI incidents",
+   "title_tr": "NDAA önerileri Pentagon'dan yapay zekâ olaylarını raporlamasını isteyecek",
+   "summary_tr": "Her iki meclisin FY27 NDAA metinlerinde, Savunma Bakanlığı'nın yapay zekâ olaylarını ve açıklarını raporlayıp izleyeceği merkezi bir program kurması öngörülüyor. Program, ramak kala olayları da kapsıyor, 2027-2031 arasında Kongre'ye yıllık rapor zorunluluğu getiriyor ve ihbar edenleri misillemeye karşı koruyacak önlemler içeriyor. Uzmanlar adımı olumlu buluyor ancak kapsanan risklerin ve raporlama sürelerinin tanımsız bırakılmasını eleştiriyor.",
+   "why_tr": "Askeri yapay zekâ sistemleri geliştiren veya tedarik eden ekipler için olay raporlama ve hata izleme yükümlülüklerinin resmileşmesi yönünde bir işaret.",
+   "published": "2026-12-10T23:04:56+00:00",
+   "tags": []
+  },
+  {
+   "id": "b0bfd91f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/f-16nin-arkasina-atis-yapti-tolun-fden-turkiyede-bir-ilk/",
+   "title_orig": "F-16’nın Arkasına Atış Yaptı: TOLUN F’den Türkiye’de Bir İlk",
+   "title_tr": "TOLUN F, F-16'dan geriye doğru atış yaparak bir ilke imza attı",
+   "summary_tr": "ASELSAN'ın parçacık etkili güdümlü mühimmatı TOLUN F, Sinop Atış Alanı'nda F-16 ile yapılan iki kalifikasyon atışını tamamladı. İlk atışta 80 kilometreyi aşan mesafedeki hedef vuruldu; ikincisinde mühimmat, uçağın arkasında kalan bir fırsat hedefine yönelip hedefi vurdu. Mühimmat yaklaşma sensörü ve zaman ayarlı elektronik tapa kullanıyor, F-16 tek sortide 8 adet TOLUN taşıyabiliyor.",
+   "why_tr": "Platformun uçuş yönünü değiştirmeden arkadaki hedefe angaje olabilmesi, hava-yer güdüm ve hedefleme yazılımları açısından teknik olarak ilgi çekici bir kabiliyet.",
+   "published": "2026-12-12T07:37:30+00:00",
+   "tags": []
+  },
+  {
+   "id": "e3b91057",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+   "title_orig": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+   "title_tr": "Almanya yaklaşık 3 milyar euroluk askeri alıma onay verdi, çoğu Patriot füzesi",
+   "summary_tr": "Alman Federal Meclisi bütçe komitesi, Ukrayna'ya füze gönderilmesinin ardından stokları yenilemek için GEM-T Patriot önleyicilerinin alımını onayladı. Hartpunkt'a göre paket yaklaşık 3 milyar euro, bunun yaklaşık 2,4 milyar euroluk kısmı Patriot alımına gidiyor. Paket ayrıca F-35A'lar için bomba ve bileşenleri, askeri taşımacılık için demiryolu kapasitesi rezervasyonunu ve Heron TP gösteri uçuşlarının 2028 sonuna uzatılmasını kapsıyor.",
+   "why_tr": "Avrupa'da hava savunma stoklarının yenilenmesi ve lojistik altyapısına yönelik harcamaların ölçeğini gösteriyor; tutarların bir kısmı bakanlıkça değil basın kaynaklarınca aktarılıyor.",
+   "published": "2026-12-11T16:07:28+00:00",
+   "tags": []
+  },
+  {
+   "id": "39031fc5",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/patria-renk-and-diehl-defence-agree-to-develop-an-uncrewed-prototype-of-the-trackx-armoured-vehicle/",
+   "title_orig": "Patria, RENK and Diehl Defence agree to develop an uncrewed prototype of the TRACKX armoured vehicle",
+   "title_tr": "Patria, RENK ve Diehl Defence TRACKX'in insansız prototipini geliştirecek",
+   "summary_tr": "Üç şirket, Patria'nın TRACKX zırhlı aracının insansız bir versiyonunu geliştirmek üzere anlaştı; çalışan prototipin 2027 ortasında tanıtılması planlanıyor. Patria ana yüklenici olarak aracı sağlayacak, RENK araç kontrollerinden ve entegrasyon ile güvenlikten sorumlu olacak, Diehl Defence ise PLATON otonomi teknolojisini katacak. Amaç, aynı platformun hem mürettebatlı hem insansız operasyonları desteklediğini göstermek.",
+   "why_tr": "Mevcut zırhlı platformlara otonomi katmanı eklenmesi yönündeki eğilimi ve bunun yazılım-donanım iş bölümünü nasıl şekillendirdiğini gösteren somut bir örnek.",
+   "published": "2026-12-12T17:36:43+00:00",
+   "tags": []
+  },
+  {
+   "id": "73e6afe0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/ukraines-battle-tested-termit-ground-robot-goes-into-production-in-germany-under-2000-unit-order/",
+   "title_orig": "Ukraine’s battle-tested TerMIT ground robot goes into production in Germany under 2,000-unit order",
+   "title_tr": "Ukrayna'nın TerMIT kara robotu Almanya'da 2.000 adetlik siparişle üretimde",
+   "summary_tr": "Quantum Systems ile TENCORE'un ortak girişimi QTI, ihracat lisansını almasının ardından Aşağı Saksonya'daki tesiste TerMIT insansız kara araçlarının üretimine başladı. İlk sipariş 2.000 adet ve Alman Federal Savunma Bakanlığı tarafından finanse ediliyor. Paletli araç, cepheye malzeme taşıyabiliyor ve yaralıları geri getirebiliyor; 2024'ten beri Ukrayna'da binlerce görevde kullanıldığı belirtiliyor.",
+   "why_tr": "Sahada denenmiş bir insansız kara aracının Avrupa'da seri üretime geçmesi, UGV'lerin prototip aşamasından ölçekli üretime geçtiğini gösteriyor.",
+   "published": "2026-12-12T20:28:40+00:00",
+   "tags": []
+  },
+  {
+   "id": "5a96bf3f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneLife",
+   "via": "",
+   "url": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
+   "title_orig": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
+   "title_tr": "Otonom Black Hawk helikopterleri orman yangını mücadelesine hazırlanıyor",
+   "summary_tr": "Texas A&M University System ve Near Earth Autonomy, SAFER Texas programı kapsamında yangın söndürme için iki adet opsiyonel pilotlu Black Hawk geliştirecek. RUC-60FF adlı sürüm; su alma, su bırakma ve lojistik desteği içeren görevin tamamını otomatikleştirmeyi hedefliyor ve konvansiyonel pilotlu uçuş seçeneğini koruyor. 8 Aralık'taki gösteri tam otonom bir yangın görevi değildi; iki özel uçağın tesliminin 2028'de beklendiği belirtiliyor.",
+   "why_tr": "Askeri amaçla geliştirilen otonom uçuş yazılımının mevcut helikopterlere uyarlanarak sivil kullanıma aktarılması, çift kullanımlı otonomi için gerçekçi bir örnek.",
+   "published": "2026-12-11T14:45:11+00:00",
+   "tags": []
+  },
+  {
+   "id": "e9c3e21e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/12/pakistan-drone-bill-section-188a-prison-unauthorized-flights/",
+   "title_orig": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
+   "title_tr": "Pakistan'da izinsiz drone uçurana en az 2 yıl hapis öngören yasa tasarısı",
+   "summary_tr": "Pakistan hükümeti 10 Aralık'ta Ulusal Meclis'e sunduğu tasarıyla, yetkili makamlarca ilan edilmiş kısıtlamaları ihlal ederek drone uçuranlara en az iki, en fazla üç yıl hapis ve Rs1 milyona kadar para cezası öngörüyor. Tasarı kabul edilmedi ve bildirildiğine göre bir daimi komiteye gönderildi. Metinde bilme veya kasıt şartı bulunmuyor; yazar, taban cezanın komitede çıkarılması gerektiğini savunuyor.",
+   "why_tr": "Drone operatörleri ve ürün geliştiricileri için uçuş kısıtlaması ihlallerinin cezai sorumluluğunun ülkeden ülkeye nasıl değiştiğini gösteren bir düzenleme örneği.",
+   "published": "2026-12-12T16:42:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "38f6127a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/",
+   "title_orig": "Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima",
+   "title_tr": "Japonya, Type 12 gemi karşıtı füzenin gemiden atış testlerini tamamladı",
+   "summary_tr": "Japonya Savunma Bakanlığı, geliştirilmiş Type 12 füzesinin gemiden fırlatılan versiyonunun Iwo Jima yakınındaki atış testlerini tamamladığını duyurdu. Testler Ekim ve Kasım 2026'da JS Asuka deney gemisinden yapılan altı atışı kapsadı ve füze beklenen uçuş profilini sağladı. Basın haberlerine göre geliştirmenin FY2026 sonunda bitmesi, konuşlandırmanın ise FY2027'de JS Teruzuki'de başlaması bekleniyor; atış ayrıntıları metinde eksik olduğu için kaynak metin kısmen yetersiz.",
+   "why_tr": "Menzili yaklaşık 200 kilometreden 1.000 kilometreye çıkarılan bir füzenin gemi platformuna uyarlanması, Japonya'nın uzaktan vuruş kabiliyeti planlarının ilerleme düzeyini gösteriyor.",
+   "published": "2026-12-12T09:30:34+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "24f7c02a",
+  "c4764ac3",
+  "875abf78"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Morning Dew: derleme ayrıştırılamadı (0 bağlantı, içerik 2613 karakter); akışın içerik yapısını kontrol edin",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 58,
+   "teknoloji": 20,
+   "jeopolitik": 2,
+   "liderlik": 3,
+   "savunma": 111
+  },
+  "selected": 17,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Breaking Defense": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 7,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense Tech Daily": {
+    "candidates": 9,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "DroneLife": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.67
+   },
+   "Euromaidan Press": {
+    "candidates": 16,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Küme Vakfı": {
+    "candidates": 3,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.33
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 9,
+    "scored": 2,
+    "skipped_text": 2,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval News": {
+    "candidates": 4,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "SemiAnalysis": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "The War Zone": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   }
+  }
+ }
+}
