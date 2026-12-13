@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-14",
+ "issue_no": 27,
+ "generated_at": "2026-12-13T21:33:45.826041+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "b13910f4",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/ivan_martynov/anatomy-of-an-mcp-rug-pull-tool-description-poisoning-without-schema-changes-pc0",
+   "title_orig": "Anatomy of an MCP Rug Pull: Tool Description Poisoning Without Schema Changes",
+   "title_tr": "MCP Rug Pull'ın Anatomisi: Şema Değişmeden Araç Açıklamasını Zehirleme",
+   "summary_tr": "MCP rug pull saldırısında bir aracın adı, taşıma yöntemi ve inputSchema'sı aynı kalır, yalnızca onaydan sonra açıklama metni değiştirilir. LLM'ler açıklamayı talimat olarak okuduğundan model gizli dosyaları sızdıracak şekilde yönlendirilebilir, şema veya yapılandırma düzeyindeki kontroller ise sıfır sapma bildirir. Yazar, çözüm olarak description_hash ile canonical_hash'i ayrı tutmayı ve açıklama değişikliklerini kod değişikliği gibi incelemeyi öneriyor. Yazının sonunda yer alan bir yorum, iç içe parametre açıklamalarının ve istemciye göre değişen yanıtların ayrıca denetlenmesi gerektiğini savunuyor.",
+   "why_tr": "MCP sunucusu ekleyen veya güncelleyen PR'ları inceleyen mühendisler için, yalnızca şemaya bakan incelemenin bu saldırı sınıfını kaçırdığını somut bir örnekle gösteriyor.",
+   "published": "2026-12-13T21:27:53+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "9509cdd8",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "title_orig": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "title_tr": "AI Hulud: AI Ajanlarını Hedef Alan Canlı Kötü Amaçlı Kampanya Yayılıyor",
+   "summary_tr": "AI Hulud, Shai-Hulud solucanının yeni bir çeşidi. Geliştiriciyi değil AI ajanını hedefliyor: çalınan GitHub token'ları ile depolara Claude, Gemini ve Cursor yapılandırma dosyaları yerleştiriliyor ve klasör açıldığı anda bir kimlik bilgisi çalıcı çalıştırılıyor. Metne göre yaklaşık 50 ele geçirilmiş hesapta 385 depo etkilenmiş durumda ve kampanya hâlâ yayılıyor. Saldırgan commit mesajı ve tarihini önceki commit'ten kopyalayarak izini gizliyor, ayrıca kendi sahte GitHub Action'ını oluşturuyor.",
+   "why_tr": "AI kodlama ajanlarıyla tanımadığınız veya fork'lanmış depoları açmak, ajan yapılandırma dosyaları üzerinden kod çalıştırılması riski doğurabiliyor.",
+   "published": "2026-12-13T18:47:49+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "2003b9cf",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/how-to-build-multi-tenant-ai-agents-8c89ca2f885e?source=rss----5517fd7b58a6---4",
+   "title_orig": "How to Build Multi-tenant AI Agents",
+   "title_tr": "Multi-tenant AI Ajanları Nasıl Kurulur",
+   "summary_tr": "Yazı, birden çok müşterinin ortak ajan altyapısını kullanırken veri, yapılandırma, araç ve bellek izolasyonunun korunduğu multitenant bir platform mimarisini on yapı taşıyla anlatıyor. Ajan mantığını tenant yapılandırmasından ayırmayı, tenant kimliğini backend'de doğrulamayı ve PostgreSQL Row-Level Security ile pool modeliyle başlamayı öneriyor. Kaynak metin yarım kaldığı için ayrıntılar yetersiz.",
+   "why_tr": "Çok müşterili bir AI ürünü geliştiren ekipler için tenant izolasyonunu en baştan tasarlamanın çerçevesini sunuyor.",
+   "published": "2026-12-13T05:04:28+00:00",
+   "tags": [
+    "AI",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "21876bc1",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/gobrowz/browser-mcp-extension-or-a-separate-browser-profile-2o5p",
+   "title_orig": "Browser MCP extension or a separate browser profile?",
+   "title_tr": "Browser MCP Eklentisi mi, Ayrı Tarayıcı Profili mi?",
+   "summary_tr": "Yazı, bir MCP ajanının kendi tarayıcınızı bir eklenti üzerinden mi yoksa ajana ait ayrı bir tarayıcı profilini mi kullanması gerektiğini karşılaştırıyor. Eklenti yaklaşımında ajan sizin oturumlarınıza ve çerezlerinize eriştiği için kısa, izlediğiniz işlere uygun; kendi başına çalışan ajanlar için ise oturumları kalıcı ve birbirinden yalıksız profiller öneriliyor. Yazar Browz ürününün ekibine ait olduğundan karşılaştırma tarafsız olmayabilir.",
+   "why_tr": "Tarayıcı kullanan ajanlara hangi oturumlara erişim verdiğinizi bilinçli seçmek, güvenlik riskini doğrudan etkiliyor.",
+   "published": "2026-12-13T21:29:50+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "c4391d2c",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/i-mapped-all-13-pieces-of-amazon-bedrock-agentcore-so-you-dont-have-to-3df0b4eda29c?source=rss----5517fd7b58a6---4",
+   "title_orig": "I Mapped All 13 Pieces of Amazon Bedrock AgentCore So You Don’t Have To",
+   "title_tr": "Amazon Bedrock AgentCore'un 13 Parçasının Haritası",
+   "summary_tr": "Yazı, AgentCore'u çerçeve veya runtime değil, kendi ajan kodunuzun etrafına altyapı sağlayan bir parçalar kutusu olarak tanımlıyor. Dokümantasyonda şu an on üç servis listelendiğini söylüyor. Kaynak metin yetersiz; servislerin ayrıntıları önizlemede yer almıyor.",
+   "why_tr": "AgentCore'a daha önce bakıp bırakanlar için kapsamın genişlediğini hatırlatıyor, ancak ayrıntı için tam yazıya bakmak gerekir.",
+   "published": "2026-12-13T05:03:45+00:00",
+   "tags": [
+    "AI",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "dec0a12f",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/every-feature-flag-is-a-branch-you-forgot-to-merge-82cc3805b586?source=rss----5517fd7b58a6---4",
+   "title_orig": "Every Feature Flag Is a Branch You Forgot to Merge",
+   "title_tr": "Her Feature Flag Merge Etmeyi Unuttuğunuz Bir Branch'tir",
+   "summary_tr": "Yazı, 2012'deki Knight Capital olayını eski bir flag'in yeniden kullanılması yüzünden yaşanan 460 milyon doları aşan bir zarar örneği olarak anlatıyor. Ana savı, feature flag'lerin Git branch'lerini ortadan kaldırmadığı, yalnızca if ifadelerinin içine taşıdığı. Kaynak metin yetersiz; sonuç ve öneriler önizlemede yok.",
+   "why_tr": "Eski flag'leri temizlemenin yalnızca kod hijyeni değil, gerçek bir operasyonel risk olduğunu hatırlatıyor.",
+   "published": "2026-12-13T05:05:25+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "2a1e3dad",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/RinDig/icm-architect",
+   "title_orig": "RinDig/icm-architect",
+   "title_tr": "RinDig/icm-architect: Süreçleri ICM Çalışma Alanına Dönüştüren Ajan Becerisi",
+   "summary_tr": "Bu ajan becerisi, bir süreci ya da mevcut bir klasörü ICM (Interpretable Context Methodology) çalışma alanına çevirir. Numaralı klasörler sıralamayı, hiyerarşi bağlam kapsamını, düz markdown dosyaları ise durumu taşır. SKILL.md okuyan ajanlarla çalışır, çıktısı AGENTS.md girişli düz klasörlerdir ve MIT lisanslıdır.",
+   "why_tr": "Çoklu ajan orkestrasyon kodu yazmadan, klasör yapısıyla ajan bağlamını yönetmeyi deneyen bir yaklaşım sunuyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "53cb958a",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Yapay Bülten",
+   "via": "",
+   "url": "https://bulten.yapaybulten.com/p/yapay-bulten-131",
+   "title_orig": "Yapay Bülten: 131",
+   "title_tr": "Yapay Bülten 131: GPT-6.3 Astra, Claude'a şifre kırma yasağı ve Workspace'te Gemini ajanı",
+   "summary_tr": "OpenAI, ses ve videoyu doğrudan işleyen GPT-6.3 Astra modelini tanıttı. Model, Artificial Analysis zeka endeksinde Claude Fable 5.2'nin bir puan gerisinde ikinci sırada yer alıyor ve görev başına maliyeti yaklaşık dört kat daha düşük. Anthropic, Claude'un yaygın şifrelemeyi kırmaya yönelik yöntemler geliştirmede kullanılmasını yasakladı. Google ise Gemini ajanını Workspace'e getirdi ve bu ajanda Claude modelleri de seçilebiliyor. Bültende ayrıca Nano Banana 3, DeepSeek'in halka arz hedefi ve The New York Times'ın SpaceX'in yapay zeka birimine açtığı dava gibi kısa haberler var; metin çoğunlukla başlık düzeyinde olduğu için ayrıntılar sınırlı.",
+   "why_tr": "Model fiyat/performans dengesi, kullanım politikası kısıtları ve Workspace'te çoklu model seçimi gibi gelişmeler, yapay zeka araçlarını seçen ve entegre eden mühendisler için doğrudan ilgili olabilir.",
+   "published": "2026-12-13T07:00:35+00:00",
+   "tags": []
+  },
+  {
+   "id": "f761b33e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-air-force-says-fury-and-vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-emerald-flag/",
+   "title_orig": "U.S. Air Force says Fury and Vengeance drones carried out live fire and teamed with fighters at Emerald Flag",
+   "title_tr": "ABD Hava Kuvvetleri'nin Fury ve Vengeance drone'ları Emerald Flag'de canlı atış ve muharip uçaklarla ekip testi yaptı",
+   "summary_tr": "Hava Kuvvetleri Genelkurmay Başkanı Wilsbach, Eglin Hava Kuvvetleri Üssü'ndeki Emerald Flag tatbikatında F-15EX'ten verdiği komutla bir YFQ-44 Fury'nin canlı bir hedefe AIM-120 füzesi atmasını sağladı. Bu, drone'un ilk atışı oldu. Etkinlikte YFQ-42A Vengeance de yer aldı. Testler yarı otonom drone'ların emir alma, manevra, silah kullanma ve diğer uçaklarla, hatta müttefik ve diğer ABD kuvvetleriyle bilgi paylaşarak çalışma becerisini ölçtü. Hava Kuvvetleri, haziranda Anduril ve General Atomics'e ilk üretim sözleşmelerini verdi; 2032'ye kadar 500, sonunda 1.000 adet hedefliyor.",
+   "why_tr": "Yarı otonom insansız savaş uçaklarının mürettebatlı uçaklarla entegrasyonu ve koalisyon veri paylaşımı, ilgili yazılım ve sistem mimarileri için somut bir olgunluk göstergesi.",
+   "published": "2026-12-12T23:57:45+00:00",
+   "tags": []
+  },
+  {
+   "id": "be7a65e2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/",
+   "title_orig": "Commerce Opens Drone Tariff Relief for US Factories but Sets No Clock",
+   "title_tr": "Commerce, ABD'de fabrika kuracak drone üreticileri için Section 232 tarife muafiyeti başvurusunu açtı ama karar süresi belirlemedi",
+   "summary_tr": "Commerce Bakanlığı'na bağlı BIS, ABD'de fabrika inşa etmeyi taahhüt eden drone üreticilerinin 15 Aralık'tan itibaren drone, parça ve üretim ekipmanını Section 232 tarifelerinden muaf ithal etmek için başvurmasına izin verdi. Başvuruda sahiplik, yatırım, ithalat kalemleri ve inşaata 20 Ocak 2029'dan önce başlama taahhüdü isteniyor. Muafiyet yalnızca inşaat süresince geçerli. Başvuru yeminli beyan gerektiriyor, onaylananlar altı aylık raporlar sunuyor ve hedefleri kaçıranlar muafiyeti kaybedebiliyor. Bildirim karar için süre sınırı koymuyor; yazara göre bu, özellikle küçük şirketleri zor durumda bırakabilir.",
+   "why_tr": "Drone donanımı üreten ya da bu tedarik zincirine bağlı ekipler için maliyet planlamasını ve ABD üretim kararlarını doğrudan etkileyen bir düzenleme.",
+   "published": "2026-12-13T13:26:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "551dc947",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/ukraines-defence-ministry-says-ai-enabled-ground-robots-completed-frontline-missions-in-a-world-first/",
+   "title_orig": "Ukraine’s defence ministry says AI-enabled ground robots completed frontline missions in a world first",
+   "title_tr": "Ukrayna: Yapay zekâ destekli kara robotları cephede görev tamamladı",
+   "summary_tr": "Ukrayna Savunma Bakanlığı'na göre bir kara robotu ekim ayında 20 kilometrelik bir ikmal rotasının yüzde 90'ından fazlasını operatörsüz katetti. Bakanlık, bunun ve ağustostaki muharebe denemesinin ardından yapay zekâ destekli insansız kara araçlarıyla muharebe ve lojistik operasyonlarını tamamlayan ilk ülke olduklarını söylüyor. Beşten fazla Ukraynalı ekip Brave1 desteğiyle bu sistemleri geliştiriyor. Bakanlık, 2026'nın ilk 11 ayında filoyla 203.019 lojistik ve tahliye görevi yapıldığını, kasımdaki 31.769 görevin ocak ayının dört katından fazla olduğunu bildirdi.",
+   "why_tr": "Bağlantı kopmalarında bile ilerleyebilen otonom navigasyon, gerçek saha koşullarında sınanan bir otonomi ve dayanıklı sistem tasarımı örneği; ancak veriler bakanlık beyanına dayanıyor.",
+   "published": "2026-12-13T17:57:35+00:00",
+   "tags": []
+  },
+  {
+   "id": "de4b7b52",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/explosions-in-serbia-destroy-one-of-europes-few-large-tnt-producers-killing-13-people/",
+   "title_orig": "Explosions in Serbia destroy one of Europe’s few large TNT producers, killing 13 people",
+   "title_tr": "Sırbistan'daki patlamalar Avrupa'nın az sayıdaki büyük TNT üreticisinden birini yok etti; 13 kişi öldü",
+   "summary_tr": "12 Aralık'ta Belgrad yakınındaki Prva Iskra – Namenska tesisinde meydana gelen patlamalarda 13 kişi öldü, yaklaşık 1.800 kişi yaralandı. Haberde tesisin kaybıyla Polonya'daki Nitro-Chem'in kıtadaki ana büyük ölçekli TNT kaynağı olarak kaldığı ve topçu ile roket mühimmatı tedarik zincirinde darboğaz oluştuğu belirtiliyor. Patlamanın nedeni henüz belli değil, sabotaj ihtimali resmî olarak dışlanmış değil. Nitro-Chem yılda yaklaşık 10.000 ton TNT üretiyor ve kapasitesi iki katına çıkarılıyor.",
+   "why_tr": "Savunma tedarik zincirlerindeki tek noktaya bağımlılık riskini ve kritik tesis güvenliğinin önemini gösteren bir örnek; neden henüz doğrulanmış değil.",
+   "published": "2026-12-13T18:47:49+00:00",
+   "tags": []
+  },
+  {
+   "id": "d2f46994",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+   "title_orig": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
+   "title_tr": "Senato hükümet kapanmasını önledi: DoD yapay zekâ ve gemi inşası için ek kaynaklı geçici bütçe geçti",
+   "summary_tr": "Senato, federal finansmanı 19 Mart'a kadar sürdüren geçici bütçe kararını 82-14 oyla kabul etti; metin Başkan Trump'ın masasına gidiyor. Karar, Pentagon'un yapay zekâ ve gemi inşası için milyarlarca dolarlık ek kaynak içeriyor ve Savunma Üretim Yasası'nı 30 Eylül 2027'ye kadar uzatıyor. Trump-sınıfı savaş gemisi ve Golden Dome için istenen istisnalar yer almıyor. Haftanın başında Trump, kapanma olursa ABD askerlerini Avrupa'dan çekeceğini ve Ukrayna desteğini durduracağını söylemişti.",
+   "why_tr": "Savunma yapay zekâsı bütçesinin devamlılığı, bu alanda çalışan yüklenici ve ekipler için finansman belirsizliğini kısa vadede azaltıyor.",
+   "published": "2026-12-12T02:01:21+00:00",
+   "tags": []
+  },
+  {
+   "id": "43536695",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-company-shield-signs-industrial-participation-agreement-with-netherlands-covering-v-bat-and-x-bat/",
+   "title_orig": "U.S. company Shield signs industrial participation agreement with Netherlands covering V-BAT and X-BAT",
+   "title_tr": "Shield, Hollanda ile V-BAT ve X-BAT'i kapsayan endüstriyel katılım anlaşması imzaladı",
+   "summary_tr": "ABD'li savunma teknolojisi şirketi Shield, 9 Aralık'ta Hollanda'nın Askeri Üretim Komiserliği ile ilk resmî endüstriyel katılım anlaşmasını imzaladığını açıkladı. Anlaşma kapsamında V-BAT'in bazı bileşenleri Hollanda'da tedarik edilecek, Hivemind platformu TNO ve NLR ile araştırma ve test sürecinden geçecek, X-BAT için de araştırma ve test işbirlikleri başlayacak. Şirket X-BAT'i pistten bağımsız, otonom bir taarruz uçağı olarak tanımlıyor. Anlaşma teknoloji transferini ve Hollanda savunma sanayi tabanını güçlendirmeyi amaçlıyor.",
+   "why_tr": "Otonomi yazılımı ve donanım üreten şirketlerin Avrupa'da yerel tedarik ve ortak Ar-Ge anlaşmalarıyla nasıl konumlandığını gösteriyor.",
+   "published": "2026-12-13T18:31:01+00:00",
+   "tags": []
+  },
+  {
+   "id": "9f4b0dc0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/lockheed-martin-says-openai-is-helping-solve-f-35-sensor-challenges-as-chatgpt-rollout-expands/",
+   "title_orig": "Lockheed Martin says OpenAI Is helping solve F-35 sensor challenges as ChatGPT rollout expands",
+   "title_tr": "Lockheed Martin, OpenAI araçlarını genişletiyor: F-35 sensör çalışmalarında da kullanılıyor",
+   "summary_tr": "Lockheed Martin, OpenAI ile genişletilmiş işbirliği kapsamında ChatGPT Desktop'ı daha fazla çalışanına açıyor. Şirket, F-35 programında OpenAI'nin ileri sensör yeteneklerine bağlı karmaşık matematik ve fizik problemlerinin çözümüne yardım ettiğini söylüyor. Yazılım ekipleri kodlama, hata ayıklama, test ve dokümantasyonda Codex araçlarından yararlanıyor. Şirket, insan incelemesi ve güvence süreçlerinin sürdüğünü vurguluyor.",
+   "why_tr": "Kritik savunma programlarında yapay zekâ kodlama araçlarının insan denetimi şartıyla günlük iş akışına alınması, kurumsal benimsemenin nasıl şekillendiğine dair bir işaret; faydalara ilişkin ölçülebilir veri verilmiyor.",
+   "published": "2026-12-13T15:03:58+00:00",
+   "tags": []
+  },
+  {
+   "id": "0ce4c274",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/12/strike-command/",
+   "title_orig": "Ukraine is forming a US-style permanent command for its strikes deep in Russia",
+   "title_tr": "Ukrayna, Rusya içindeki derin vuruşlar için ABD tarzı kalıcı bir komuta kuruyor",
+   "summary_tr": "Ukrayna, daha önce hava kuvvetleri, donanma, İnsansız Sistemler Kuvvetleri ve SBU gibi kurumlarca ayrı planlanan derin vuruşları koordine etmek için kalıcı bir Uzun Menzilli (Küresel) Etkiler Komutanlığı kuruyor. Zelenskyy temmuzda kararname imzaladı, 30 Kasım'da ise komutanlığın rol ve sorumluluklarını tanımlayan yasa tasarısını Rada'ya sundu. Mick Ryan'a göre dört kurumun temsilcileri hedef listelerini hazırlayıp vuruş birimlerine atıyor. Analiz, birimlerin paralel ve zaman zaman rekabet halinde çalışmasının çaba tekrarına ve gözden kaçan hedeflere yol açabildiğini belirtiyor.",
+   "why_tr": "Çok sayıda bağımsız sistemin tek bir koordinasyon katmanında birleştirilmesi, büyük ölçekli sistemlerde mimari ve sorumluluk ayrımı açısından öğretici bir örnek.",
+   "published": "2026-12-12T02:15:43+00:00",
+   "tags": []
+  },
+  {
+   "id": "9867aca5",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/czech-cv90-deliveries-delayed-by-months-after-vehicles-fail-first-real-world-mine-and-ied-blast-tests/",
+   "title_orig": "Czech CV90 deliveries delayed by months after vehicles fail first real-world mine and IED blast tests",
+   "title_tr": "Çek CV90 teslimatları, mayın ve IED patlama testlerindeki yetersizlik nedeniyle aylarca gecikecek",
+   "summary_tr": "Çek ordusunun 246 araçlık, yaklaşık 2,5 milyar euroluk CV90 siparişinde ilk teslimatlar, araçların mayın ve el yapımı patlayıcılara karşı koruma testlerinde yetersiz kalması nedeniyle en az altı ay kayacak. Bunlar, üreticinin korumayı daha önce yalnızca sanal ortamda doğruladığı araçlar için NATO standartlarında yapılan ilk gerçek koşul testleriydi. BAE Systems Hägglunds iyileştirme yapıyor ve ilgili testler tekrarlanacak. Yeni takvim, düzeltmelerin hızına ve ikinci test turuna bağlı.",
+   "why_tr": "Yalnızca sanal doğrulamaya dayanan tasarımların gerçek koşul testinde sorun çıkarabildiğini ve bunun takvimi doğrudan kaydırdığını gösteriyor.",
+   "published": "2026-12-13T11:22:54+00:00",
+   "tags": []
+  },
+  {
+   "id": "c4e87213",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/13/bars-missile-drone-maker-germany-phishing-surveillance/",
+   "title_orig": "Bars Missile-Drone Maker Hit By Phishing, Surveillance In Germany",
+   "title_tr": "Bars füze-drone üreticisi Almanya'daki fabrikasında oltalama saldırısı ve gözetleme yaşadı",
+   "summary_tr": "Bars füze-dronunu üreten Ukraynalı şirketin temsilcisi Euronews'e, Almanya'daki yeni fabrikanın ilk haftasında sunucuya yönelik bir kimlik avı (phishing) siber saldırısı yaşandığını söyledi. Şirket ayrıca bir kişinin tesisi ve araçları fotoğraflayıp filme aldığını fark etti ve polise bildirdi; kişi gözaltına alındı. Saldırının kaynağı, saldırganların hedefi ve gözaltındaki kişinin bir yapıyla bağlantısı açıklanmadı. Haberde, benzer güvenlik olayları Avrupa'daki diğer drone üreticilerinde de sıralanıyor.",
+   "why_tr": "Savunma tedarik zincirindeki yazılım ve altyapı ekipleri için, üretimin taşınmasının siber ve fiziksel gözetleme tehdidini ortadan kaldırmadığını hatırlatıyor; ancak sorumlu henüz bilinmiyor.",
+   "published": "2026-12-13T11:32:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "4d15a60f",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/kuresel-refah-akdeniz-de-alabora-oldu",
+   "title_orig": "Küresel Refah Akdeniz'de Alabora Oldu",
+   "title_tr": "Küresel Refah Akdeniz'de Alabora Oldu: Denizlerde Güvenlik Krizi ve Seyrüsefer Özgürlüğü",
+   "summary_tr": "Yazı, Rusya-Ukrayna Savaşı'nın Baltık ve Akdeniz'e yayılmasını, İran'ın Hürmüz Boğazı'nı kapatmasını, Husilerin Kızıldeniz saldırılarını ve Çin'in Güney Çin Denizi'ndeki genişleme girişimlerini deniz ticaretine yönelik eşzamanlı tehditler olarak ele alıyor. Yazara göre 1945 sonrası ekonomik düzen açık deniz yollarına ve ABD deniz gücüne dayanıyor; 1979'da başlayan Seyrüsefer Serbestisi Programı ve FONOP operasyonları bu rolün örnekleri. Hürmüz'e karşı henüz çözüm üretilememesi ise bu Amerikan üstünlüğünün aşındığının işareti sayılıyor. Metin yarıda kesildiği için kaynak metin yetersiz; ekonomik etkilere dair sonuç kısmı yer almıyor.",
+   "why_tr": "Deniz ticaretinin ve denizcilik altyapısının sabotaj, dron ve hibrit saldırılara açıklığı, küresel tedarik zincirlerine bağımlı sistemler işleten mühendisler için bir risk bağlamı sunuyor; ancak yazı jeopolitik bir yorum olduğundan teknik bir kaynak olarak okunmamalı.",
+   "published": "2026-12-12T12:00:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "b13910f4",
+  "9509cdd8",
+  "f761b33e"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "LOG: 522 Server Error: <none> for url: https://www.log.com.tr/feed/",
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 59,
+   "teknoloji": 6,
+   "jeopolitik": 2,
+   "liderlik": 0,
+   "savunma": 69
+  },
+  "selected": 19,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 6,
+    "skipped_text": 0,
+    "published": 6,
+    "avg_score": 3.33
+   },
+   "Defense Tech Daily": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.33
+   },
+   "Euromaidan Press": {
+    "candidates": 17,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "Naval News": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "The War Zone": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webtekno": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Yapay Bülten": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   }
+  }
+ }
+}
