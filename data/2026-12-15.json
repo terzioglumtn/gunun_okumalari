@@ -1,0 +1,651 @@
+{
+ "date": "2026-12-15",
+ "issue_no": 28,
+ "generated_at": "2026-12-14T21:38:38.562039+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "a890a22b",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 5,
+   "source": "microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "title_orig": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "title_tr": "Kritik ASP.NET ve IIS açıkları: istismar, önlem ve Microsoft rehberliği",
+   "summary_tr": "Microsoft, .NET Framework üzerindeki ASP.NET'i etkileyen CVE-2026-142748 ve IIS'i etkileyen CVE-2026-105519 açıklarının aktif olarak istismar edildiğini bildiriyor. Saldırılarda ARTEX adlı, tarama, istismar ve sızma sonrası adımları otomatikleştiren bir ajan tabanlı saldırı çerçevesi gözlemlenmiş. Yazı, savunma ürünlerinin tespit imkânlarını, istismar sonrası görülen komutları ve machineKey gibi sırların çalınması riskini anlatıyor; her iki açığın ayrı güncellemesi olduğunu ve ikisinde de yeniden başlatma gerektiğini belirtiyor.",
+   "why_tr": "IIS üzerinde ASP.NET çalıştıran sunucuların her iki güncellemeyi ayrı ayrı alması ve şüpheli durumda machineKey'lerin yenilenmesi gerekiyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "ebcd81d2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "giorgi.dev",
+   "via": "Morning Dew",
+   "url": "https://www.giorgi.dev/database/duckdb-net-2-0/",
+   "title_orig": "DuckDB.NET 2.0 Released",
+   "title_tr": "DuckDB.NET 2.0 yayımlandı",
+   "summary_tr": "DuckDB.NET 2.0, DuckDB 2.0'ı .NET'e getiren ve 1.0'dan sonraki ilk büyük sürüm. Yeni sürümde Arrow kayıt gruplarını doğrudan ekleyen DuckDBArrowAppender, gerçekten çalışan Prepare(), C# ile yazılabilen replacement scan'ler ve HUGEINT için Int128/UInt128 desteği yer alıyor. Ayrıca TIME_NS türü TimeOnly veya TimeSpan olarak okunup yazılabiliyor.",
+   "why_tr": ".NET'te süreç içi analitik sorgular için DuckDB kullananlar, performans ve tür doğruluğu açısından önemli değişikliklerle karşılaşacak.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "d80ed083",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "chris-ayers.com",
+   "via": "Morning Dew",
+   "url": "https://chris-ayers.com/posts/aot-ready-nuget-library/",
+   "title_orig": "Building an AOT-ready NuGet library in C# 15",
+   "title_tr": "C# 15 ile AOT uyumlu bir NuGet kütüphanesi geliştirmek",
+   "summary_tr": "Yazı, küçük bir JSON Feed okuyucu kütüphanesini trim ve Native AOT uyumlu hâle getirmeyi adım adım gösteriyor. IsAotCompatible özelliği, System.Text.Json için source generation ve yansıma kullanan metotların işaretlenmesi ele alınıyor. C# 15'in netstandard2.0 hedefinde interface'lerdeki statik üyelerle derlenebildiği, ancak bazı özelliklerin çalışma zamanı desteği gerektirdiği anlatılıyor. Doğrulama için kütüphaneyi kullanan bir uygulamanın AOT ile yayımlanması öneriliyor.",
+   "why_tr": "Paylaşılan kütüphane yazanlar için, tüketici uygulamaların AOT yayımında uyarı almasını önlemenin pratik bir yolunu gösteriyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "dedd324f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "jeffrymorris.net",
+   "via": "Morning Dew",
+   "url": "https://jeffrymorris.net/2026/12/12/i-built-the-same-ef-core-provider-twice-once-by-hand-once-with-ai/",
+   "title_orig": "I Built the Same EF Core Provider Twice: Once by Hand, Once with AI",
+   "title_tr": "Aynı EF Core provider'ını iki kez yazdım: biri elle, biri yapay zekâyla",
+   "summary_tr": "Yazar, Couchbase için EF Core provider'ının ilk sürümünü yaklaşık 11 ayda ve yaklaşık 10 özellikle, ikinci sürümü ise yaklaşık altı aylık fiili çalışmayla ve 30'dan fazla özellikle tamamladığını anlatıyor. Birinci sürümde mevcut kodu yeniden kullanma ve sealed sınıfları projeye taşıma kısayolları, .NET 10 yükseltmesinde sorun çıkarmış ve yeniden yazımı gerektirmiş. Kaynak metin yapay zekâ destekli geliştirmenin ayrıntılı örneklerini içermeden kesiliyor, bu yüzden kaynak metin bu kısım için yetersiz.",
+   "why_tr": "Özel bir EF Core provider yazmanın zorluklarını ve iki yaklaşım arasındaki verimlilik farkını gerçek bir deneyim üzerinden gösteriyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "6249fe96",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "blog.oneunicorn.com",
+   "via": "Morning Dew",
+   "url": "https://blog.oneunicorn.com/2026/12/13/efcore-dapper-adonet-ai/",
+   "title_orig": "EF Core, Dapper or ADO.NET when AI writes the code?",
+   "title_tr": "Yapay zekâ kod yazarken EF Core mu, Dapper mı, ADO.NET mi?",
+   "summary_tr": "Üç yapay zekâ ajanı aynı PostgreSQL web API'sini EF Core, Dapper ve ADO.NET ile ayrı ayrı geliştirmiş; üçü de tüm gizli testleri ve kullanım senaryolarını geçmiş. Spesifikasyon çok kısıtlayıcı ve model basit olduğundan çözümler birbirine benzemiş, bu yüzden yazar veri erişim kütüphanesinin önemsiz olduğu sonucuna varılamayacağını söylüyor. EF Core güncelleme işlerinde öne çıkarken, eşzamanlılık sorunlarında hiçbir kütüphane yardımcı olmamış.",
+   "why_tr": "Veri erişim kütüphanesi seçiminin yapay zekâ destekli geliştirmede ne kadar fark yarattığına dair sınırları belli, dengeli bir deney sunuyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "f314e34a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "title_orig": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "title_tr": "ShadowWraith ve FrostyMorph: Secret Blizzard'ın .NET cephaneliğinin tersine mühendisliği",
+   "summary_tr": "Microsoft, Rus devlet destekli Secret Blizzard grubunun .NET tabanlı ShadowWraith arka kapısını, FrostyStash çerçevesini ve FrostyMorph obfuscator'ını inceliyor. ShadowWraith, çalışma anında .NET kaynak kodu derleyip çalıştırabiliyor ve yapılandırılabilir katmanlı şifreleme ile C2 iletişimi kullanıyor. Yazı ayrıca koruma, tespit ve avlanma rehberliği sunuyor.",
+   "why_tr": "Güvenlik ekipleri için .NET tabanlı casusluk araçlarının davranışını ve iletişim yapısını anlamak, tespit ve inceleme çalışmalarında işe yarar.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Windows Development"
+   ]
+  },
+  {
+   "id": "46f59923",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "jereme.net",
+   "via": "Morning Dew",
+   "url": "https://www.jereme.net/writings/harness-engineering-patterns",
+   "title_orig": "Harness engineering patterns for building with AI coding tools",
+   "title_tr": "Yapay zekâ kodlama araçlarıyla geliştirme için harness engineering kalıpları",
+   "summary_tr": "Yazar, yapay zekâ kodlama araçlarının doğru çalışması için depoda talimatlar, sözleşmeler, testler ve incelemelerden oluşan bir 'harness' kurmayı anlatıyor. Araç aynı hatayı tekrarladığında düzeltmeyi sohbette değil, AGENTS.md satırı, sözleşme, test veya CI kontrolü gibi depoda kalıcı bir yere kodlamayı öneriyor. Karar notları, örnekler ve Git'te tutulan Markdown backlog gibi uygulamalar da ele alınıyor.",
+   "why_tr": "Büyük bir kod tabanında yapay zekâ oturumlarının tutarsız kararlar vermesini azaltmak için uygulanabilir bir yöntem sunuyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "06d9c79e",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "milanjovanovic.tech",
+   "via": "Morning Dew",
+   "url": "https://milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents",
+   "title_orig": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
+   "title_tr": "Yapay zekâ çağında Vertical Slice mimarisi katmanlı mimariden daha iyi yaşlandı",
+   "summary_tr": "Yazar, bir özelliğin command, handler ve endpoint'ini tek dosyada tutan Vertical Slice Architecture'ın kodlama ajanları için dört katmanlı projeye göre daha az dosya okutarak iş yaptırdığını savunuyor. Aynı API'nin iki sürümüyle yapılan denemede beş görev ortalama 3,70 dolara karşılık 3,33 dolara tamamlanmış; yani yaklaşık %10 tasarruf var, ancak uygulamalar küçük. Alan varlıkları iş kuralları için, NetArchTest ile mimari testler ise modül sınırları için hâlâ öneriliyor.",
+   "why_tr": "Ajanlarla çalışırken proje yapısının maliyeti ve paralel çalışmadaki birleştirme çakışmalarını etkilediğine dair somut bir ölçüm sunuyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    "AI"
+   ]
+  },
+  {
+   "id": "379993a2",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "techcommunity.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://techcommunity.microsoft.com/t5/itops-talk-blog/ad-cs-composite-post-quantum-certificates/ba-p/4581737",
+   "title_orig": "AD CS: Composite post-quantum certificates",
+   "title_tr": "AD CS: Kompozit post-kuantum sertifikalar",
+   "summary_tr": "Yazı, bir CA'nın ECDSA P-384 ve ML-DSA-65 ile tek bir imza değeri üreten kompozit imza şemasını ve doğrulayıcının her iki bileşeni de kontrol etmesi gerektiğini anlatıyor. RFC 10073 yayımlanmış olsa da kompozit sertifika için AD CS ürün desteği henüz gelecek çalışma olarak tanımlanıyor. Bunun yerine, yalnızca saf ML-DSA kullanan, kompozit olmayan bir test pilotunun kurulumu ve doğrulaması adım adım gösteriliyor.",
+   "why_tr": "Kurumsal PKI yöneticileri için hangi post-kuantum yeteneklerinin bugün gerçekten kullanılabildiğini, hangilerinin henüz olmadığını netleştiriyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    "Windows Development",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "b963086d",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+   "title_orig": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+   "title_tr": "Azure DevOps'ta PAT kullanımını azaltma: 2026 güncellemesi",
+   "summary_tr": "Yazı, Azure DevOps'ta uzun ömürlü PAT'ların yerine Microsoft Entra belirteçlerine geçmeyi, yeni PAT oluşturmayı politikalarla kısıtlamayı ve taşınamayan iş yüklerini istisna olarak izlemeyi öneriyor. Kuruluş politikası artık yayımlanmış durumda ve yöneticiler izin listesi dışındakilerin PAT oluşturmasını engelleyebiliyor. Global PAT'lar 27 Ocak 2027'de çalışmayı bırakacak.",
+   "why_tr": "Azure DevOps yöneticileri için global PAT'ların kapanma tarihi ve PAT oluşturmayı kısıtlayan politikalar doğrudan işlem gerektiriyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "26124ff4",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/hindsightai/hindsight",
+   "title_orig": "hindsightai/hindsight",
+   "title_tr": "hindsightai/hindsight",
+   "summary_tr": "Hindsight, yalnızca konuşma geçmişini hatırlamak yerine zamanla öğrenen ajanlar yapmayı hedefleyen bir ajan bellek sistemi. Bellekler 'bank' içinde tutuluyor; retain, recall ve reflect işlemleriyle saklanıyor ve getiriliyor, recall dört getirme stratejisini paralel çalıştırıyor. Proje çok sayıda LLM sağlayıcısını, SDK'ları, MCP uç noktasını ve kodlama ajanı entegrasyonlarını destekliyor; benchmark iddiaları projenin kendi beyanına dayanıyor.",
+   "why_tr": "Ajanlara kalıcı bellek eklemeyi düşünen mühendisler için RAG ve bilgi grafiğine alternatif bir yaklaşım sunuyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "d7dcb717",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/14/openai-ve-anthropic-in-eski-calisanlarindan-yapay-zeka-guvenliginde-yasal-duzenleme-cagrisi/",
+   "title_orig": "OpenAI ve Anthropic'in eski çalışanlarından yapay zeka güvenliğinde yasal düzenleme çağrısı",
+   "title_tr": "Eski OpenAI ve Anthropic çalışanları yapay zeka güvenliği için yasal düzenleme peşinde",
+   "summary_tr": "Anthropic'ten ayrılan Gavin Weinberg ile eski OpenAI güvenlik ekibi üyesi Jasmine Wang, ABD'de yapay zeka politikalarına teknik danışmanlık vermek için Encode'a katıldı. İkili, rekabet baskısının güvenliği geri plana ittiğini savunuyor. Modellerin daha gelişmiş modellerin üretiminde artan rol almasını sınırlamayı hedefleyen Kaliforniya teklifleri (SB 27 ve ASSURE Act) destekleniyor. OpenAI ve Anthropic ise güvenlik konusunda attıkları adımları anlattı.",
+   "why_tr": "Yapay zekanın kendi geliştirme sürecine katılımı arttıkça, işlem gücü sınırı ve bekleme süresi gibi olası kuralların model geliştirme iş akışlarını etkileyebileceğini gösteriyor.",
+   "published": "2026-12-14T10:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "d9d4a4de",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/turkiye-otomotivde-made-in-eu-duzenlemesinin-disinda-kalacak-gibi-gorunuyor/",
+   "title_orig": "Türkiye, otomotivde “Made in EU” düzenlemesinin dışında kalacak gibi görünüyor",
+   "title_tr": "Türkiye, AB'nin \"Made in EU\" düzenlemesinde otomotiv avantajı alan ülkeler arasında yer almadı",
+   "summary_tr": "Avrupa Parlamentosu komitelerinin kabul ettiği müzakere metninde Türkiye, otomotivde menşe koşulları bakımından avantaj tanınan ülkeler arasında değil. Düzenleme bu haliyle yasalaşırsa Türkiye'de monte edilen araçlar, Avrupa menşeli araçlara sunulacak bazı kamu destek ve teşviklerinden yararlanamayacak. Metin nihai değil. AB üyesi ülke temsilcileri 16 Aralık'ta kendi pozisyonlarını belirlemeye çalışacak, dolayısıyla Türkiye'nin kapsama girme ihtimali sürüyor.",
+   "why_tr": "Türkiye'deki otomotiv ve yan sanayi ekosisteminde çalışan ya da AB pazarına yazılım ve ürün sunan ekipler için ticari ve teşvik koşullarının değişebileceğine işaret ediyor.",
+   "published": "2026-12-14T19:55:11+00:00",
+   "tags": []
+  },
+  {
+   "id": "ab447897",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Hardware Plus",
+   "via": "",
+   "url": "https://hwp.com.tr/2026-otomotiv-uretimi-yuzde-7-geriledi-335698",
+   "title_orig": "2026 Otomotiv Üretimi Yüzde 7 Geriledi: Otomobilde Kayıp Yüzde 17’yi Buldu!",
+   "title_tr": "Ocak-Kasım 2026'da Türkiye otomotiv üretimi geriledi, otomobilde düşüş daha sert",
+   "summary_tr": "OSD verilerine göre ilk 11 ayda toplam otomotiv üretimi yüzde 7, otomobil üretimi yüzde 17 azaldı. Ticari araç üretimi ise yüzde 11 arttı. İç pazar yüzde 17 küçüldü, adet bazında ihracat yüzde 11 düştü. Buna karşın dolar bazlı ihracat geliri yüzde 2,2 artarak 38,6 milyar dolara ulaştı ve sektör ihracat liderliğini korudu. Kaynak metin sonunda kesiliyor, bu nedenle genel değerlendirme kısmı eksik.",
+   "why_tr": "Türkiye'nin önde gelen ihracat sektörlerinden birindeki daralma, otomotiv yazılımı ve tedarik zincirinde çalışan mühendisler için talep ve yatırım görünümünü anlamaya yardımcı olur.",
+   "published": "2026-12-14T13:30:29+00:00",
+   "tags": []
+  },
+  {
+   "id": "3ecb0046",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/14/google-yapay-zeka-girisimi-mercor-ile-calismalarini-askiya-aldi/",
+   "title_orig": "Google, yapay zeka girişimi Mercor ile çalışmalarını askıya aldı",
+   "title_tr": "Google, veri etiketleme şirketi Mercor ile çalışmayı askıya aldı",
+   "summary_tr": "Forbes'a göre Google, yapay zeka eğitimi için veri etiketleme hizmeti sunan Mercor ile işi durdurdu. Mercor, Çinli şirketlerin ABD modellerini damıtma yoluyla eğitmesine izin verdiği iddialarıyla karşı karşıya. CEO'su bunu reddetti ve Çin'den gelen gelirin yüzde 1'in altında olduğunu söyledi. Şirket, Çin'deki faaliyetlerini sonlandırma sürecinde olduğunu açıkladı.",
+   "why_tr": "Model eğitiminde kullanılan üçüncü taraf veri sağlayıcılarının kullanım politikaları ve denetimi, yapay zeka tedarik zincirinde giderek önem kazanan bir risk alanı olarak öne çıkıyor.",
+   "published": "2026-12-14T14:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "72313262",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/14/openai-jony-ive-ile-gelistirdigi-yapay-zeka-cihazinin-tanitimini-2027-ye-erteledi/",
+   "title_orig": "OpenAI, Jony Ive ile geliştirdiği yapay zeka cihazının tanıtımını 2027'ye erteledi",
+   "title_tr": "OpenAI'ın Jony Ive ile geliştirdiği cihazın tanıtımı 2027'ye ertelendi",
+   "summary_tr": "Fortune'a göre OpenAI ve Jony Ive'ın ilk tüketici cihazının tanıtımı 2027'ye kaydı, ertelemede üretimdeki tedarik sorunları etkili oldu. OpenAI, Apple'ın ortak tedarikçilere baskı yaptığını öne süren bir dosya sundu. Apple bu iddiaları reddediyor. Cihazın ekransız bir akıllı hoparlör olduğu ve ilk etapta ChatGPT Pro abonelerine sunulmasının beklendiği aktarılıyor.",
+   "why_tr": "OpenAI'ın donanıma açılma girişimi, yapay zeka asistanlarının çalışacağı platformların çeşitlenebileceğini ve donanım tedarik zincirindeki rekabetin bu alana yansıdığını gösteriyor.",
+   "published": "2026-12-14T11:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "94f5b098",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/suudi-arabistan-f-35-icin-imzayi-atti/",
+   "title_orig": "Suudi Arabistan F-35 İçin Son Adımı Attı: 24,3 Milyar Dolar",
+   "title_tr": "Suudi Arabistan, 48 F-35 için LOA'yı imzaladı",
+   "summary_tr": "Suudi Arabistan, ABD'den en fazla 48 F-35A alınmasını öngören Teklif ve Kabul Mektubu'nu imzaladı. Bloomberg'in kaynaklarına göre sözleşme değeri 24,3 milyar dolara ulaşabiliyor. Paket motor, eğitim ve lojistik desteği de içeriyor. Kongre'nin inceleme süresi engelleyici bir oylama olmadan dolsa da satışın onaylanmamasını öngören bir karar tasarısı Senato Dış İlişkiler Komitesi'nde bekliyor. Satış, İsrail'in niteliksel askeri üstünlüğü (QME) açısından da tartışılıyor.",
+   "why_tr": "Körfez'deki F-35 satışları bölgesel güç dengesini ve Türkiye'nin program dışında kalmasının yarattığı tabloyu etkileyen bir gelişme olduğu için savunma sanayii tedarik gündemini izleyenlerin bilmesinde fayda var.",
+   "published": "2026-12-14T17:14:54+00:00",
+   "tags": []
+  },
+  {
+   "id": "c34ab7d3",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/endonezyadan-aciklama-s-400-planimiz-yok/",
+   "title_orig": "Endonezya’dan Açıklama: S-400 Planımız Yok",
+   "title_tr": "Endonezya: S-400 tedarikine dair karar ya da plan yok",
+   "summary_tr": "Endonezya Savunma Bakanlığı, Türkiye'nin S-400'leri Endonezya'ya devrettiği yönündeki iddialara karşılık böyle bir karar veya plan bulunmadığını açıkladı. Rusya'nın Cakarta Büyükelçisi, Türkiye'nin sistemleri Rusya'nın onayı olmadan üçüncü bir ülkeye devredemeyeceğini ve Moskova'dan henüz resmi bir bilgi almadıklarını söyledi. Haber, daha önce BAE, Suudi Arabistan, Azerbaycan ve Irak'ın da olası alıcı olarak anıldığını aktarıyor.",
+   "why_tr": "S-400 ve F-35 anlaşmazlığına dair spekülatif haberlerin resmi makamlarca yalanlandığını gösterdiği için bu tür iddiaları temkinle okumak gerektiğini hatırlatıyor.",
+   "published": "2026-12-14T10:50:45+00:00",
+   "tags": []
+  },
+  {
+   "id": "04bd5672",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/bayraktar-tb3-amazon-semalarina-hazirlaniyor/",
+   "title_orig": "Bayraktar TB3 Amazon Semalarına Hazırlanıyor",
+   "title_tr": "Brezilya, Bayraktar TB3 alımı için görüşmeleri sürdürüyor",
+   "summary_tr": "Brezilya Kara Kuvvetleri Komutanı, Türkiye'den daha yüksek kategoride İHA tedariki için görüşmelerin ileri aşamada olduğunu ve sözleşmenin Mart 2027'ye kadar imzalanmasının hedeflendiğini söyledi. Haberlere göre ilk aşamada 12 Bayraktar TB3 hükümetler arası anlaşmayla alınabilir; ancak model seçimi resmen açıklanmadı ve nihai bedel belli değil. İHA'ların Amazon bölgesi ve kuzey sınırlarının gözetlenmesinde kullanılması planlanıyor.",
+   "why_tr": "Bir mühendis için TB3'ün ihracat tarafındaki ilerleyişini ve katlanabilir kanatlı, otonom kalkış-inişli platformun gerçek kullanım senaryolarını görmek açısından bilgilendirici.",
+   "published": "2026-12-14T13:55:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "d5c3b110",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/hurjete-avustralya-kapisi-ihalede-adaylar-arasinda/",
+   "title_orig": "HÜRJET’e Avustralya Kapısı: Jet İhalesinde Adaylar Arasında",
+   "title_tr": "HÜRJET, Avustralya'nın jet eğitim uçağı ihalesinde aday",
+   "summary_tr": "Avustralya, 33 adet Hawk 127'nin yerini alacak yeni jet eğitim uçağı arıyor ve HÜRJET adaylar arasında yer alıyor. Yeni uçakların 2032'den itibaren envantere girmesi hedefleniyor; rakipler arasında T-50, T-7A Red Hawk, M-346 ve L-39NG Skyfox bulunuyor. Şartnamede yerli sanayi katılımı, bakım-onarım kabiliyeti ve esnek, ölçeklenebilir bir eğitim sistemi öne çıkıyor.",
+   "why_tr": "Eğitim uçağı ihalelerinde yalnızca platform değil, yerli sanayi katılımı ve yaşam döngüsü desteğinin de belirleyici olduğunu gösteriyor.",
+   "published": "2026-12-14T12:33:39+00:00",
+   "tags": []
+  },
+  {
+   "id": "1f9d13db",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq/",
+   "title_orig": "Army Gives D-Fend Up to $200M for Drone Takeover, Then Orders Sensors",
+   "title_tr": "ABD Ordusu'ndan D-Fend'e 200 milyon dolarlık counter-drone IDIQ",
+   "summary_tr": "JIATF 401, D-Fend Solutions'a 200 milyon dolar taban değerli bir IDIQ sözleşmesi verdi. D-Fend'in EnforceAir sistemi, dronun kontrol bağlantısını ele geçirip kontrollü biçimde indiriyor. İlk sipariş yalnızca 2,7 milyon dolar değerinde ve Western Hemisphere Command için sensör alımını kapsıyor; 200 milyon dolar ise harcanmış para değil, sipariş verilebilecek bir tavan. Yazar, bu yöntemin ABD içindeki üslerde jamming'e göre daha uygun olduğunu savunuyor, ancak otonom ya da fiber optik kontrollü dronlara karşı sınırlı kaldığını belirtiyor.",
+   "why_tr": "IDIQ tavan değeri ile gerçek siparişin farkını ve kontrol bağlantısını ele geçirmeye dayalı counter-drone yaklaşımının sınırlarını göstermesi açısından faydalı.",
+   "published": "2026-12-14T11:46:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "34fad46a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/14/colombia-eln-drone-attack-abrego-six-soldiers-killed/",
+   "title_orig": "Colombia Drone Ambush Kills 6 Soldiers; Army Points to the ELN",
+   "title_tr": "Kolombiya'da dron saldırısı: 6 asker öldü",
+   "summary_tr": "12 Aralık gecesi Norte de Santander'ın Ábrego bölgesinde bir ordu birliğine dronlarla el bombaları atıldı, ardından tüfek ateşi açıldı; 6 asker öldü, 4 asker yaralandı. Ordunun ön bilgileri saldırıyı ELN'e işaret ediyor, ancak saldırıyı üstlenen olmadı. Haberde, hükümet açıklamasına göre dron saldırılarının yüzde 140 arttığı ve Savunma Bakanı'nın yerli anti-drone sistemler için bir politika belgesi hazırladığı aktarılıyor; tutar veya takvim ise belirtilmiyor. Kaynak metin sonunda kesilmiş durumda.",
+   "why_tr": "Dronların piyade saldırısının ilk aşaması olarak kullanılması, counter-drone çözümlerinin sabit tesislerin ötesinde, sahadaki birliklerle birlikte taşınabilir olması gerektiğini düşündürüyor.",
+   "published": "2026-12-14T12:56:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "24cba4ff",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/14/china-cec-1010-drone-swarm-vs-swarm-counter-drone-drill-zhuhai/",
+   "title_orig": "China Video Shows 610 Interceptor Drones Against a 400-Drone Swarm",
+   "title_tr": "Çin'in CEC'si 610 önleyici dronla 400'lük sürü tatbikatı gösterdi",
+   "summary_tr": "CEC, Zhuhai'daki hava fuarında yaklaşık 400 saldırı dronuna karşı yaklaşık 610 önleyici dronun yer aldığı bir tatbikat videosu gösterdi. Anlatıma göre karıştırma, aldatma ve ateşle durdurulamayan 100'den fazla dron iç çevreye ulaşıyor; önleyiciler bunları çarpma, ağ ve yönlü patlamalarla etkisiz hale getiriyor. Bunun tek kaynağı fuar videosu ve devlet medyasının anlatımı; yazar videonun gerçek mi canlandırma mı olduğunu doğrulayamıyor ve maliyet bilgisi verilmiyor.",
+   "why_tr": "Sürü savunmasında katmanlı mimari fikrini gösterse de iddialar bağımsız doğrulanmadığı için etkinliği konusunda temkinli olmak gerekiyor.",
+   "published": "2026-12-14T12:45:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "1fd5024e",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/12/14/chinas-giant-ch-9-combat-drone-with-full-arsenal-unveiled-at-zhuhai-air-show/",
+   "title_orig": "China’s Giant CH-9 Combat Drone with Full Arsenal Unveiled at Zhuhai Air Show",
+   "title_tr": "Çin'in CH-9 muharip dronu Zhuhai'de tam silah yüküyle sergilendi",
+   "summary_tr": "CASC, CH-9 dronunu Zhuhai hava fuarında tam muharebe konfigürasyonunda sergiledi. Tanıtım videosuna göre dron 11.000 metre tavana, 40 saate kadar dayanıklılığa, 420 km/s azami hıza ve 5.000 kg azami kalkış ağırlığına sahip. Karadan stand-off vuruş, deniz harekâtı ve hava-hava görevleri için yapılandırılabiliyor; kanat altında loitering munition veya sürü dronu fırlatabilen çok borulu bir launcher bulunuyor.",
+   "why_tr": "Orta-yüksek irtifa uzun havada kalış sınıfındaki Çin platformlarının kabiliyet seviyesini, yine de üreticinin tanıtım verilerine dayanarak izlemek açısından yararlı.",
+   "published": "2026-12-14T06:15:20+00:00",
+   "tags": []
+  },
+  {
+   "id": "45c8cf9d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice",
+   "title_orig": "Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice",
+   "title_tr": "Güncellenen Tiger Mk III ilk uçuşunu yaptı",
+   "summary_tr": "Üç prototipten ilki Airbus Helicopters'ın Marignane tesisinde havalandı. Program Fransa ve İspanya'nın 42 Fransız ve 18 İspanyol helikopteri modernize etme taahhüdüne dayanıyor; Almanya katılmadı. Yazı, Ukrayna'daki savaşın ucuz dronlar ve hava savunmasıyla saldırı helikopterlerinin hayatta kalabilirliğini zorlaştırdığını, Tiger'ın ise hava-fırlatmalı efektler ve counter-drone rolüyle alakasını koruyabileceğini tartışıyor. Kaynak metin sonunda kesilmiş durumda.",
+   "why_tr": "Saldırı helikopterlerinin dron çağında nasıl yeniden konumlandırıldığını ve küçük müşteri tabanlı programların karşılaştığı riskleri gösteriyor.",
+   "published": "2026-12-14T20:59:58+00:00",
+   "tags": []
+  },
+  {
+   "id": "8397d4dc",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-marine-corps-selects-heavisides-tyr-loitering-munition-for-organic-precision-fires-medium-program/",
+   "title_orig": "U.S. Marine Corps selects Heaviside’s TYR loitering munition for Organic Precision Fires – Medium program",
+   "title_tr": "USMC, OPF-M programı için Heaviside'ın TYR loitering munition'ını seçti",
+   "summary_tr": "Heaviside Industries, ABD Deniz Piyadeleri'nin Organic Precision Fires – Medium programının ilk aşaması için TYR loitering munition'ını tedarik edecek. Sözleşmenin performans süresi 12 ay, ilk teslimatların 2027 baharında yapılması bekleniyor. Yaklaşık beş pound ağırlığındaki munition, yaya hareket eden Deniz Piyadeleri için tasarlandı ve Nammo ile birlikte üretiliyor. Metnin geri kalanı ilgisiz savunma haberlerinin kısa başlıklarından oluşuyor.",
+   "why_tr": "Taşınabilir ve düşük maliyetli hassas vuruş sistemlerinin tabandaki birliklere inme eğilimini göstermesi açısından dikkat çekiyor.",
+   "published": "2026-12-14T18:06:22+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "a890a22b",
+  "ebcd81d2",
+  "d80ed083"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "UAS Weekly: akış okunamadı: <unknown>:2:119: not well-formed (invalid token)",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 139,
+   "teknoloji": 24,
+   "jeopolitik": 1,
+   "liderlik": 5,
+   "savunma": 99
+  },
+  "selected": 26,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DefenseScoop": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.5
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Inc. Türkiye": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Morning Dew": {
+    "candidates": 80,
+    "scored": 13,
+    "skipped_text": 0,
+    "published": 10,
+    "avg_score": 3.46
+   },
+   "Naval News": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 7,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 4,
+    "avg_score": 3.8
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The War Zone": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
