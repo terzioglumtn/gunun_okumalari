@@ -1,0 +1,678 @@
+{
+ "date": "2026-12-16",
+ "issue_no": 29,
+ "generated_at": "2026-12-15T23:31:02.222493+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "62e253ce",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": ".NET Blog",
+   "via": "",
+   "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+   "title_orig": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+   "title_tr": "IDecisionClient (deneysel) tanıtıldı: .NET'te yapay zeka modellerinden karar almak",
+   "summary_tr": "Microsoft.Extensions.AI içine eklenen deneysel IDecisionClient, karar modellerine tek bir .NET API'si üzerinden erişim sağlıyor. Bu modeller, verilen seçenekler arasından seçim yapıp her seçenek için olasılık döndürüyor. Böylece uygulama, model emin olduğunda kendi başına ilerleyebiliyor, emin olmadığında ise işi bir insana devredebiliyor. API, ikili, çoktan seçmeli ve skor soruları destekliyor ve 11.1.0 sürümüyle geliyor. Metin kısaltılmış olduğundan bazı kurulum ayrıntıları eksik.",
+   "why_tr": "Sınıflandırma ve yönlendirme gibi işlerde sohbet modelinin tek bir tahmini yerine olasılık tabanlı çıktı kullanmak, otomasyon ile insan onayı arasındaki sınırı daha net çizmeyi sağlıyor.",
+   "published": "2026-12-15T18:05:00+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "AI"
+   ]
+  },
+  {
+   "id": "ba69678f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "anthropic.com",
+   "via": "Morning Dew",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "title_orig": "Evidence from scaling agents at Anthropic",
+   "title_tr": "Anthropic'te ajan ekiplerini ölçeklendirmeye dair bulgular",
+   "summary_tr": "Anthropic, işlerin giderek daha büyük bölümünü Claude örneklerinden oluşan ajan ekiplerinin yürüttüğünü anlatıyor. Yazıya göre ajanlar ana kod tabanına birleştirilen değişikliklerin %90'ından fazlasını yazıyor. Ekim 2026 itibarıyla en çok kullanılan dahili ajan platformunda aynı anda yaklaşık 43.000 ajan çalışıyor. Ajanların büyük ekipler halinde çalışma payı mart ayında %1 iken ekimde %72'ye çıkmış. Metin kısaltılmış olduğundan ekiplerle çalışma deneyimine dair kısım eksik.",
+   "why_tr": "Ajan tabanlı geliştirmenin büyük ölçekte pratikte nasıl göründüğüne dair, şirketin kendi ölçümlerine dayanan nadir bir veri sunuyor.",
+   "published": "2026-12-15T11:34:57+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "f814b6e3",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/uptimearchitect/debeziums-first-snapshot-of-oracle-skips-open-transactions-the-connector-still-says-running-1ohj",
+   "title_orig": "Debezium's First Snapshot of Oracle Skips Open Transactions. The Connector Still Says RUNNING.",
+   "title_tr": "Debezium'un Oracle ilk snapshot'ı açık transaction'ları atlıyor, connector ise RUNNING diyor",
+   "summary_tr": "Debezium'un Oracle ilk snapshot'ı tek bir SCN seçip tabloları o noktada okuyor, streaming de aynı SCN'den başlıyor. Bu yüzden o anda açık olan bir transaction'ın SCN öncesi değişiklikleri ne snapshot'ta ne de akışta yer alıyor ve hata da verilmiyor. Yazar, V$TRANSACTION ile riskli transaction'ları bulmayı, ardından transaction bitince incremental snapshot sinyaliyle onarmayı öneriyor. Ayrıca belgelenmemiş dahili bir ayar ile snapshot kilit modlarının davranışlarını da laboratuvarda test ediyor. Metin kısaltılmış olduğundan sonuç bölümü eksik.",
+   "why_tr": "Sessiz veri kaybı üreten bu davranış, Oracle'dan Kafka'ya CDC kuran ekipler için doğrulama adımı eklemeyi gerektiriyor.",
+   "published": "2026-12-15T23:09:19+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "2a07ba54",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "jeremydmiller.com",
+   "via": "Morning Dew",
+   "url": "https://jeremydmiller.com/2026/12/14/workload-profiles-with-wolverine/",
+   "title_orig": "Workload Profiles with Wolverine",
+   "title_tr": "Wolverine ile Workload Profilleri",
+   "summary_tr": "Wolverine 7.0, Durability.Workloads ayarını getiriyor. Aynı uygulama derlemesi, aynı mesaj deposuyla çalışırken her düğüme hangi iş yüklerini üstleneceği söylenebiliyor. Böylece yalnızca HTTP sunan, yalnızca kuyrukları işleyen ve inbox/outbox kurtarma gibi dayanıklılık işlerini yapan düğüm havuzları ayrı ölçeklenebiliyor. Varsayılan değer NodeWorkloads.All olduğundan mevcut kullanıcılar etkilenmiyor.",
+   "why_tr": "Tek bir uygulamayı farklı düğüm rollerine ayırarak ölçeklemek isteyen .NET ekipleri için dağıtım esnekliği sağlıyor.",
+   "published": "2026-12-15T11:34:57+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "7e31d8a8",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "razvanmares.com",
+   "via": "Morning Dew",
+   "url": "https://razvanmares.com/blog/the-rollback-starts-before-deploy-postgresql-net-and-github-actions",
+   "title_orig": "The Rollback Starts Before Deploy: PostgreSQL, .NET, and GitHub Actions",
+   "title_tr": "Geri alma deploy'dan önce başlar: PostgreSQL, .NET ve GitHub Actions",
+   "summary_tr": "Yazar, eski imajın sağlıkla başlaması ama yeni sürümün yazdığı veriyi yanlış yorumlaması senaryosunu ele alıyor. Çözüm olarak sent boolean'ından delivery_state sütununa geçişi, eski ve yeni sürümün bir arada çalışabildiği bir köprü sürümü ve parçalı backfill ile yapıyor. Migration'lar EF Core migration bundle ile ayrı bir GitHub Actions işinde çalışıyor, uygulama başlangıcında Database.MigrateAsync() kullanılmıyor. Yıkıcı migration, okuma geçişinden ayrı bir sürüme bırakılıyor.",
+   "why_tr": "Şema değişikliklerinde uygulama geri almasının gerçekten işe yaraması için sürümlerin veriyle uyumunu önceden planlamak gerekiyor.",
+   "published": "2026-12-15T11:34:57+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "de505acf",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "code4ward.net",
+   "via": "Morning Dew",
+   "url": "https://code4ward.net/blog/2026/12/11/restoring-window-bounds-on-macos/",
+   "title_orig": "Restoring Window Bounds on macOS in Avalonia",
+   "title_tr": "Avalonia'da macOS'ta pencere boyutunu geri yükleme",
+   "summary_tr": "OnOpened içinde kaydedilmiş pencere boyutunu uygulamak, macOS'ta pencereyi başka bir ekrana sürükleyince varsayılan boyuta geri dönmesine yol açıyor. Sebep, AppKit'in ekran başına tuttuğu yerleşim bilgisinin programatik yeniden boyutlandırmayla güncellenmemesi. Çözüm olarak sınırlar, Window.WindowOpenedEvent ile gösterimden önce uygulanıyor ve WindowStartupLocation Manual yapılıyor.",
+   "why_tr": "Avalonia ile macOS'u da hedefleyen masaüstü uygulamalarında çoklu monitör kullanımında görülen ve teşhisi zor bir hatayı gideriyor.",
+   "published": "2026-12-14T11:32:41+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "fcfbd134",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "thorsten-hans.com",
+   "via": "Morning Dew",
+   "url": "https://thorsten-hans.com/mcp-search-and-execute-in-rust/",
+   "title_orig": "We're All Holding MCP Wrong: Two Tools Beat 200 (in Rust)",
+   "title_tr": "MCP'yi yanlış kullanıyoruz: İki araç 200 aracı yeniyor (Rust ile)",
+   "summary_tr": "Yazar, her API uç noktasını ayrı MCP aracına çevirmenin bağlam penceresini şişirdiğini ve sonuçların gereksiz yere modelden geçtiğini savunuyor. Alternatif olarak yalnızca search ve execute araçlarını sunuyor. Model kullanılabilir işlemleri arıyor, sonra bir betik yazıyor ve döngüler kodda çalışıyor. Örnek, Rust'ta rmcp ve QuickJS sanal alanıyla yazılmış, bellek, yığın ve süre sınırları var ve Claude Code ile deneniyor.",
+   "why_tr": "Büyük API'leri MCP üzerinden sunarken araç tanımlarının bağlam maliyetini sabit tutmanın somut bir yolunu gösteriyor.",
+   "published": "2026-12-15T11:34:57+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "30266398",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/gitguardian/revoke-first-kill-leaked-secrets-at-ai-attack-speed-1494",
+   "title_orig": "Revoke First: Kill Leaked Secrets at AI Attack Speed",
+   "title_tr": "Önce iptal et: Sızan gizli anahtarları yapay zeka saldırı hızında öldürmek",
+   "summary_tr": "GitGuardian'dan bir ürün yöneticisi, saldırganların yapay zeka ajanlarıyla sızan bir anahtarı dakikalar içinde kullanabildiğini, buna karşın halka açık GitHub'daki geçerli sızıntıların yaklaşık %90'ının uyarıdan bir hafta sonra bile aktif kaldığını belirtiyor. Önerilen yaklaşım, anahtarı rotasyondan önce hemen iptal etmek. GitGuardian bunu panel, API veya MCP üzerinden sunuyor ve 60'tan fazla gizli anahtar türünü destekliyor. Metin kısaltılmış olduğundan son kısımdaki kural örnekleri eksik.",
+   "why_tr": "Sızan kimlik bilgileri için müdahale sırasını yeniden düşünmeyi öneriyor, ancak yazı bir ürünün tanıtımı olduğundan bu bağlamda okunmalı.",
+   "published": "2026-12-15T21:23:52+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "e0e7bf3b",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "oreilly.com",
+   "via": "Morning Dew",
+   "url": "https://www.oreilly.com/radar/when-every-check-passes-and-the-decision-is-still-wrong/",
+   "title_orig": "When Every Check Passes and the Decision Is Still Wrong",
+   "title_tr": "Bütün kontroller geçtiğinde de karar yanlış olabilir",
+   "summary_tr": "Makale, bir bankanın kredi kararında eski bir faiz tablosunun yanlış sonuç üretmesi ve sonraki uyumluluk kontrolü ile insan onayının bunu yakalayamaması örneğini veriyor. Her kontrol yalnızca dar bir şeyi doğruladığı için onay zinciri uzasa da yakalanabilen hata kümesi genişlemiyor. Yazarlar, her kontrolün neyi, hangi kanıta karşı doğruladığını ve neyi doğrulamadığını açıkça belirtmesini, ayrıca durdurma veya yükseltme yolunun net olmasını öneriyor.",
+   "why_tr": "Çok ajanlı ve çok aşamalı onay akışları tasarlayan mühendisler için, bir onayın gerçekte ne kanıtladığını sorgulamaya yarayan bir çerçeve sunuyor.",
+   "published": "2026-12-15T11:34:57+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    "AI"
+   ]
+  },
+  {
+   "id": "bedfa820",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Martin Fowler",
+   "via": "",
+   "url": "https://martinfowler.com/fragments/2026-12-15.html",
+   "title_orig": "Fragments: December 15",
+   "title_tr": "Martin Fowler'dan notlar: 15 Aralık",
+   "summary_tr": "Fowler, Hindistan'ın Rishikesh kentinde yapılan Thoughtworks Future of Software Development Retreat etkinliğinden oturum notlarını paylaşıyor. Konular arasında ajanların yapılandırılmamış veriden bilgi çıkarmadaki getirisi, korkuluk sistemlerinin chatbot yanıt süresine etkisi, ajanların entegrasyonu zorlaştırıp zorlaştırmadığı ve paketli yazılımın değeri yer alıyor. Entegrasyon için veri sözleşmeleri, bağlam katmanı ve küçük servislerin birleştirilmesi gibi fikirler tartışılıyor. Metin kısaltılmış olduğundan son bölümler eksik.",
+   "why_tr": "Kurumsal ortamda ajanların entegrasyon ve satın alma-geliştirme kararlarına etkisine dair tartışmaları kısa bir derleme olarak sunuyor.",
+   "published": "2026-12-15T14:29:00+00:00",
+   "tags": [
+    "Design, DevOps and Methodology",
+    "AI"
+   ]
+  },
+  {
+   "id": "930dd134",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "title_orig": "NousResearch/hermes-agent",
+   "title_tr": "NousResearch/hermes-agent",
+   "summary_tr": "Nous Research'ün geliştirdiği Hermes Agent, deneyimden beceri üreten, geçmiş konuşmalarda arama yapan ve oturumlar arası kullanıcı modelini derinleştiren bir yapay zeka ajanı olarak tanıtılıyor. Herhangi bir model sağlayıcısıyla çalışabiliyor ve hermes model komutuyla geçiş yapılabiliyor. Windows'ta yerel olarak, Linux/macOS'ta ve Android/Termux'ta kurulabiliyor, Telegram gibi mesajlaşma uygulamalarından da kullanılabiliyor. Ayrıca OpenClaw, Claude Code, Codex CLI ve Cursor ayarlarını içe aktarabiliyor.",
+   "why_tr": "Kendi altyapısında çalışan, model bağımsız bir ajan arayan geliştiriciler için açık kaynak bir seçenek sunuyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "4413fcc2",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/yapay-zekanin-parseldeki-payi-veri-merkezleri-ve-muhalefet",
+   "title_orig": "Yapay Zekanın Parseldeki Payı: Veri Merkezleri ve Muhalefet",
+   "title_tr": "Yapay Zeka Altyapısı ve Veri Merkezlerine Artan Toplumsal Direnç",
+   "summary_tr": "Yazı, yapay zekanın dayandığı fiziksel altyapı olan veri merkezlerine yönelik tepkinin neden büyüdüğünü ele alıyor. Projelerin gizlilik içinde yürütülmesi, yerel yönetimlerin yetki ve sınıflandırma konusundaki belirsizliği, kamuoyuna sınırlı bilgi verilmesi ve enerji, su ile arazi kullanımı üzerindeki etkiler güvensizliği besliyor. Yazar bu direnci basit bir \"mahallemde istemem\" tavrı olarak değil, Ludditlerle benzer biçimde teknolojinin toplumda nasıl uygulandığına yönelik yapılandırılmış bir eleştiri olarak yorumluyor ve toplumsal kabulü (Social License to Operate) altyapı için bir ön koşul sayıyor. Kaynak metin yarıda kesildiği için sonuç kısmı yetersiz.",
+   "why_tr": "Veri merkezi ve yapay zeka altyapısı projelerinde çalışan mühendisler için, yerel kabulün siyasi kararları ve yatırım süreçlerini şekillendirebildiğini görmek faydalı bir bağlam sunuyor.",
+   "published": "2026-12-14T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "164f3382",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+   "title_orig": "Hegseth announces 8 Drone Dominance pathways and product lines",
+   "title_tr": "Hegseth, Drone Dominance kapsamında 'Elite 8' ürün hatlarını duyurdu",
+   "summary_tr": "Savunma Bakanı Hegseth, yeni kurulacak Autonomous Warfare Command (AUTOWARCOM) öncesinde yapılan Project Agincourt sanayi gününde Drone Dominance girişiminin sekiz ürün alanına genişleyeceğini söyledi. Küçük saldırı dronlarında izlenen yarışma modeli tüm ortak kuvvetlere yayılacak. Ancak sekiz alanın listesi metinde yer almıyor (kaynak metin yetersiz). Bütçe belirsiz: Pentagon mart ortasına kadar geçici bütçeyle çalışıyor ve DAWG için istenen 55 milyar doların neredeyse tamamı, iki mmecliste de direnç gören bir uzlaşma paketinde duruyor.",
+   "why_tr": "Otonom sistemlerin satın alma modelinin küçük dronlardan tüm silahlı kuvvetlere yayılması, bu alanda çalışan mühendisler için pazar ve gereksinim yönünü gösteriyor.",
+   "published": "2026-12-15T15:44:30+00:00",
+   "tags": []
+  },
+  {
+   "id": "b98d1b9f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DefenseScoop",
+   "via": "",
+   "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+   "title_orig": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities",
+   "title_tr": "Drone Dominance 'bomber' Gauntlet 2.5 yarışmasını dört firma kazandı",
+   "summary_tr": "Pentagon'un Drone Dominance Programı kapsamındaki Gauntlet 2.5'te Achiever UA, KrateoSky, Swarm Defense ve UA Defense Tech birinci oldu. Yarışma, tek yönlü saldırı dronlarının ötesinde, yeniden kullanılabilir bomba bırakan platformlar için yapıldı. Aranan sistemler taşınabilir veya hafif araçla taşınabilir olmalı, 15-30 km menzilli olmalı, birden fazla başlık taşıyarak ardışık hedefleri vurabilmeli. Yaklaşık 32 milyon dolarlık ilk prototip siparişi ve en fazla 1.200 prototip sistem alımı planlanıyor.",
+   "why_tr": "Otomatik hedef tanıma, özerk davranış ve birlikte çalışabilirlik gibi gereksinimler, savunma dronlarında yazılım ağırlıklı mühendisliğin nereye kaydığını gösteriyor.",
+   "published": "2026-12-15T19:29:55+00:00",
+   "tags": []
+  },
+  {
+   "id": "1887af53",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-military-tests-high-energy-lasers-against-drone-swarms-signals-readiness-to-buy-from-industry/",
+   "title_orig": "U.S. military tests high-energy lasers against drone swarms, signals readiness to buy from industry",
+   "title_tr": "ABD ordusu yüksek enerjili lazerleri dron sürülerine karşı test etti",
+   "summary_tr": "Utah'taki Dugway Proving Ground'da 7-14 Aralık arasında yapılan Directed Energy Gauntlet'in ikinci aşamasında lazer sistemleri tekil dronlara ve sürülere karşı canlı atışla denendi. Dört firma, tasarım incelemesi ve yol haritası teslimi için 1 milyon dolarlık sözleşme aldı. Yetkililer lazerlerin füze, yüksek güçlü mikrodalga ve elektronik harple birlikte katmanlı savunmanın parçası olacağını belirtti. Metnin sonundaki başka haberler konu dışı olduğu için özete alınmadı.",
+   "why_tr": "Laboratuvar iddialarının sahada doğrulanmasını şart koşan bu model, yönlendirilmiş enerji ve karşı-İHA sistemleri geliştiren ekipler için olgunluk beklentisini ortaya koyuyor.",
+   "published": "2026-12-15T21:30:37+00:00",
+   "tags": []
+  },
+  {
+   "id": "0eb2769c",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/siper-blok-2den-ilk-dik-atis-yeni-hedefi-dogrudan-vurdu/",
+   "title_orig": "SİPER BLOK 2’den İlk Dik Atış: Yeni Hedefi Doğrudan Vurdu",
+   "title_tr": "SİPER BLOK 2 ilk dik atışında uçuş sırasında yeni hedefe yönelip vurdu",
+   "summary_tr": "Yerli SİPER BLOK 2 hava savunma füzesi monoblok yapısıyla ilk dik atışını yaptı; uçuş sırasında kendisine atanan yeni hedefe yönelip doğrudan vuruşla imha etti. Füzenin önleme menzili 150 km, irtifası 30 km üzerinde ve BLOK 1'den farklı olarak ayrılan booster yerine tek kademeli roket motoru kullanıyor. Dik atış sayesinde fırlatıcıyı döndürmeden 360 derece koruma sağlanıyor. Hedef değiştirme kabiliyeti daha önce ekimde Sinop'ta da gösterilmişti.",
+   "why_tr": "Dikey fırlatma ile uçuş sırasında yeniden hedeflemenin aynı atışta gösterilmesi, güdüm ve kontrol yazılımı açısından teknik olarak dikkate değer bir adım.",
+   "published": "2026-12-15T17:41:22+00:00",
+   "tags": []
+  },
+  {
+   "id": "e0b140d0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Soldier Systems Daily",
+   "via": "",
+   "url": "https://soldiersystems.net/2026/12/15/general-atomics-reopens-legendary-mq-9a-reaper-production-line/?utm_source=rss&utm_medium=rss&utm_campaign=general-atomics-reopens-legendary-mq-9a-reaper-production-line",
+   "title_orig": "General Atomics Reopens Legendary MQ-9A Reaper Production Line",
+   "title_tr": "General Atomics MQ-9A Reaper üretim hattını kendi yatırımıyla yeniden açıyor",
+   "summary_tr": "GA-ASI, 2025'te kapanan MQ-9A Reaper hattını şirket parasıyla yeniden açıyor; eski uçakları onarıp yenilerini üretecek, ancak bu siparişlere ve fona bağlı. Şirket, San Diego'da üretimi yeniden kurmak için 250 milyon dolara kadar, tedarik zincirini başlatmak için ayrıca 350 milyon dolarlık riskli harcama öngörüyor. Hedef, Block 5 ile hızlı teslimat ve ardından Block 10 yapılandırması; şirket bunu yeni bir uçak tasarımından daha hızlı ve ucuz olarak sunuyor. Metin üreticinin kendi basın duyurusu olduğundan iddialar tek taraflı.",
+   "why_tr": "Kapatılmış bir üretim hattının ve tedarik zincirinin yeniden kurulmasının maliyeti ve zorluğu, donanım ve sistem mühendisliği açısından öğretici bir örnek.",
+   "published": "2026-12-15T17:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "5866eca5",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/leonardo-unveils-falcon-shield-er-the-counter-drone-layer-of-the-michelangelo-dome-air-defence-architecture/",
+   "title_orig": "Leonardo unveils Falcon Shield ER, the counter-drone layer of the Michelangelo Dome air defence architecture",
+   "title_tr": "Leonardo, Michelangelo Dome'un karşı-dron katmanı Falcon Shield ER'yi tanıttı",
+   "summary_tr": "Leonardo, karşı-dron ve kısa menzilli yerden hava savunmasını birleştiren Falcon Shield Extended Range sistemini duyurdu; sistem Michelangelo Dome mimarisinin ilk katmanı olacak. Tek bir komuta kontrol sistemi TMMR radarı ile NERIO ULR elektro-optik/kızılötesi sensöründen gelen veriyi birleştiriyor, BRAIN yapay zekâ yazılımı tehdit sınıflandırmasına yardım ediyor. Silah kısmında denizcilik kökenli HYSTRIX 30, 40 ve 76 topları var; bunlar taktik araçlara veya sabit tesislere kurulabiliyor.",
+   "why_tr": "Açık mimari, sensör füzyonu ve yapay zekâ destekli sınıflandırmanın tek komuta kontrol altında birleşmesi, çok sensörlü sistem tasarımı için güncel bir örnek.",
+   "published": "2026-12-15T15:01:06+00:00",
+   "tags": []
+  },
+  {
+   "id": "27053479",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/15/taiwan-drone-tender-972-million-no-chinese-parts/",
+   "title_orig": "Taiwan's $972M Drone Tender Bans Chinese Parts Down to the Brand Name",
+   "title_tr": "Tayvan'ın 972 milyon dolarlık dron ihalesi Çin menşeli parçaları marka adına kadar yasaklıyor",
+   "summary_tr": "Tayvan Millî Savunma Bakanlığı, beş tipte 2.299 set dron için yaklaşık 972 milyon dolarlık ihale açtı; hiçbir bileşen Çin'de üretilmiş olamaz veya Çin markası taşıyamaz. Çinli ya da Çin yatırımlı firmalar teklif veremiyor, alt yüklenici olarak da giremiyor. İlk teslimat sözleşmeden 60 gün sonra, toplam üç teslimat beş ay içinde yapılacak; tekliflerin 15 Ocak 2027'de açılması bekleniyor. Yazar, kuralın asıl fırsatını uçuş kontrolcüsü, motor, batarya ve telsiz gibi bileşen tedarikçilerine açtığını, ancak kuralın 'Çin dışı' olduğunu ve ABD'li tedarikçilerin rekabet edeceğini savunuyor.",
+   "why_tr": "Bileşen düzeyinde menşe şartı koyan bu tür ihaleler, donanım tedarik zinciri ve malzeme listesi (BOM) kararlarını doğrudan etkiliyor.",
+   "published": "2026-12-15T12:50:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "b9d60fcd",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+   "title_orig": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
+   "title_tr": "Etiyopya hava üssünde Çin yapımı Wing Loong III dronları görüldü",
+   "summary_tr": "Ticari uydu görüntüleri, 29 Kasım'da Etiyopya'nın Debre Zeit Hava Üssü'nde iki Wing Loong III dronunun bulunduğunu gösteriyor; bu, Çin dışındaki bilinen ilk kullanıcı anlamına geliyor. Önceki sürümlerden farklı olarak uydu bağlantısıyla kontrol edilebiliyor, bildirilen menzili 10.000 km, havada kalış süresi 40 saat ve yük kapasitesi 2.300 kg. Üste yeni yapılan üç hangar benzeri bina, dronların yakın zamanda geldiğine işaret ediyor. Metin, Etiyopya'daki dron kullanımının insan hakları endişeleri doğurduğunu da aktarıyor.",
+   "why_tr": "Açık kaynak görüntü analizinin silah transferlerini nasıl ortaya çıkardığını gösteriyor; uydu bağlantılı kontrolün erişilebilir menzili de ciddi biçimde genişlettiği anlaşılıyor.",
+   "published": "2026-12-15T16:43:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "610c2d00",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+   "title_orig": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+   "title_tr": "Rusya'nın yeni Geran-5K 'Pelargonia' jet dronu Herson köprüsüne karşı kullanılmış olabilir",
+   "summary_tr": "Geran-5'in daha ağır başlıklı Geran-5K varyantının, daha büyük kanatlı olduğu ve 200 kg'lık başlık taşıdığı bildiriliyor; bu rakam bir Rus Telegram kanalından geliyor ve bağımsız olarak doğrulanmadı. Dronun, Rusların 2022'de yıktığı Herson'daki Antonivskyi Köprüsü'ne karşı denendiği öne sürülüyor. Metne göre Rusya jet motorlu Geran serisini ve fırlatma altyapısını genişletiyor, bu da Ukrayna hava savunması için tehdidi artırıyor. Metin kesik olduğundan köprü analizinin devamı eksik (kaynak metin kısmen yetersiz).",
+   "why_tr": "Jet motorlu, düşük maliyetli saldırı dronlarının evrimi, hava savunma ve tespit sistemleri için tasarım gereksinimlerini değiştiriyor.",
+   "published": "2026-12-15T18:56:34+00:00",
+   "tags": []
+  },
+  {
+   "id": "6b370081",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
+   "title_orig": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
+   "title_tr": "Lockheed'in ramjetli PrSM Increment 4 füzesi HIMARS'tan ilk kez fırlatıldı",
+   "summary_tr": "Lockheed Martin, ramjet itkili PrSM Increment 4 füzesini ilk kez bir HIMARS'tan uçurdu ve booster'dan ramjet motoruna uçuş içi geçişi gösterdi. Hedef, temel PrSM'in yaklaşık iki katı, en az 1.000 km menzil ve hem kara hem hareketli deniz hedeflerine karşı kullanım; ramjet sistemini L3Harris sağlıyor. Şirket uçuş profili, ulaşılan menzil ve hız gibi ayrıntıları paylaşmadı, 1.000 km hedefinin ya da hareketli gemi hedefinin vurulduğu da doğrulanmış değil. Füze, mevcut HIMARS ve M270A2 platformlarıyla uyumlu kalacak şekilde tasarlandı.",
+   "why_tr": "Mevcut fırlatıcı ve konteyner arayüzünü koruyarak menzili ikiye katlama yaklaşımı, geriye dönük uyumluluk kısıtı altında sistem tasarımı için iyi bir örnek.",
+   "published": "2026-12-15T21:34:42+00:00",
+   "tags": []
+  },
+  {
+   "id": "a00ef37d",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Middle East Politics",
+   "via": "",
+   "url": "https://mideastpolitics.substack.com/p/israels-new-prime-minister-hezbollah",
+   "title_orig": "Israel’s new prime minister, Hezbollah confronts the state, and Ansar Allah strikes Riyadh. This week’s four stories",
+   "title_tr": "Lübnan'da Hizbullah destekçileri ile güvenlik güçleri arasındaki gerilim tırmanıyor",
+   "summary_tr": "Lübnan'da Hizbullah destekçileri Beyrut'taki ana yolları kapatırken, örgüt yetkilileri hükümete karşı protestoları süresiz sürdüreceklerini söyledi. Cumhurbaşkanı Joseph Aoun geri adım atmayacaklarını belirtip Dahr al-Baidar patlayıcı dosyasını Yargı Konseyi'ne havale eden kararnameyi imzaladı. Hizbullah ülke çapında grev çağrısı yaptı. Genel grev gerçekleşmedi ama protestolar genişledi ve destekçilerin Grand Serail'e giden yolları kapatması üzerine bir kabine oturumu ertelendi. Metin başlıktaki diğer üç haberi (İsrail'in yeni başbakanı, Ansar Allah'ın Riyad saldırısı vb.) kapsamıyor; bunlar için kaynak metin yetersiz.",
+   "why_tr": "Doğrudan bir mühendislik konusu değil; Lübnan'da faaliyet gösteren veya orada ekibi ya da altyapısı olan şirketlerde operasyonel ve güvenlik riski takibi açısından yalnızca bağlamsal olarak önem taşır.",
+   "published": "2026-12-11T15:01:24+00:00",
+   "tags": []
+  },
+  {
+   "id": "d7c24a8b",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/14-yillik-google-muhendisi-neden-istifa-etti-yapay-zeka-hizlandikca-endiseler-buyuyor",
+   "title_orig": "14 Yıllık Google Mühendisi Neden İstifa Etti? Yapay Zekâ Hızlandıkça Endişeler Büyüyor",
+   "title_tr": "14 yıllık Google mühendisi Jeff Klingner, yapay zekâ kaygıları nedeniyle istifa etti",
+   "summary_tr": "Jeff Klingner, Google'ın otonom silahlar için yapay zekâ geliştirmeme sözünü bozduğunu ve öncü laboratuvarlarda yapay zekânın aşırı hızlı geliştirildiğini belirterek 14 yıllık görevinden ayrıldı. Haberde ayrıca Google'ın 2025'te ilkelerinden silah taahhüdünü çıkardığı, Pentagon'la anlaşma yaptığı ve Google ile Anthropic'ten başka çalışanların da benzer gerekçelerle ayrıldığı aktarılıyor.",
+   "why_tr": "Yapay zekâ ürünleri geliştiren bir mühendis için, şirket içi etik politikaların değişmesinin ve askerî kullanımın çalışanlar arasında nasıl bir tepki yarattığını gösteren bir örnek.",
+   "published": "2026-12-14T07:58:23+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "62e253ce",
+  "ba69678f",
+  "f814b6e3"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "UAS Weekly: akış okunamadı: <unknown>:2:119: not well-formed (invalid token)",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 143,
+   "teknoloji": 25,
+   "jeopolitik": 2,
+   "ekonomi": 1,
+   "liderlik": 8,
+   "savunma": 134
+  },
+  "selected": 24,
+  "sources": {
+   ".NET Blog": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Air & Space Forces Magazine": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Anafikir": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 15,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "ByteByteGo": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.33
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense Tech Daily": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "DroneLife": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Dünya Trendleri": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "European Security & Defence": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 11,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Martin Fowler": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Middle East Politics": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Morning Dew": {
+    "candidates": 80,
+    "scored": 7,
+    "skipped_text": 0,
+    "published": 6,
+    "avg_score": 3.14
+   },
+   "Naval News": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "The Economist: Off the Charts": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The GitHub Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "The War Zone": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "UAS Vision": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
