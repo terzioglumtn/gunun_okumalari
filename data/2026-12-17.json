@@ -1,0 +1,528 @@
+{
+ "date": "2026-12-17",
+ "issue_no": 30,
+ "generated_at": "2026-12-17T04:56:15.144328+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "74f8784d",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "ByteByteGo",
+   "via": "",
+   "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+   "title_orig": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+   "title_tr": "Uber, ayda bir milyon agent skill çağrısını nasıl değerlendiriyor",
+   "summary_tr": "Uber'in skill pazar yeri yaklaşık bir yılda tek bir skill'den 5 binden fazlasına çıktı ve ayda bir milyonu aşkın çağrı alıyor. Skill'ler, agent'lar için yeniden kullanılabilir iş akışlarını paketliyor ve bir Git deposunda üç katmanlı (domain, core, always-on) bir yapıyla tutuluyor. Değerlendirme gerçek kullanım ölçümlerini, özel testleri, kontrollü karşılaştırmaları ve insan geri bildirimini birleştiriyor. Kaynak metin değerlendirme ayrıntılarına gelmeden yarıda kesiliyor, bu yüzden bu kısım için kaynak metin yetersiz.",
+   "why_tr": "Agent tabanlı iş akışlarını birçok ekibe yaymayı düşünen mühendisler için skill'lerin sahiplik, dağıtım ve kalite kontrolünü nasıl ölçeklendirebileceğine dair bir örnek sunuyor.",
+   "published": "2026-12-16T16:30:39+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "dacffede",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/encoder-in-front-of-decoder-only-llm-86a0c4359f40?source=rss----5517fd7b58a6---4",
+   "title_orig": "Improving Decoder-Only Models by Putting an Encoder in Front",
+   "title_tr": "Decoder-only modellerin önüne encoder takarak iyileştirme",
+   "summary_tr": "Yazar, birlikte eğitilmemiş T5Gemma 2 encoder'larını Gemma 3 decoder'larına iki yöntemle bağlıyor: soft token ve merged attention. Merged attention beş boyuttan dördünde eşit ya da daha iyi çıkıyor, 1B encoder takılan Gemma 3 270M ise Gemma 3 1B'yi geçiyor. Her sonuç tek bir eğitim koşusuna dayanıyor ve etiketler LLM'lerden geldiği için skorlar insan değerlendirmesini yansıtmıyor.",
+   "why_tr": "Daha büyük bir decoder satın almak yerine küçük bir decoder'a encoder eklemenin maliyet açısından makul bir seçenek olabileceğini deneysel olarak gösteriyor.",
+   "published": "2026-12-16T15:40:13+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "48e2323d",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "title_orig": "BitterSecurity/Decepticon",
+   "title_tr": "BitterSecurity/Decepticon: Otonom Red Team ajanı",
+   "summary_tr": "Decepticon, keşif, istismar, ayrıcalık yükseltme ve yanal hareket gibi gerçekçi saldırı zincirlerini yürüten otonom bir Red Team ajanı. Komutları Kali tabanlı yalıtılmış bir sandbox içinde persistent tmux oturumlarında çalıştırıyor, daha önce ücretli olan web uygulaması ise Docker ile kendi sunucunuzda barındırılabilen ücretsiz bir imaj olarak yayımlandı. Proje Rust'a taşınıyor ve bir masaüstü uygulaması geliştiriliyor, kullanım için sistem sahibinden açık yazılı izin gerekiyor.",
+   "why_tr": "LLM tabanlı ajanların yetkili sızma testlerinde nasıl kurgulanabileceğini (ağ ayrımı, sandbox, çoklu uzman ajan) görmek isteyen güvenlik mühendisleri için ilginç bir referans.",
+   "published": null,
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "80ebf895",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Webtekno",
+   "via": "",
+   "url": "https://www.webtekno.com/abd-dort-eyalet-yapay-zeka-guvenlik-davasi-h230782.html",
+   "title_orig": "ABD’de 4 Eyalet Yapay Zekâ Şirketlerine Dava Açtı (Para Cezasından Çok Daha Fazlasını İstiyorlar)",
+   "title_tr": "ABD'de 4 eyalet başsavcısı yapay zekâ şirketlerine federal dava açtı",
+   "summary_tr": "Rhode Island, New Mexico, Kentucky ve New Hampshire başsavcıları, Rhode Island'daki bir federal mahkemede OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek ve Alibaba'yı dava etti. Dava dosyasındaki 16 ihbarcı ve uzmana göre şirketler rekabette geri kalmamak için güvenli olmadığını bildikleri ürünleri geliştiriyor. Başsavcılar para cezası istemiyor; şirketler güvenli geliştirme yaptıklarını kanıtlayana kadar en gelişmiş yeni modellerin eğitim ve geliştirmesinin durdurulmasını talep ediyor. Metnin son bölümü süpürge incelemesine ait olduğundan konuyla ilgili değil ve özete dâhil edilmedi.",
+   "why_tr": "Dava başarılı olursa en gelişmiş modellerin eğitimi ve geliştirilmesi durdurulabileceği için bu modellere bağımlı ürünler ve ekipler etkilenebilir.",
+   "published": "2026-12-16T14:17:33+00:00",
+   "tags": []
+  },
+  {
+   "id": "4c10a7e5",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/16/the-new-york-times-yapay-zeka-modellerinin-egitimi-icin-google-ile-icerik-lisanslama-anlasmasi-imzaladi/",
+   "title_orig": "The New York Times, yapay zeka modellerinin eğitimi için Google ile içerik lisanslama anlaşması imzaladı",
+   "title_tr": "The New York Times, Google ile yapay zekâ içerik lisanslama anlaşması imzaladı",
+   "summary_tr": "The New York Times, haberlerinin Google'ın yapay zekâ ürün ve hizmetlerinde kullanılmasına izin veren, birden fazla yılı kapsayan bir anlaşma yaptı. Google gerçek zamanlı özetler ve kısa alıntılar sunabilecek, ayrıca gazetenin metin içeriklerini temel modellerin eğitiminde kullanabilecek. Finansal detaylar açıklanmadı. Gazete, daha önce Amazon ile anlaşma yaparken OpenAI, Microsoft ve başka şirketlere karşı telif davalarını sürdürüyor.",
+   "why_tr": "Eğitim verisi için lisanslı içerik modelinin yaygınlaştığını gösteriyor; bu da yapay zekâ ürünlerinin veri kaynağı ve telif riskleri açısından önem taşıyor.",
+   "published": "2026-12-16T13:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "db685217",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/apple-macos-tahoe-26-7-4-ve-macos-sequoia-15-8-4-ile-200den-fazla-guvenlik-acigini-kapatti/",
+   "title_orig": "Apple, macOS Tahoe 26.7.4 ve macOS Sequoia 15.8.4 ile 200’den fazla güvenlik açığını kapattı",
+   "title_tr": "Apple, macOS güncellemeleriyle 200'den fazla güvenlik açığını kapattı",
+   "summary_tr": "Apple, 14 Aralık'ta yayımladığı macOS Tahoe 26.7.4 ve macOS Sequoia 15.8.4 ile 200'den fazla güvenlik açığını giderdi. Şirket ayrıca macOS Golden Gate 27.3'ü yayımladı; iOS 27.3 ise 120'den fazla güvenlik sorununu kapatmıştı. Metne göre yapay zekâ kaynaklı rapor yoğunluğu nedeniyle Apple, araştırmacıların bildirimlerine limit ve 30 günlük bekleme süresi getirmişti.",
+   "why_tr": "Kapatılan açık sayısı yüksek olduğundan macOS ve iOS cihazlarını yönetenlerin güncellemeleri hızla uygulaması makul olur.",
+   "published": "2026-12-16T13:16:52+00:00",
+   "tags": []
+  },
+  {
+   "id": "6fdd0600",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DefenseScoop",
+   "via": "",
+   "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+   "title_orig": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
+   "title_tr": "Pentagon'un Autonomous Warfare Command planı: Agincourt sanayi günü ve yeni Hegseth notu",
+   "summary_tr": "Pentagon, drone ve robotik faaliyetlerini dört yıldızlı bir fonksiyonel komutanlık altında birleştirmeyi hedefleyen Autonomous Warfare Command için bir yıllık sürecin ikinci ayında Project Agincourt Industry Day'i düzenledi. Hegseth, FY2027 bütçe talebine dayanan sekiz 'Drone Dominance' ürün hattını ve öngörülen fonlarını açıkladı; bunların arasında 4,9 milyar dolarla karşı-drone sistemleri en büyük kalem. Komutanlığın işleyişine dair ayrıntılar hâlâ sınırlı; panelistler sınırlı fon, bürokrasi, entegrasyon ve merkezileşme-ademimerkeziyet dengesi gibi endişeleri dile getirdi. Kaynak metin sonunda kesiliyor.",
+   "why_tr": "Savunma alanında insansız sistem geliştiren veya bunlara yazılım sağlayan mühendisler için talebin hangi kategorilere kayacağını gösteriyor.",
+   "published": "2026-12-15T23:54:01+00:00",
+   "tags": []
+  },
+  {
+   "id": "114e775f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/trump-turkiye-ile-f-35-konusunda-anlasmaya-vardik/",
+   "title_orig": "Trump: Türkiye ile F-35 Konusunda Anlaşmaya Vardık",
+   "title_tr": "Trump: Türkiye ile F-35 ve S-400 konusunda anlaşmaya varıldı",
+   "summary_tr": "G20 zirvesinde Erdoğan ile görüşen Trump, Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini ve F-35 tedarikinin önünün açıldığını söyledi; kaç uçak alınacağını açıklamadı. S-400'lerin nereye gideceği belirtilmedi; Endonezya'ya gönderileceği iddiasını Endonezya Savunma Bakanlığı sözcüsü yalanladı. Cumhurbaşkanlığı açıklaması diyaloğun olumlu ilerlediğini aktarırken Millî Savunma Bakanlığı daha önce yetkili makamlar dışındaki açıklamalara itibar edilmemesini istemişti.",
+   "why_tr": "Türkiye'nin F-35 programına dönüşü ihtimali savunma sanayii tedarik zincirini ve projeleri etkileyebileceğinden sektörü takip edenler için anlamlı, ancak resmi bir anlaşma henüz doğrulanmış değil.",
+   "published": "2026-12-15T06:41:04+00:00",
+   "tags": []
+  },
+  {
+   "id": "7acf77c7",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/hegseth-says-pentagon-has-ordered-30000-drones-under-1-billion-bet-plans-autonomous-warfare-command/",
+   "title_orig": "Hegseth says Pentagon has ordered 30,000 drones under $1 billion bet, plans Autonomous Warfare Command",
+   "title_tr": "Hegseth: Drone 'gauntlet' ile 30.000 drone siparişi verildi, Autonomous Warfare Command planlanıyor",
+   "summary_tr": "Hegseth, Project Agincourt Industry Day'de ilk drone 'gauntlet' turunun 30.000 drone siparişiyle sonuçlandığını ve yarışmaların süreceğini söyledi. Owen West, ayrı bir Autonomous Warfare Command'in 10 ay içinde kurulmasının hedeflendiğini belirtti. Hegseth, gereksinim yazmak yerine ürünün sahada kanıtlanmasına dayanan hızlı alım modelini ve sekiz ürün hattını vurguladı. Kaynak metnin sonu alakasız haber başlıklarıyla karışmış.",
+   "why_tr": "Satın almanın uzun gereksinim dokümanlarından prototip üzerinden yarışmaya kayması, bu pazara ürün sunan ekipler için süreçlerin nasıl işleyeceğini gösteriyor.",
+   "published": "2026-12-16T21:11:21+00:00",
+   "tags": []
+  },
+  {
+   "id": "c75aa6fb",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/",
+   "title_orig": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture",
+   "title_tr": "NATO, RTX ve MBDA ortak girişiminden 2,7 milyar dolarlık Patriot füzesi siparişi verdi",
+   "summary_tr": "RTX ile MBDA Deutschland'ın ortak girişimi COMLOG, Almanya, Hollanda, İspanya ve İsveç için Patriot GEM-T füzesi üretimine yönelik 2,42 milyar euroluk (2,67 milyar dolar) sözleşme kazandı. Sözleşme NSPA'nın beş yıllık çerçeve anlaşması kapsamında verildi ve füzeler Almanya'nın Schrobenhausen kentindeki yeni tesiste üretilecek. İsveç siparişinin yaklaşık 1,6 milyar SEK olduğu belirtildi; ortak alımın birim maliyeti düşürebileceği ifade edildi.",
+   "why_tr": "Avrupa'da hava savunma füzesi üretim kapasitesinin yerelleşmesi ve ortak alım modelinin yaygınlaşması, bu alandaki sanayi ve tedarik zinciri planlamasını doğrudan ilgilendiriyor.",
+   "published": "2026-12-15T15:59:06+00:00",
+   "tags": []
+  },
+  {
+   "id": "b7eadec5",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+   "title_orig": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
+   "title_tr": "Erdoğan: S-400'ler için Endonezya ve Rusya ile görüşüldü",
+   "summary_tr": "Erdoğan, G20 dönüşü uçakta gazetecilere, S-400'lerin elden çıkarılması konusunda hem Endonezya hem Rusya ile temas kurulduğunu söyledi. Türkiye'nin S-400 alımı 2019'da F-35 programından çıkarılmasına ve ABD yaptırımlarına yol açmıştı; ABD yasaları sistemler elinde olduğu sürece F-35 alımını engelliyor. Erdoğan, Trump'ın F-35 açıklamalarını olumlu bulduğunu söyledi; Endonezya ise alım planı olmadığını belirtmişti.",
+   "why_tr": "S-400 meselesinin çözümü Türkiye-ABD savunma ilişkilerinin ve olası F-35 tedarikinin önündeki temel engel olduğu için gelişmeleri izlemek gerekiyor.",
+   "published": "2026-12-16T15:52:53+00:00",
+   "tags": []
+  },
+  {
+   "id": "9cde8b8a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/diehl-defence-says-raaven-swarm-effector-flew-over-550-km-in-160-km-h-gusts-pilot-production-due-in-2027/",
+   "title_orig": "Diehl Defence says RAAVEN swarm effector flew over 550 km in 160 km/h gusts, pilot production due in 2027",
+   "title_tr": "Diehl Defence RAAVEN sürü efektörü 160 km/s rüzgârda 550 km'den fazla uçtu",
+   "summary_tr": "Diehl Defence'in RAAVEN saldırı efektörü Kasım 2026'daki testlerde 550 km'den fazla uçtu ve 160 km/s'ye varan rüzgârlarda hedefe başarılı yaklaşma yaptı. Şirket, geliştirmeyi tamamlayıp 2027'de pilot üretime geçmeyi planlıyor. Kalkış ağırlığı 100 kg'ın altında olan sistem 50 kg'a kadar faydalı yük taşıyor, birbiriyle koordine olup sürü oluşturacak şekilde tasarlanıyor ve FEANIX füzesinin teknolojisine dayanıyor. Metnin sonunda alakasız kısa haberler yer alıyor.",
+   "why_tr": "Düşük maliyetli, ölçeklenebilir ve ağ üzerinden koordine edilen mühimmat tasarımlarının Avrupa'da hızla olgunlaştığını gösteriyor.",
+   "published": "2026-12-16T14:41:26+00:00",
+   "tags": []
+  },
+  {
+   "id": "6cd473c3",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/",
+   "title_orig": "Pentagon Laser Shoot-Off Ends With $1M Studies for 4 of 7 Teams",
+   "title_tr": "Pentagon lazer yarışması: 7 takımdan 4'üne 1 milyon dolarlık sözleşme",
+   "summary_tr": "Pentagon'un Utah'taki Directed Energy Gauntlet etkinliğinde yedi lazer takımından dördü (Lockheed Martin, Allen Control Systems, Aurelius Systems, KORD Technologies) mühendislik tasarım incelemesi ve yol haritası için 1'er milyon dolarlık sözleşme aldı. Sözleşmeler lazer alımı içermiyor; amaç ilk prototip alımlarına yön vermek. Yazar, bunun daha önce ima edilen doğrudan satın alma sinyalinden küçük bir adım olduğunu savunuyor; sistemlerin olgunluğunun da eşit olmadığı belirtiliyor.",
+   "why_tr": "Yüksek enerjili lazerlerin karşı-drone amacıyla sahaya yaklaştığını ama alım aşamasının henüz başlamadığını göstermesi açısından bilgilendirici.",
+   "published": "2026-12-16T12:18:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "7a3d38f4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/16/a-ukrainian-laser-small-enough-for-a-pickup-truck-has-burned-60-russian-drones-unit-commander-says-now-comes-the-hard-part-getting-more-of-these-lasers-to-the-troops/",
+   "title_orig": "A Ukrainian laser small enough for a pickup truck has burned 60 Russian drones, unit commander says. Now comes the hard part: getting more of these lasers to the troops",
+   "title_tr": "Ukrayna'nın kamyonete sığan Tryzub-3000 lazeri 60 Rus dronunu düşürdü",
+   "summary_tr": "Ukraynalı bir birliğin komutanına göre Celebra Tech'in 3 kW'lık Tryzub-3000 lazeri Eylül'den beri 60 Rus dronunu imha etti; FPV dronlarını 1 km'ye kadar yakabiliyor. Defense Express, bunun günde ortalama yaklaşık bir drona denk geldiğini, hangi tür dronların vurulduğunun belirsiz olduğunu ve menzilin jet motorlu dronlar için yetersiz kalabileceğini belirtiyor. Ayrıca sistemin daha fazla birliğe ulaştırılması da açık bir soru olarak görülüyor.",
+   "why_tr": "Lazerin atış başına maliyetinin düşük olması cazip olsa da menzil ve ölçeklenebilirlik sınırları, bu tür sistemlerin gerçek sahadaki değerini sorgulatıyor.",
+   "published": "2026-12-16T09:54:34+00:00",
+   "tags": []
+  },
+  {
+   "id": "aa6df3d9",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/16/russias-new-drone-can-carry-anti-tank-mine-80-kilometers-and-destroy-whole-buildings-its-maker-claims-ukrainian-air-defense-downs-one-for-first-time/",
+   "title_orig": "Russia’s new drone can carry anti-tank mine 80 kilometers and destroy whole buildings, its maker claims. Ukrainian air defense downs one for first time",
+   "title_tr": "Rusya'nın yeni Upyr-K saldırı dronu ilk kez düşürüldü",
+   "summary_tr": "Ukrayna 3. Ordu Kolordusu hava savunması, 12 kg'lık harp başlığı taşıyan sabit kanatlı Rus Upyr-K saldırı dronunu ilk kez düşürdüğünü açıkladı. Üreticisi Uraldronzavod'a göre drone yaklaşık 80 km menzile sahip ve TM tanksavar mayını taşıyabiliyor. Kolordu ayrıca ilgili ayda 5.067 Rus hava hedefini imha ettiğini bildirdi; bunların 1.796'sı saldırı dronu.",
+   "why_tr": "Daha ağır başlıklı ve daha uzun menzilli ucuz dronların cepheye ulaşması, karşı-drone sistemlerinin karşılaşacağı tehdit profilini değiştiriyor.",
+   "published": "2026-12-16T10:00:45+00:00",
+   "tags": []
+  },
+  {
+   "id": "48b727a2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/16/ndaa-2027-pilot-unmanned-wildland-fire-aircraft-military-bases/",
+   "title_orig": "Pentagon Would Test Firefighting Drones on Bases Under FY27 NDAA",
+   "title_tr": "FY27 NDAA: Üslerde insansız yangın söndürme hava araçları test edilecek",
+   "summary_tr": "Hem Meclis hem Senato versiyonlarında yer alan 369. bölüm, Savunma Bakanlığı'nın askeri üslerde üç yıllık bir insansız yangın söndürme hava aracı pilot programı yürütmesini öngörüyor. Araçlar; yük bırakma doğruluğu, gece operasyonu, BVLOS uçuş ve sürü kabiliyeti gibi altı ölçüte göre değerlendirilecek. Yasa henüz kabul edilmedi; metin belirli bir uçak, şirket veya bütçe belirtmiyor. Yazar, takvimin uzun olduğunu ve sivil faydanın zayıf bir ifadeye bağlandığını savunuyor. Kaynak metin sonunda kesiliyor.",
+   "why_tr": "Otonom uçuş ve BVLOS gibi alanlarda çalışan mühendisler için çift kullanımlı otonom hava araçlarına yönelik olası bir test ve gereksinim alanına işaret ediyor.",
+   "published": "2026-12-16T13:29:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "27694dbd",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/ulasimin-gelecegi-bu-sehirde-sekilleniyor-otonom-araclar-tirlar-teslimatlar",
+   "title_orig": "Ulaşımın Geleceği Bu Şehirde Şekilleniyor: Otonom Araçlar, Tırlar, Teslimatlar",
+   "title_tr": "Austin'de robotaksi yarışı: Waymo, Tesla ve Zoox farklı stratejilerle yarışıyor",
+   "summary_tr": "Austin'de Waymo izin ve haritaya dayalı temkinli bir büyüme izlerken Tesla ölçeği öne çıkarıyor, Zoox ise direksiyonsuz aracıyla yalnızca çalışanlarına ücretsiz sürüş sunuyor. Waymo'nun Teksas'taki otoyol hizmeti Kaliforniya'dan gelen bir karar üzerine durduruldu; şirketlerin güvenlik verileri ise NHTSA raporları ve kendi beyanları arasında farklı çerçevelerle sunuluyor. Metin, kaynak ön izlemesi olduğu için otonom tır ve teslimat bölümüne gelmeden kesiliyor (kaynak metin yetersiz).",
+   "why_tr": "Otonom sürüş sistemleriyle çalışan veya bunları değerlendiren mühendisler için güvenlik verisinin nasıl çerçevelendiği ve düzenleyici kararların yayılımı önemli bir bağlam sunuyor.",
+   "published": "2026-12-16T09:19:43+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "74f8784d",
+  "80ebf895",
+  "6fdd0600"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 145,
+   "teknoloji": 23,
+   "jeopolitik": 2,
+   "liderlik": 7,
+   "savunma": 148
+  },
+  "selected": 17,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 14,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defense Tech Daily": {
+    "candidates": 7,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "DroneLife": {
+    "candidates": 9,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "European Security & Defence": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 1,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Morning Dew": {
+    "candidates": 79,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval News": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The GitHub Blog": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The War Zone": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "UAS Vision": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "UAS Weekly": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 5,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.33
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   }
+  }
+ }
+}
