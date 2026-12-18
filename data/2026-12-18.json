@@ -1,0 +1,696 @@
+{
+ "date": "2026-12-18",
+ "issue_no": 31,
+ "generated_at": "2026-12-18T04:56:20.126776+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "76d68515",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 4,
+   "source": "Medium: Trendyol Tech",
+   "via": "",
+   "url": "https://medium.com/trendyol-tech/from-slack-bots-to-agent-products-scaling-ai-agents-in-production-e62ca0ebe4cb?source=rss----c659d22bee68---4",
+   "title_orig": "From Slack Bots to Agent Products: Scaling AI Agents in Production",
+   "title_tr": "Slack Botlarından Ajan Ürünlerine: Trendyol'da AI Ajanlarını Üretimde Ölçeklemek",
+   "summary_tr": "Trendyol Mobile, Slack'te çalışan CLAI ajanını mart ayında devreye aldı. Dokuz ayda 17 takımdan 329 kişi 52.000'den fazla görev çalıştırdı; başarı oranı yaklaşık %99'a, görev başına maliyet 1,15 dolardan 0,25 dolara indi. Ekip modeli eğitmek yerine üretim telemetrisini ve kullanıcı geri bildirimini ödül sinyali gibi kullandı. Ajanların ihtiyaç duyduğu veriyi model başlamadan önce deterministik bir adımla getiren \"data/action sandwich\" yaklaşımını benimsedi.",
+   "why_tr": "Ajanları üretimde güvenilir ve ucuz çalıştırmak isteyen ekipler için somut sayılara dayanan bir mimari ve geri bildirim döngüsü örneği sunuyor.",
+   "published": "2026-12-17T06:30:38+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "6c5442e6",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "github.com",
+   "via": "Morning Dew",
+   "url": "https://github.com/UkrGuru/WJb.v2.Demo/tree/main/src/Articles/02.Benchmarks.Comparison",
+   "title_orig": "Hangfire & Quartz.NET vs. Native AOT: Benchmarking Background Job Engines in .NET 11",
+   "title_tr": "Hangfire ve Quartz.NET'e Karşı Native AOT: .NET 11'de Arka Plan İş Motoru Kıyaslaması",
+   "summary_tr": "Kıyaslama, Hangfire ve Quartz.NET'i, WJb v2 motoruyla ve ham bir Channel<T> alt sınırıyla karşılaştırıyor; her motor 10.000 işi tek tek çalıştırıyor. WJb v2'de Native AOT açıldığında soğuk başlangıç süresi 61,72 ms'den 13,04 ms'ye, tepe bellek 23,68 MB'tan 9,84 MB'a düşüyor. Metinde Hangfire ve Quartz.NET'in sonuç rakamları yok, bu yüzden kaynak metin yetersiz.",
+   "why_tr": "Kubernetes ve serverless ortamlarında başlangıç süresi ile bellek maliyetinin arka plan işi kütüphanesi seçimini etkilediğini gösteriyor; ancak yazar WJb'nin kendi motoru olduğundan sonuçlar bağımsız doğrulanmalı.",
+   "published": "2026-12-17T11:37:35+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "7946bb4b",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "opensilver.net",
+   "via": "Morning Dew",
+   "url": "https://opensilver.net/announcements/3-4/",
+   "title_orig": "Introducing OpenSilver 3.4: Web-Native WPF, With 150+ New Features",
+   "title_tr": "OpenSilver 3.4 Yayında: Web-Native WPF ve 150'den Fazla Yeni Özellik",
+   "summary_tr": "MIT lisanslı OpenSilver 3.4, 104'ü daha önce desteklenmeyen WPF API'si olmak üzere 151 yeni özellik ve iyileştirme getiriyor. Sürümde WPF proje şablonu, WPF teması, tam trigger sistemi, pencere desteği ve WPF reposundan taşınan 56 kaynak dosya var. Arayüz canvas yerine gerçek HTML'e dönüştürülüyor; 14.300 satırlık TreeGrid denetimi için yalnızca 75 satırın değiştirilmesi gerektiği belirtiliyor.",
+   "why_tr": "Eldeki WPF uygulamasını baştan yazmadan web'e taşımayı düşünen ekipler için bir seçenek, ancak uyumluluk iddiaları kendi uygulamanızla denenmeli.",
+   "published": "2026-12-16T11:40:09+00:00",
+   "tags": [
+    "Windows Development",
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "13804f54",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "nextjs.org",
+   "via": "Morning Dew",
+   "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+   "title_orig": "Deprecating webpack support as Next.js moves to Turbopack",
+   "title_tr": "Next.js Turbopack'e Geçiyor: webpack Desteği Kaldırılacak",
+   "summary_tr": "Next.js 16 üretim derlemelerinin %90,4'ü ve geliştirme oturumlarının %91,0'ı Turbopack ile çalışıyor. Next.js 17 erken 2027'de Turbopack'i tek bundler yapacak ve webpack desteğini kaldıracak. Next.js 16 LTS, 17'nin çıkışından sonra en az 18 ay, yani 2028 sonuna kadar kritik hata ve güvenlik güncellemesi alacak; ayrıca bir geçiş rehberi yayımlandı.",
+   "why_tr": "webpack kullanan Next.js projelerinin geçiş takvimini planlamak için net bir zaman çizelgesi ve destek süresi veriyor.",
+   "published": "2026-12-17T11:37:35+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "43c0f01b",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The GitHub Blog",
+   "via": "",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "title_orig": "How to use evals to make GitHub Copilot more effective",
+   "title_tr": "GitHub Copilot'u Daha Etkili Kılmak İçin Eval Kullanımı",
+   "summary_tr": "Rehber, tekrarlayan bir işi seçip iyi sonucun ölçütlerini belirlemeyi ve bunu GitHub Copilot Evals ile bir eval'e dönüştürmeyi anlatıyor. Sonra boş bir skill oluşturuluyor, eval çalıştırılıyor, başarısızlıklar düzeltiliyor ve skill farklı modellerde karşılaştırılıyor. Başarısızlığın skill'den mi yoksa eval'in kendisinden mi kaynaklandığını ayırt etmek ve tek bir başarılı çalıştırmaya güvenmemek de vurgulanıyor. Metin sondan kesik olduğu için model karşılaştırma bölümü eksik.",
+   "why_tr": "Copilot skill'lerini sezgiyle değil ölçülebilir kriterlerle iyileştirmek isteyen mühendisler için pratik bir iş akışı sunuyor.",
+   "published": "2026-12-16T17:31:44+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "91706a67",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The GitHub Blog",
+   "via": "",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "title_orig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "title_tr": "GitHub Copilot Fusion Model Seçimini Nasıl Yapıyor? Copilot Day'den Sorular",
+   "summary_tr": "Copilot Fusion, her istekte görevin ihtiyacını, seçilen efor seviyesini ve modellerin anlık durumunu değerlendirip planınızın ve kuruluşunuzun izin verdiği modeller arasından seçim yapıyor. Fusion için ek ücret yok; çağrılan her modelin standart ücreti ödeniyor, High ve Max seviyeleri birden fazla model çağırabildiği için daha fazla AI kredisi tüketebilir. Yazıda ayrıca Adaptive review effort'un genel kullanıma açıldığı, otomasyonlar, GitHub App kimlik doğrulaması ve Tailscale bağlantısı gibi konular da yanıtlanıyor.",
+   "why_tr": "Copilot maliyetini ve model yönlendirmesini yönetenler için efor seviyelerinin kredi tüketimine etkisini ve yönetici kontrollerini açıklıyor.",
+   "published": "2026-12-17T23:34:10+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "2e59ca7f",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "c-sharpcorner.com",
+   "via": "Morning Dew",
+   "url": "https://www.c-sharpcorner.com/article/fixing-bulk-excel-import-privilege-escalation-in-asp-net-core-nopcommerce-anatomy-of-cve-2026-154389",
+   "title_orig": "Authorize the rows, not just the upload: CVE-2026-154389 in nopCommerce",
+   "title_tr": "Sadece Yüklemeyi Değil Satırları da Yetkilendirin: nopCommerce'te CVE-2026-154389",
+   "summary_tr": "nopCommerce 4.70.0–5.00.2 sürümlerinde müşteri içe aktarma servisi, çağıranın yönetici olup olmadığını satır bazında denetlemiyor. Bu yüzden içe aktarma iznine sahip bir personel, hazırladığı xlsx ile yönetici hesaplarını değiştirebiliyor veya kendine Administrators rolü atayabiliyor. Sorun CWE-863 olarak sınıflandırılıyor ve yukarı akışta iki commit ile düzeltildi. Yazı ayrıca ASP.NET Core toplu içe aktarma servisleri için satır bazlı yetki kontrolü ve negatif birim testi öneriyor.",
+   "why_tr": "Controller düzeyindeki yetki kontrolünün toplu içe aktarma gibi ikincil akışlarda yetmediğini gösteriyor; etkilenen sürümü kullananların yama uygulaması gerekiyor.",
+   "published": "2026-12-17T11:37:35+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "e03842c3",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "s-iguchi09.github.io",
+   "via": "Morning Dew",
+   "url": "https://s-iguchi09.github.io/articles/wpf-datagridcolumn-binding-not-working-bindingproxy/",
+   "title_orig": "WPF DataGridColumn Header and Visibility Bindings Not Working: Cause and the BindingProxy Fix",
+   "title_tr": "WPF DataGridColumn Header ve Visibility Binding'leri Çalışmıyor: Neden ve BindingProxy Çözümü",
+   "summary_tr": "DataGridColumn bir FrameworkElement olmadığı ve element ağacında yer almadığı için DataContext devralmıyor; bu yüzden Header, Visibility ve IsReadOnly üzerindeki sıradan Binding, ElementName ve RelativeSource çalışmıyor. Ölçümlere göre Freezable'dan türetilen BindingProxy, x:Reference ve code-behind yaklaşımları değerleri taşıyabiliyor; yazar ilk tercih olarak BindingProxy'yi öneriyor. Ölçümler .NET 10'da yapılmış, .NET Framework 4.8'de ölçülmemiş.",
+   "why_tr": "WPF DataGrid'de sütun başlığı veya görünürlüğünü view model'e bağlarken sessizce başarısız olan binding'lerin nedenini ve güvenilir çözümünü gösteriyor.",
+   "published": "2026-12-17T11:37:35+00:00",
+   "tags": [
+    "Windows Development",
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "f8d09b3a",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "meziantou.net",
+   "via": "Morning Dew",
+   "url": "https://www.meziantou.net/exploring-meziantou-framework-running-javascript-in-dotnet.htm",
+   "title_orig": "Running JavaScript in .NET",
+   "title_tr": ".NET İçinde JavaScript Çalıştırmak: Meziantou.Framework.JavaScriptEngine",
+   "summary_tr": "MIT lisanslı paket, tamamen C# ile yazılmış bir ECMAScript motoruyla .NET uygulaması içinde JavaScript ve ES modülleri çalıştırıyor. Yerel bağımlılığı yok, trimming ve Native AOT ile uyumlu; betik yalnızca verdiğiniz fonksiyon ve nesnelere erişebiliyor, zaman, bellek ve ifade sınırları konabiliyor. Sık çalışan betikler için JsPreparedScript ile bir kez ayrıştırma ve sık çağrılan fonksiyonların IL'e derlenmesi anlatılıyor. Metin kesik olduğu için yazının devamı yok.",
+   "why_tr": "Kullanıcıların betikle özelleştirebildiği ya da güvenilmeyen kodun sınırlı çalıştırılması gereken .NET uygulamaları için yerel bağımlılıksız bir seçenek.",
+   "published": "2026-12-17T11:37:35+00:00",
+   "tags": [
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "067000c5",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "devblogs.microsoft.com",
+   "via": "Morning Dew",
+   "url": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/",
+   "title_orig": "Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs",
+   "title_tr": "Aspire 17'de Microsoft Entra ID: Secret Yok, Sabit Redirect URI Yok",
+   "summary_tr": "Aspire 17'deki önizleme aşamasındaki Entra ID hosting entegrasyonu, uygulama kaydını AppHost içinde tanımlamanıza izin veriyor. Aspire kaydı oluşturuyor, redirect URI'leri uç noktalardan kaydediyor ve ayarları ortam değişkenleri olarak uygulamaya geçiriyor. Entegrasyon kimlik doğrulama middleware'i eklemiyor; bu iş Microsoft.Identity.Web gibi kütüphanelerde kalıyor. Metin sondan kesik olduğu için secret'sız kimlik bilgisi ve Azure dağıtımı bölümleri eksik.",
+   "why_tr": "Entra ID kurulumundaki elle yapılan portal adımlarını ve ortama göre değişen URL sorununu azaltmak isteyen Aspire kullanıcıları için ilgili.",
+   "published": "2026-12-16T11:40:09+00:00",
+   "tags": [
+    ".NET and Visual Studio",
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "9d110a9f",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/koala73/worldmonitor",
+   "title_orig": "koala73/worldmonitor",
+   "title_tr": "koala73/worldmonitor: Gerçek Zamanlı Küresel İstihbarat Panosu",
+   "summary_tr": "World Monitor, haber ve OSINT akışlarını, çatışma, denizcilik, havacılık, piyasa, siber ve iklim katmanlarını tek haritada toplayan açık kaynaklı (AGPL-3.0) bir pano. Docker ile kendi altyapınızda kurulabiliyor; MCP sunucusu, REST API, CLI ve Python, Ruby, Go SDK'ları da sunuyor. Çekirdek pano ücretsiz, AI analist ve API anahtarı gibi özellikler ücretli planlarda.",
+   "why_tr": "Kendi altyapısında barındırılabilen, MCP ve API ile ajanlara açılan bir veri toplama panosu örneği olarak incelenebilir.",
+   "published": null,
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "d68c2a09",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/algoritmalarin-sosyal-zemini-yapay-zekada-cin-neden-iyimser-abd-neden-kaygili",
+   "title_orig": "Algoritmaların Sosyal Zemini: Yapay Zekada Çin Neden İyimser, ABD Neden Kaygılı?",
+   "title_tr": "Yapay Zekada Çin İyimser, ABD Kaygılı: Farkın Toplumsal Zemini",
+   "summary_tr": "Yazı, Gallup ve Microsoft araştırmasına göre Çinlilerin %93'ünün yapay zekanın ülkelerine fayda sağlayacağını düşündüğünü, Amerikalılarda bu oranın %36 olduğunu aktarıyor. Farkın nedenleri olarak kullanım sıklığı, kalkınma ve gelir artışı beklentisi ile kurumlara güven hipotezleri inceleniyor. Metne göre bulgular nedensellikten çok bir ilişkiye işaret ediyor. Çinli katılımcıların daha kentli, eğitimli ve varlıklı olması gibi sınırlılıklar nedeniyle hiçbir hipotez farkı tek başına açıklamıyor.",
+   "why_tr": "Yapay zeka ürünlerinin benimsenmesinin yalnızca teknik altyapıya değil toplumsal beklenti ve güvene de bağlı olduğunu hatırlatıyor.",
+   "published": "2026-12-17T12:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "b69a6492",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/",
+   "title_orig": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
+   "title_tr": "Google, 1 milyar dolarlık FTC uzlaşmasının ardından okullara yapay zekasız Arama seçeneği sunacak",
+   "summary_tr": "Google, FTC ile çocukların çevrim içi gizliliği iddiaları kapsamında 1 milyar dolar ödemeyi kabul etti. Bu tutar COPPA ihlallerinde bugüne kadarki en yüksek ceza olarak belirtiliyor. Önümüzdeki aylarda okul yöneticileri, AI Overviews, AI Mode ve Google Lens içermeyen bir Arama sürümünü seçebilecek. Ebeveynler de Family Link üzerinden aynı ayarı yapabilecek, Gemini ise okullarda varsayılan olarak kapalı kalacak.",
+   "why_tr": "Yapay zeka özelliklerini kapatma seçeneğinin ürün tasarımına baştan eklenmemesinin düzenleyici ve mali sonuçlarını gösteriyor.",
+   "published": "2026-12-17T10:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "f96f7736",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/tiktoka-bagimlilik-yaratan-tasarimi-nedeniyle-19-milyar-euro-ceza/",
+   "title_orig": "TikTok’a “bağımlılık yaratan” tasarımı nedeniyle 1,9 milyar euro ceza",
+   "title_tr": "TikTok'a \"bağımlılık yaratan\" tasarım nedeniyle 1,9 milyar euro ceza",
+   "summary_tr": "Avrupa Birliği, Dijital Hizmetler Yasası kapsamında TikTok'a 1,9 milyar euro para cezası verdi. Bu tutar yasa kapsamında bugüne kadarki en yüksek ceza olarak belirtiliyor. Komisyon, sonsuz kaydırma, otomatik oynatma, kısa videolar ve kişiselleştirilmiş akışların aşırı kullanımı körüklediğini tespit etti. TikTok'un eylem planını mayıs 2027 sonuna kadar sunması gerekiyor. Şirket ise cezayı AB mahkemelerine taşıyacağını açıkladı.",
+   "why_tr": "Sonsuz kaydırma ve otomatik oynatma gibi yaygın tasarım kalıplarının AB'de yaptırım konusu olabildiğini gösteriyor.",
+   "published": "2026-12-17T13:17:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "c4528d9a",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Hardware Plus",
+   "via": "",
+   "url": "https://hwp.com.tr/gpt-6-3-astra-telefon-sifresini-tahmin-etti-335778",
+   "title_orig": "GPT-6.3 Astra, Telefon Şifresini Ekranı Görmeden Tahmin Etti!",
+   "title_tr": "GPT-6.3 Astra, Ekran Gizliyken Telefon PIN'ini Tahmin Etti: Deneyin Sınırları",
+   "summary_tr": "Intelligence tarafından yapılan testte GPT-6.3 Astra, ekranın gizlendiği beş videonun dördünde doğru PIN'i ilk 10 tahmini arasına koydu. Gemini 4 Neon beş denemenin birinde başarılı oldu, Claude Opus 5.5 ise görevi reddetti. Videolarda ses açıktı ve sesin rolü test edilmediği için sonucun yalnızca parmak hareketlerinden gelip gelmediği belli değil. Deney yalnızca beş video içeriyor ve modellere kod çalıştırma gibi araçlar da verildi. Bu nedenle sonuç kesin bir tehdit olarak değerlendirilemiyor.",
+   "why_tr": "Sınırlı bir deney olsa da kamera ve mikrofon verisinden hassas bilgi çıkarılabileceği ihtimalini güvenlik varsayımlarında hesaba katmayı hatırlatıyor.",
+   "published": "2026-12-17T16:00:48+00:00",
+   "tags": []
+  },
+  {
+   "id": "ce7897cf",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/",
+   "title_orig": "Israel’s Elbit Systems wins largest deal in its history with $4.9 billion missile contracts from Germany",
+   "title_tr": "Elbit Systems, Almanya'dan 4,9 milyar dolarlık rekor füze sözleşmesi aldı",
+   "summary_tr": "Elbit Systems, Almanya'ya hassas vuruşlu yer-yer füzeleri tedarik etmek ve Almanya'da füze üretimini başlatmak için yaklaşık 4,915 milyar dolarlık sözleşmeler imzaladı. Paketin yaklaşık 955 milyon dolarlık kısmı iki savunma bakanlığı arasındaki hükümetten hükümete anlaşma. Yaklaşık 3,96 milyar dolarlık kısmı ise Diehl Defence çerçeve anlaşmasının ilk siparişi. Füzeler EuroPULS fırlatıcısından atılacak ve üretim bilgisi ortak girişim yoluyla Almanya'ya aktarılacak.",
+   "why_tr": "Savunma sanayisinde teknoloji ve üretim bilgisinin yerelleştirilmesine yönelik büyük ölçekli bir örnek sunuyor.",
+   "published": "2026-12-17T23:53:35+00:00",
+   "tags": []
+  },
+  {
+   "id": "8c6f6287",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+   "title_orig": "Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army",
+   "title_tr": "Saronic'in Marauder'ı ABD Ordusu için otonom lojistik görevine başladı",
+   "summary_tr": "Saronic'in MUSV sınıfı otonom gemisi Marauder, ABD Ordusu Batı Yarımküre Komutanlığı için 90 günlük operasyonel göreve başladı. Gemi Charleston Limanı'ndan Karayipler ve Orta Amerika limanlarına kargo taşıyacak. Ordu zamanında teslimat, ton başına maliyet, bakım saatleri ve insan müdahalesi sıklığını ölçecek. Marauder 150 metrik tona kadar yük ve tam yükte 4.100 deniz mili menzil sunuyor.",
+   "why_tr": "Otonom sistemlerin gerçek koşullarda sürdürülebilir lojistikte nasıl ölçüleceğini gösteren somut bir saha denemesi.",
+   "published": "2026-12-16T14:19:01+00:00",
+   "tags": []
+  },
+  {
+   "id": "d50dd9b5",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/17/nato-task-force-x-arctic-drone-network-norway/",
+   "title_orig": "NATO Trial Lead Says Arctic Cold Cuts Drone Battery Life to a Third",
+   "title_tr": "NATO Arctic denemelerinde soğuk drone pil ömrünü üçte birine düşürüyor",
+   "summary_tr": "NATO'nun Task Force X-Arctic birimi, Kuzey Norveç fiyortlarında insansız tekneler, hava gemisi, sabit kanatlı ve çok rotorlu drone'lar ile bir kara robotunu tek gözetim ağı olarak denedi. Amaç, farklı ülkelerin şirketlerinden gelen ve birbirinden bağımsız geliştirilen sistemleri ortak bir resimde birleştirmek. Birim lideri, normalde bir saat dayanan pilin orada 20 dakika veya daha azına düştüğünü söyledi. Tam ölçekli gösterim 2027 yazı için planlanıyor.",
+   "why_tr": "Soğuk iklim, sistem birlikte çalışabilirliği ve pil ömrü gibi saha kısıtlarının drone sistemlerini nasıl sınırladığını somut rakamla gösteriyor.",
+   "published": "2026-12-17T22:03:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "2440e7d2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "UAS Vision",
+   "via": "",
+   "url": "https://www.uasvision.com/2026/12/16/us-air-force-collaborative-combat-aircraft-test-multi-domain-airpower-yfq-44/",
+   "title_orig": "US Air Force Collaborative Combat Aircraft Test Multi-Domain Airpower",
+   "title_tr": "ABD Hava Kuvvetleri CCA'ları Emerald Flag'de çok alanlı hava gücü testinden geçirdi",
+   "summary_tr": "Emerald Flag etkinliğinde bir F-15EX ekibi, YFQ-44 Fury'yi yönlendirerek canlı bir hedefe AIM-120 AMRAAM ateşlettirdi; bunun bir ilk olduğu belirtiliyor. Testte Shield AI ve Collins Aerospace'in görev otonomisi yazılımları kullanıldı. Hedefin türü, imha edilip edilmediği ve füzenin hedefe nasıl yönlendirildiği açıklanmadı. Hava Kuvvetleri 2032'ye kadar 500 savaşa hazır sistem hedefliyor.",
+   "why_tr": "Yarı otonom insansız uçakların insanlı avcılarla birlikte çalışma ve canlı ateşleme yeteneğinde ilerleme olduğunu gösteriyor, ancak test ayrıntıları eksik.",
+   "published": "2026-12-16T06:55:05+00:00",
+   "tags": []
+  },
+  {
+   "id": "f15a372c",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
+   "title_orig": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
+   "title_tr": "Karadeniz'de düşen drone'lar deniz mayınlarını geçerek en yaygın patlamamış mühimmat tehdidi oldu",
+   "summary_tr": "Ambrey raporuna göre bu yıl kayıtlı olayların %73'ü düşmüş ya da sürüklenen hava ve deniz drone'larından oluşuyor; 2022'de bu oran %6'ydı. Mayın olayları 2023'te 71 iken Ekim 2026'ya kadar 11'e geriledi. Tehdit Romanya, Bulgaristan ve Türkiye kıyılarına doğru kaydı. Elektronik harp ve önleyici İHA gibi savunma önlemleri de drone'ların sağlam ya da silahlı biçimde düşmesine yol açıyor.",
+   "why_tr": "Kontrol bağlantısını kaybeden insansız sistemlerin ikincil riskleri, bu sistemleri tasarlayan ve işleten mühendisler için göz ardı edilmemesi gereken bir konu.",
+   "published": "2026-12-17T20:54:55+00:00",
+   "tags": []
+  },
+  {
+   "id": "599201ab",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/17/faa-waivers-four-utilities-four-drones-one-pilot-bvlos/",
+   "title_orig": "FAA Lets Four Utilities Fly Four Drones Per Pilot Without Part 108",
+   "title_tr": "FAA dört şirkete Part 108 olmadan pilot başına dört drone izni verdi",
+   "summary_tr": "FAA, Dominion Energy, PG&E, Southern California Edison ve AVANGRID'e Part 107 muafiyetleri vererek bir pilotun görüş hattı ötesinde aynı anda dört drone uçurmasına izin verdi. Muafiyetler 2030 sonuna kadar geçerli ve neredeyse birebir aynı. Şartlar arasında her uçak için uçuş sonlandırma sistemi, coğrafi sınır, ADS-B In alıcısı ve standart Remote ID var. Onaylı drone ve yazılım bilgileri başvurularda kaldığı için kamuya açık değil.",
+   "why_tr": "Part 108 beklenirken çoklu drone operasyonlarında FAA'nın hangi teknik koşulları aradığını gösteren nadir bir kamuya açık örnek.",
+   "published": "2026-12-17T12:32:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "6b65bdde",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/17/bigger-than-frances-germanys-or-britains-nordic-countries-build-250-jet-air-force-to-protect-their-skies-from-russias-threat/",
+   "title_orig": "Bigger than France’s, Germany’s, or Britain’s: Nordic countries build 250-jet air force to protect their skies from Russia’s threat",
+   "title_tr": "İskandinav ülkeleri Rusya'ya karşı yaklaşık 250 uçaklık ortak hava kuvveti kuruyor",
+   "summary_tr": "Reuters'a dayanan habere göre İsveç, Danimarka, Norveç ve Finlandiya, yaklaşık 250 savaş uçağından oluşan Nordic Air Power adlı ortak bir hava gücü kuruyor. Amaç, personelin, istihbaratın, radar görüntüsünün, hava üslerinin ve hava sahasının hukuki ve lojistik engeller olmadan paylaşılması. Yapı F-35'leri ve Gripen'leri birleştirecek. Tam ölçekli bir Rus işgalini tek başına durduramayacak ve bu durumda ABD'ye bağımlı kalacak.",
+   "why_tr": "Birden fazla ülkenin hava kuvvetleri arasında veri ve operasyon entegrasyonunun ne kadar kapsamlı bir yasal ve teknik iş olduğunu gösteriyor.",
+   "published": "2026-12-17T12:08:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "9ec9705f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/u-s-air-force-says-sentinel-nuclear-missile-could-cost-up-to-185-billion-as-development-resumes/",
+   "title_orig": "U.S. Air Force says Sentinel nuclear missile could cost up to $185 billion as development resumes",
+   "title_tr": "Sentinel nükleer füze programı yeniden geliştirme aşamasında, maliyet 185 milyar dolara çıkabilir",
+   "summary_tr": "ABD Hava Kuvvetleri, LGM-35A Sentinel ICBM'in yaklaşık iki yıllık yeniden yapılandırmanın ardından Mühendislik ve Üretim Geliştirme aşamasına dönmesini onayladı. Yeni maliyet tahmini 155–185 milyar dolar; hedef 155 milyar, bütçe ise 185 milyar dolar üzerinden ayrıldı. Belirsizliğin çoğu komuta-fırlatma kısmından kaynaklandı ve mevcut altyapıyı yeniden kullanma varsayımları tutmadı. Bu nedenle yeni standart silolar ve modüler inşaat kullanılacak; ilk rampa fırlatışı 2027 yazına planlı.",
+   "why_tr": "Büyük bir programda erken varsayımların çökmesinin ve maliyet için hedef ile bütçe değerini ayırmanın nasıl yönetildiğini gösteren bir vaka.",
+   "published": "2026-12-17T20:37:07+00:00",
+   "tags": []
+  },
+  {
+   "id": "6ac3dda4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Breaking Defense",
+   "via": "",
+   "url": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
+   "title_orig": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
+   "title_tr": "Avrupa, hipersonik önleyici programı için MBDA öncülüğündeki konsorsiyumu seçti",
+   "summary_tr": "Avrupa Komisyonu, MBDA liderliğindeki HYDIS2dp konsorsiyumunu seçti ve AQUILA önleyicisi için Avrupa Savunma Fonu'ndan 100 milyon euro hibe ayırdı. Konsorsiyum 17 ülkeden 50 üyeden oluşuyor. Program 2030'a kadar sistem düzeyinde gösterim uçuşunu, 2030'ların ortasında konuşlandırmayı hedefliyor. Rakip HYDEF girişimi, İspanya'nın Spanish Missile Systems liderliğinde yarıştı.",
+   "why_tr": "Avrupa'nın hipersonik tehditlere karşı ortak ve bağımsız savunma geliştirme çabasının hangi ekiple ilerleyeceğini netleştiriyor.",
+   "published": "2026-12-17T20:08:31+00:00",
+   "tags": []
+  },
+  {
+   "id": "bf5aa706",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "The War Zone",
+   "via": "",
+   "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
+   "title_orig": "Oil Tankers Face New Threat In Northern Persian Gulf",
+   "title_tr": "Kuzey Basra Körfezi'nde petrol tankerleri yeni saldırı tehdidi altında",
+   "summary_tr": "İran'ın, Hürmüz Boğazı'ndan çok uzakta kuzey Basra Körfezi'nde M/T Mulberry tankerini vurduğu bildirildi; Irak'ın Basra petrol limanında yükleme yapan tankerler de drone'larla vuruldu. Irak saldırganı belirtmedi ve ABD yetkilisi bu gemiler için atıf yapmadı. Saldırılar, Washington ile Tahran arasındaki tıkanmış barış görüşmeleri ve ABD'nin İran limanlarına uyguladığı ablukanın sürdüğü bir dönemde yaşandı. Irak güvenlik güçleri ayrıca Muthanna'da altı İran yapımı Hadid-110 drone'u ele geçirdi.",
+   "why_tr": "Bölgedeki deniz taşımacılığı ve enerji tedarik zincirlerine bağımlı sistemler için risk seviyesinin coğrafi olarak genişlediğini gösteriyor.",
+   "published": "2026-12-16T20:11:44+00:00",
+   "tags": []
+  },
+  {
+   "id": "3dc11fba",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Küme Vakfı",
+   "via": "",
+   "url": "https://kumevakfi.org/gri-bolge-61",
+   "title_orig": "Gri Bölge #61",
+   "title_tr": "Gri Bölge #61: İsrail'de Eisenkot hükümeti güvenoyu aldı, Milwaukee cami saldırısı",
+   "summary_tr": "Gadi Eisenkot'un Yashar Partisi'nin yanı sıra Yesh Atid, Yisrael Beiteinu ve Demokratlar'dan oluşan dörtlü koalisyonu Knesset'ten güvenoyu aldı ve Netanyahu dönemi sona erdi. Eisenkot başbakanlığın yanında içişleri bakanlığını da üstlenirken Lapid dışişleri, Lieberman ise savunma bakanı oldu. Yazı, Arap partilerinin kabine dışında kalmasını ve Gazze politikasında köklü bir değişiklik beklenmemesini eleştirel bir dille ele alıyor. Metnin ikinci bölümü, 11 Aralık'ta Milwaukee'deki İslami Davet Merkezi'ne yönelik silahlı saldırıyı ve saldırganın beyaz üstünlükçü, neonazi çevrelerle bağını anlatıyor. Bu bölüm Christchurch'e yapılan bir karşılaştırmanın ortasında kesiliyor, bu yüzden kaynak metin yetersiz.",
+   "why_tr": "Bölgesel siyaset ve aşırı sağ şiddetin dijital radikalleşmeyle ilişkisi hakkında bir bülten yorumu sunuyor. Ancak yazar görüşü içeriyor ve metin yarım kaldığı için tam bir kaynak sayılmaz.",
+   "published": "2026-12-16T12:00:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "76d68515",
+  "6c5442e6",
+  "7946bb4b"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 53,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 143,
+   "teknoloji": 24,
+   "jeopolitik": 2,
+   "liderlik": 5,
+   "savunma": 151
+  },
+  "selected": 26,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 15,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.33
+   },
+   "Defense News": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense Tech Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "European Security & Defence": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 2,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Inc. Türkiye": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Küme Vakfı": {
+    "candidates": 2,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Martin Fowler": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 9,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 4,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Morning Dew": {
+    "candidates": 79,
+    "scored": 11,
+    "skipped_text": 0,
+    "published": 7,
+    "avg_score": 3.27
+   },
+   "Naval News": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 9,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "SemiAnalysis": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Economist: Science and technology": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The GitHub Blog": {
+    "candidates": 2,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The War Zone": {
+    "candidates": 9,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "UAS Vision": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "UAS Weekly": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Webrazzi": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
