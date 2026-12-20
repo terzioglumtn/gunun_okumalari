@@ -424,7 +424,7 @@ def test_repo_box_is_separate_and_top_stays_full(tmp_path):
                                                     "top_ids": ["abcdef00", "abcdef01", "abcdef02"], "items": items, "stats": {}}), encoding="utf-8")
     out = tmp_path / "site"; render_all(cfg, d, out)
     html = (out / "index.html").read_text(encoding="utf-8")
-    assert "Bugünün Deposu" in html and html.count("Başlık 0") == 1
+    assert "Bugünün Depoları" in html and html.count("Başlık 0") == 1
     assert html.split('id="once-bunlar"')[1].split("</section>")[0].count("<article") == 3
     assert '<span class="count">5<small>/10</small></span>' in html
 
@@ -590,6 +590,8 @@ def test_render_shows_both_repo_boxes(tmp_path):
                                                     "items": items, "stats": {}}), encoding="utf-8")
     out = tmp_path / "site"; render_all(cfg, d, out)
     html = (out / "index.html").read_text(encoding="utf-8")
-    assert 'id="bugunun-deposu"' in html and 'id="depo-csharp"' in html and "C# Deposu" in html
+    assert html.count("Bugünün Depoları") == 1 and 'href="#bugunun-depolari"' in html
+    assert "Haftalık Trend (Hepsi)" in html and "Haftalık Trend (C#)" in html
+    assert 'id="bugunun-deposu"' in html and 'id="depo-csharp"' in html
     assert html.count("Başlık 1") == 1   # C# deposu Yazılım listesinde tekrar etmez
     assert html.index('id="bugunun-deposu"') < html.index('id="depo-csharp"')

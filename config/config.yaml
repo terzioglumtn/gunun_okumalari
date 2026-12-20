@@ -46,14 +46,12 @@ topics:
       - key: genel
         sources: ["GitHub Trending"]
         slots: 1
-        title: "Bugünün Deposu"
-        short: "Depo"
+        title: "Haftalık Trend (Hepsi)"
         lede: "GitHub Trending (haftalık, tüm diller) listesinden günün seçimi."
       - key: csharp                     # 20 Aralık: yalnızca C#; gerekirse C++/Rust ile genişletilecek
         sources: ["GitHub Trending: C#"]
         slots: 1
-        title: "C# Deposu"
-        short: "C# Deposu"
+        title: "Haftalık Trend (C#)"
         lede: "GitHub Trending C# (haftalık) listesinden, alanınıza en yakın seçim."
         focus: "C#/.NET depoları. Öncelik: altyapı ve performans, ağ ve gerçek zamanlı sistemler, yazılım mimarisi, masaüstü UI (WPF, WinForms, Avalonia), .NET kütüphaneleri ve geliştirici verimliliği araçları. Yapay zekâ ajanı/skill/plugin depolarını yalnızca açıkça daha güçlü bir aday yoksa seç."
     desc: "Yazılım geliştirme: .NET, C#, WPF/WinForms, Avalonia, Visual Studio, web ve bulut, Python, mobil ve oyun, DevOps ve metodoloji, yazılım mimarisi, Git, geliştirici araçları ve yapay zekâ destekli geliştirme"

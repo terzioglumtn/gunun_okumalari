@@ -77,6 +77,9 @@ h2{font:700 25px/1.2 var(--serif);margin:0;display:flex;align-items:center;gap:1
 .card h3 a{color:var(--ink);text-decoration:none}
 .card h3 a:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--line)}
 .repo .card{border-top-color:var(--ink)}
+.repo-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:start}
+.repo-col{min-width:0}
+.repo-label{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .sum{margin:8px 0;font-size:15.5px}
 .orig{margin:4px 0;font-size:13px;color:var(--muted);font-style:italic}
 .why{margin:10px 0 0;font-size:14.5px;padding:10px 12px;background:var(--panel);border-radius:10px}

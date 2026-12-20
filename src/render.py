@@ -76,7 +76,7 @@ def _view(issue: dict, cfg: dict, tz: ZoneInfo) -> dict:
             continue
         b = box_cfg.get(key, {})
         repo_boxes.append({"key": key, "item": it,
-                           "title": b.get("title", "Bugünün Deposu"),
+                           "title": b.get("title", "Haftalık Trend (Hepsi)"),
                            "lede": b.get("lede", "GitHub Trending (haftalık) listesinden günün seçimi."),
                            "anchor": "bugunun-deposu" if key == "genel" else f"depo-{key}",
                            "short": b.get("short", "Depo")})
