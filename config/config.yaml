@@ -10,7 +10,7 @@ site:
 run:
   lookback_hours: 48        # kaçırılan bir gün olursa öğe kaybolmasın diye geniş tutulur
   seen_days: 7              # son 7 günde yayınlanan bağlantılar tekrar seçilmez (kaynak başına seen_days ile değiştirilebilir)
-  seen_days_max: 30         # geçmiş taraması: en uzun seen_days bunu aşamaz
+  seen_days_max: 90         # geçmiş taraması: en uzun seen_days bunu aşamaz
   per_feed_cap: 20          # bir akıştan en fazla bu kadar yeni öğe adaya girer
   candidates_per_topic: 160 # LLM'e giden aday üst sınırı (maliyeti sınırlar)
   top_n: 3                  # "Önce bunlar" bölümü (minimum sürüm)
@@ -100,7 +100,9 @@ feeds:
 
   # --- İş ve liderlik (günde 1 madde) ---
   # Inc. Türkiye (abonelikli): RSS adresi sayfa kaynağından bulundu; ön izlemeye dayalı kısa özet (kind: preview).
-  - {name: "Inc. Türkiye", topic: liderlik, kind: preview, url: "https://incturkiye.com/story-feeds"}
+  # Akışta yayın tarihi yok, havuz küçük ve dönüyor: 7 günlük pencere makaleleri 8-10 gün sonra tekrar getirdi
+  # (3 makale 2-3 kez yayınlandı). Bu yüzden bu kaynakta tekrar engeli 90 gün.
+  - {name: "Inc. Türkiye", topic: liderlik, kind: preview, seen_days: 90, url: "https://incturkiye.com/story-feeds"}
   - {name: "Harvard Business Review", topic: liderlik, enabled: false, url: "https://feeds.hbr.org/harvardbusiness"}
   - {name: "MIT Sloan Management Review", topic: liderlik, enabled: false, url: "https://sloanreview.mit.edu/feed/"}
   - {name: "Inc.", topic: liderlik, enabled: false, url: "https://www.inc.com/rss"}

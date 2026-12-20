@@ -542,3 +542,11 @@ def test_kalici_hata_beklemeden_yukselir(monkeypatch):
     with pytest.raises(Exception):
         collect._read("https://ornek.com/yok")
     assert waits == []
+
+
+def test_kaynak_bazli_seen_days_tekrari_engeller():
+    from src.collect import _is_seen
+    url = "https://incturkiye.com/makaleler/ornek"
+    seen = {canon_url(url): 10}                 # 10 gün önce yayınlanmış
+    assert not _is_seen(url, seen, 7)           # varsayılan pencere: tekrar girer (eski davranış)
+    assert _is_seen(url, seen, 90)              # kaynak bazlı 90 gün: engellenir
