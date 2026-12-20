@@ -140,6 +140,13 @@ feeds:
   # Sayfa yapısı değişirse "trending sayfası ayrıştırılamadı" hatası görünür (sessiz kalmaz).
   - {name: "GitHub Trending", topic: dotnet, html: trending, kind: repo, cap: 12, seen_days: 30, url: "https://github.com/trending?since=weekly"}
   - {name: "GitHub Trending: C#", topic: dotnet, enabled: false, html: trending, kind: repo, cap: 8, seen_days: 30, url: "https://github.com/trending/c%23?since=weekly"}
+  # Morning Dew'un en sık getirdiği asıl kaynaklar, doğrudan akış olarak (21 Aralık analizi). Amaç: Morning Dew'un
+  # yayın yapmadığı günlerde Yazılım'ın boş kalmaması. Aynı URL iki yoldan gelirse tekilleştirilir (utm_ parametreleri atılır).
+  # cap: şirket/haber bloglarının Yazılım'ı doldurmasını önler. Adresler web aramasıyla doğrulandı; ilk çalıştırma log'una bakın.
+  - {name: "Meziantou's blog", topic: dotnet, cap: 3, url: "https://www.meziantou.net/feed.rss"}
+  - {name: "JetBrains .NET Tools", topic: dotnet, cap: 3, url: "https://blog.jetbrains.com/dotnet/feed/"}
+  - {name: "InfoQ .NET", topic: dotnet, cap: 4, url: "https://feed.infoq.com/dotnet"}
+  - {name: "Stack Overflow Blog", topic: dotnet, cap: 2, url: "https://stackoverflow.blog/feed/"}
   - {name: "The Practical Developer", topic: dotnet, url: "https://dev.to/feed"}
 
   # --- Medium (takip ettiğim yayınlar/yazarlar): RSS yalnızca ön izleme verir; maddeler kısa tutulur ---
