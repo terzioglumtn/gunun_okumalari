@@ -35,10 +35,12 @@ yeni olan ve derinlikli içerik ister.
 - Düşük öncelik: günlük siyasi polemik, tek kaynaklı iddialar, yorum ağırlıklı köşe yazıları
 
 ## Ekonomi
-- Küresel ve Türkiye makroekonomisi: enflasyon, faiz, büyüme, ticaret
+- Türkiye makroekonomisi: enflasyon, faiz, TCMB kararları, bütçe ve maliye
+- Küresel makro: Fed ve ECB politikası, ticaret, emtia
+- Savunma ve teknoloji ekonomisi: savunma bütçeleri, yarı iletken tedarik zinciri, yaptırımlar
+- Piyasalar ve yatırım: fonlar, borsa, altın; uzun vadeli yatırımcıya yön veren analizler
 - Veriye ve grafiğe dayalı açıklayıcı analizler
-- Teknoloji ve savunma sektörlerinin ekonomik boyutu
-- Düşük öncelik: günlük piyasa yorumu, al-sat önerisi, kişisel finans ipuçları
+- Düşük öncelik: gün içi fiyat haberleri, al-sat önerisi, tek hisse tüyosu
 
 ## Ölçüt
 Bir madde ancak bir mühendisin bir kararını, bir bilgisini ya da bir riski gözden geçirmesini
