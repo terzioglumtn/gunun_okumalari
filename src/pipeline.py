@@ -62,7 +62,8 @@ def keep_with_full_text(items: list[Item], texts: dict[str, str], n: int) -> lis
         SKIPPED.update(i.id for i in skipped)
     if skipped and good:
         print(f"metni yetersiz {len(skipped)} madde atlandı: "
-              + "; ".join(f"{i.source}: {i.title[:50]}" for i in skipped), file=sys.stderr)
+              + "; ".join(f"{i.source}: {i.title[:50]} ({len(texts.get(i.id, ''))} krk)" for i in skipped),
+              file=sys.stderr)
     return (good or items)[:n]
 
 

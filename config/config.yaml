@@ -150,13 +150,14 @@ feeds:
   - {name: "Stack Overflow: avalonia", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/avalonia"}
   - {name: "Stack Overflow: avaloniaui", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/avaloniaui"}
   - {name: "Stack Overflow: wpf", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/wpf"}
-  - {name: "Stack Overflow: winforms", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/winforms"}
-  - {name: "Stack Overflow: entity-framework", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/entity-framework"}
-  - {name: "Stack Overflow: visual-studio", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/visual-studio"}
+  - {name: "Stack Overflow: winforms", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/winforms"}
+  - {name: "Stack Overflow: entity-framework", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/entity-framework"}
+  - {name: "Stack Overflow: visual-studio", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/visual-studio"}
+  # winforms / entity-framework / visual-studio / user-interface: 33 günde 0 yayın -> kapalı (20 Aralık analizi).
   # Çok genel etiketler: günde yüzlerce yeni soru gelir, varsayılan olarak kapalı.
   - {name: "Stack Overflow: c#", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/c%23"}
   - {name: "Stack Overflow: .net-framework-version", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/.net-framework-version"}
-  - {name: "Stack Overflow: user-interface", topic: dotnet, kind: qa, cap: 8, url: "https://stackoverflow.com/feeds/tag/user-interface"}
+  - {name: "Stack Overflow: user-interface", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/user-interface"}
   - {name: "Stack Overflow: lambda", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/lambda"}
   - {name: "Stack Overflow: version-control", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/version-control"}
   - {name: "Stack Overflow: git-commit", topic: dotnet, kind: qa, enabled: false, url: "https://stackoverflow.com/feeds/tag/git-commit"}
@@ -191,7 +192,9 @@ feeds:
   - {name: "Euromaidan Press", topic: savunma, url: "https://euromaidanpress.com/feed/"}
   - {name: "Quwa (Türk savunma)", topic: savunma, enabled: false, url: "https://quwa.org/feed/"}
   # Derleme bültenleri: yazının kendisi değil, içindeki makale bağlantıları aday olur.
+  # Defense Tech Daily: 33 günde 129 aday, 0 yayın (20 Aralık analizi) -> kapalı.
   - name: "Defense Tech Daily"
+    enabled: false
     topic: savunma
     roundup: true
     min_links: 1   # metin ağırlıklı bülten: yazı başına yalnızca 1-3 dış bağlantı var

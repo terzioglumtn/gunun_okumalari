@@ -6,6 +6,7 @@ import datetime as dt
 import difflib
 import re
 import sys
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -16,6 +17,10 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 from .util import canon_url, is_http_url, item_id
 
+# Geçici sunucu hatalarında (hız sınırı, geçici kesinti, Cloudflare 52x) bir kez daha denenir.
+TRANSIENT = {429, 500, 502, 503, 504, 520, 522, 524}
+RETRY_WAIT = 8      # saniye; Retry-After başlığı varsa o kullanılır (en çok RETRY_WAIT_MAX)
+RETRY_WAIT_MAX = 30
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
               "Chrome/124.0 Safari/537.36")
 UA = "gunun-okumalari/0.1 (+https://github.com/terzioglumtn/gunun_okumalari)"
@@ -62,6 +67,20 @@ def _read(url: str) -> bytes:
             r.raise_for_status()
             return r.content
         except Exception as e:  # noqa: BLE001 - son hata aşağıda yeniden fırlatılır
+            last = e
+    # Geçici hata (429 hız sınırı, 5xx): kısa bir bekleme sonrası son bir deneme.
+    resp = getattr(last, "response", None)
+    if getattr(resp, "status_code", None) in TRANSIENT:
+        try:
+            wait = min(float(resp.headers.get("Retry-After", RETRY_WAIT)), RETRY_WAIT_MAX)
+        except (TypeError, ValueError):
+            wait = RETRY_WAIT
+        time.sleep(wait)
+        try:
+            r = requests.get(url, headers=attempts[-1], timeout=20)
+            r.raise_for_status()
+            return r.content
+        except Exception as e:  # noqa: BLE001
             last = e
     # 403: bazı siteler (ör. *.substack.com) bağlantının TLS parmak izine bakar; tarayıcı taklidiyle son deneme.
     status = getattr(getattr(last, "response", None), "status_code", None)
@@ -280,12 +299,42 @@ def parse_kume(feed: dict, html: str) -> list[Item]:
     return out
 
 
+_XML_BAD = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]")
+_BARE_AMP = re.compile(r"&(?!(?:#\d+|#x[0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);)")
+_ITEM = re.compile(r"<item\b.*?</item>", re.S | re.I)
+
+
+def parse_feed_bytes(raw: bytes):
+    """feedparser ile ayrıştırır; XML bozuksa ve hiç yazı çıkmazsa toleranslı yola düşer.
+
+    1) Geçersiz kontrol karakterlerini ve kaçışsız '&' işaretlerini temizleyip yeniden dener.
+    2) Yine olmazsa yalnızca <item> bloklarını ayıklayıp yeni bir RSS kabuğuna koyar
+       (bozuk başlık/kanal alanları yoksayılır; CDATA içerikleri korunur).
+    """
+    parsed = feedparser.parse(raw)
+    if parsed.entries or not parsed.bozo:
+        return parsed
+    text = raw.decode("utf-8", errors="replace")
+    clean = _BARE_AMP.sub("&amp;", _XML_BAD.sub("", text.lstrip("\ufeff \t\r\n")))
+    again = feedparser.parse(clean.encode("utf-8"))
+    if again.entries:
+        return again
+    items = _ITEM.findall(clean)
+    if items:
+        shell = '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>x</title>' \
+                + "".join(items) + "</channel></rss>"
+        last = feedparser.parse(shell.encode("utf-8"))
+        if last.entries:
+            return last
+    return parsed
+
+
 def fetch_feed(feed: dict) -> list[Item]:
     if feed.get("html") == "kume":
         return parse_kume(feed, _read(feed["url"]).decode("utf-8", errors="replace"))
     if feed.get("html") == "trending":
         return parse_trending(feed, _read(feed["url"]).decode("utf-8", errors="replace"))
-    parsed = feedparser.parse(_read(feed["url"]))
+    parsed = parse_feed_bytes(_read(feed["url"]))
     if parsed.bozo and not parsed.entries:
         raise ValueError(f"akış okunamadı: {parsed.bozo_exception}")
     items: list[Item] = []

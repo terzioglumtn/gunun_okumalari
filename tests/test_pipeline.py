@@ -480,3 +480,65 @@ def test_empty_topic_shown_with_max(tmp_path):
     out = tmp_path / "site"; render_all(cfg, d, out)
     html = (out / "index.html").read_text(encoding="utf-8")
     assert "İş ve Liderlik" in html and "0<small>/1</small>" in html and "eşiği geçen yazı çıkmadı" in html
+
+
+# --- bozuk XML ve geçici hata dayanıklılığı ---
+
+BROKEN_RSS = (
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    '<rss version="2.0"><channel><title>Bozuk \x0b başlık & kanal</title><<bad>\n'
+    '<item><title>Birinci &amp; yazı</title><link>https://ornek.com/a</link>'
+    '<pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>'
+    '<description><![CDATA[<p>Merhaba dünya</p>]]></description></item>\n'
+    '<item><title>İkinci yazı</title><link>https://ornek.com/b</link></item>\n'
+    '</channel></rss>'
+).encode("utf-8")
+
+
+def test_bozuk_xml_yazilari_kurtarilir():
+    from src.collect import parse_feed_bytes
+    parsed = parse_feed_bytes(BROKEN_RSS)
+    links = [e.get("link") for e in parsed.entries]
+    assert links == ["https://ornek.com/a", "https://ornek.com/b"]
+
+
+def test_saglam_xml_aynen_ayristirilir():
+    from src.collect import parse_feed_bytes
+    ok = (b'<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>'
+          b'<item><title>x</title><link>https://ornek.com/x</link></item></channel></rss>')
+    assert len(parse_feed_bytes(ok).entries) == 1
+
+
+class _Resp:
+    def __init__(self, status, content=b"", headers=None):
+        self.status_code, self.content, self.headers = status, content, headers or {}
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            import requests
+            raise requests.HTTPError(f"{self.status_code}", response=self)
+
+
+def test_429_bekleyip_yeniden_dener(monkeypatch):
+    from src import collect
+    calls, waits = [], []
+    seq = [_Resp(429), _Resp(429, headers={"Retry-After": "3"}), _Resp(200, b"tamam")]
+
+    def fake_get(url, headers=None, timeout=None):
+        calls.append(url)
+        return seq[len(calls) - 1]
+    monkeypatch.setattr(collect.requests, "get", fake_get)
+    monkeypatch.setattr(collect.time, "sleep", lambda s: waits.append(s))
+    assert collect._read("https://ornek.com/feed") == b"tamam"
+    assert len(calls) == 3 and waits == [3.0]   # iki deneme + bekleyip bir deneme
+
+
+def test_kalici_hata_beklemeden_yukselir(monkeypatch):
+    import pytest
+    from src import collect
+    waits = []
+    monkeypatch.setattr(collect.requests, "get", lambda *a, **k: _Resp(404))
+    monkeypatch.setattr(collect.time, "sleep", lambda s: waits.append(s))
+    with pytest.raises(Exception):
+        collect._read("https://ornek.com/yok")
+    assert waits == []
