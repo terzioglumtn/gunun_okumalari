@@ -66,18 +66,35 @@ def _view(issue: dict, cfg: dict, tz: ZoneInfo) -> dict:
     """Şablona verilecek, konulara göre gruplanmış görünüm."""
     date = dt.date.fromisoformat(issue["date"])
     by_id = {i["id"]: i for i in issue["items"]}
-    repo = next((i for i in sorted(issue["items"], key=lambda i: -i["score"]) if i.get("kind") == "repo"), None)
-    top_ids = [i for i in issue.get("top_ids", []) if i in by_id and (not repo or i != repo["id"])]
+    # Depo kutuları: her kutuda en yüksek puanlı depo. Eski sayılarda 'box' alanı yok -> "genel".
+    box_cfg = {b["key"]: b for b in (cfg["topics"].get("dotnet", {}).get("repo_boxes") or [])}
+    repos_sorted = [i for i in sorted(issue["items"], key=lambda i: -i["score"]) if i.get("kind") == "repo"]
+    repo_boxes = []
+    for it in repos_sorted:
+        key = it.get("box", "genel")
+        if any(b["key"] == key for b in repo_boxes):
+            continue
+        b = box_cfg.get(key, {})
+        repo_boxes.append({"key": key, "item": it,
+                           "title": b.get("title", "Bugünün Deposu"),
+                           "lede": b.get("lede", "GitHub Trending (haftalık) listesinden günün seçimi."),
+                           "anchor": "bugunun-deposu" if key == "genel" else f"depo-{key}",
+                           "short": b.get("short", "Depo")})
+    order = list(box_cfg) or ["genel"]
+    repo_boxes.sort(key=lambda b: order.index(b["key"]) if b["key"] in order else 99)
+    repo_ids = {b["item"]["id"] for b in repo_boxes}
+    repo = repo_boxes[0]["item"] if repo_boxes else None
+    top_ids = [i for i in issue.get("top_ids", []) if i in by_id and i not in repo_ids]
     want = len(issue.get("top_ids", []))
     for it in sorted(issue["items"], key=lambda i: -i["score"]):   # depo çıkarılınca boşalan yeri doldur
         if len(top_ids) >= want:
             break
-        if it["id"] not in top_ids and it is not repo:
+        if it["id"] not in top_ids and it["id"] not in repo_ids:
             top_ids.append(it["id"])
     top = [by_id[i] for i in top_ids]
     groups = []
     for key, tcfg in cfg["topics"].items():
-        items = sorted((i for i in issue["items"] if i["topic"] == key and i is not repo),
+        items = sorted((i for i in issue["items"] if i["topic"] == key and i["id"] not in repo_ids),
                        key=lambda i: -i["score"])
         # O gün çalışan alanlar boş kalsa da başlığıyla görünür (eski sayılarda yalnızca dolu alanlar).
         if items or key in issue.get("topics", []):
@@ -87,7 +104,7 @@ def _view(issue: dict, cfg: dict, tz: ZoneInfo) -> dict:
         "date": date, "date_tr": tr_date(date), "weekday": tr_weekday(date),
         "issue_no": issue["issue_no"], "generated": _local(issue["generated_at"], tz),
         "filled": sum(1 for g in groups if g["entries"]),
-        "top": top, "top_ids": top_ids, "repo": repo, "groups": groups, "count": len(issue["items"]),
+        "top": top, "top_ids": top_ids, "repo": repo, "repo_boxes": repo_boxes, "groups": groups, "count": len(issue["items"]),
         "feed_errors": len(issue.get("stats", {}).get("feed_errors", [])),
         "raw": issue,
     }

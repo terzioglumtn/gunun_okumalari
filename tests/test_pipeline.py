@@ -550,3 +550,46 @@ def test_kaynak_bazli_seen_days_tekrari_engeller():
     seen = {canon_url(url): 10}                 # 10 gün önce yayınlanmış
     assert not _is_seen(url, seen, 7)           # varsayılan pencere: tekrar girer (eski davranış)
     assert _is_seen(url, seen, 90)              # kaynak bazlı 90 gün: engellenir
+
+
+def test_two_repo_boxes_each_yield_one_distinct_repo(monkeypatch):
+    monkeypatch.setattr(pipeline, "fetch_article_text", lambda url, fb, limit=6000: fb)
+    prompts = []
+
+    class FirstLLM:  # her seçimde ilk adayı seçer
+        def json(self, stage, system, prompt):
+            prompts.append(prompt)
+            if "## Adaylar" not in prompt:
+                return {}
+            cands = json.loads(prompt.split("## Adaylar\n", 1)[1])
+            return [{"id": c["id"], "score": 3, "neden": "n"} for c in cands[:1]]
+
+    mk = lambda n, src: pipeline.Item(id=f"r{n}", topic="dotnet", source=src, kind="repo",
+                                      url=f"https://github.com/o/r{n}", title=f"o/r{n}", snippet="d", published=None)
+    cfg = {"title": "T", "desc": "D", "max_items": 5, "repo_slots": 1, "repo_boxes": [
+        {"key": "genel", "sources": ["GitHub Trending"], "slots": 1},
+        {"key": "csharp", "sources": ["GitHub Trending: C#"], "slots": 1, "focus": "CSHARP-ODAK"}]}
+    items = [mk(1, "GitHub Trending"), mk(2, "GitHub Trending"), mk(3, "GitHub Trending: C#")]
+    out = pipeline.run_topic(FirstLLM(), cfg, items, "ilgi", 3)
+    assert {(i["id"], i["box"]) for i in out} == {("r1", "genel"), ("r3", "csharp")}
+    assert any("CSHARP-ODAK" in p for p in prompts)
+
+
+def test_render_shows_both_repo_boxes(tmp_path):
+    import yaml
+    from src.render import render_all, ROOT
+    cfg = yaml.safe_load((ROOT / "config" / "config.yaml").read_text(encoding="utf-8"))
+    d = tmp_path / "data"; d.mkdir()
+    mk = lambda i, kind, box=None: {**{"id": f"abcdef0{i}", "topic": "dotnet", "kind": kind, "score": 3, "source": "S",
+                                       "via": None, "url": f"https://e.com/{i}", "title_orig": "T", "title_tr": f"Başlık {i}",
+                                       "summary_tr": "Ilk. Ikinci.", "why_tr": "n", "published": None, "tags": []},
+                                    **({"box": box} if box else {})}
+    items = [mk(0, "repo", "genel"), mk(1, "repo", "csharp"), mk(2, "article")]
+    (d / "2026-12-21.json").write_text(json.dumps({"date": "2026-12-21", "issue_no": 34,
+                                                    "generated_at": "2026-12-21T03:00:00+00:00", "top_ids": [],
+                                                    "items": items, "stats": {}}), encoding="utf-8")
+    out = tmp_path / "site"; render_all(cfg, d, out)
+    html = (out / "index.html").read_text(encoding="utf-8")
+    assert 'id="bugunun-deposu"' in html and 'id="depo-csharp"' in html and "C# Deposu" in html
+    assert html.count("Başlık 1") == 1   # C# deposu Yazılım listesinde tekrar etmez
+    assert html.index('id="bugunun-deposu"') < html.index('id="depo-csharp"')

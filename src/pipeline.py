@@ -203,16 +203,31 @@ def run_topic(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
     good_ids = {i.id for i in keep_with_full_text([by_id[p["id"]] for p in cand], texts, n)}
     kept = [p for p in cand if p["id"] in good_ids][:n]
 
-    if repos:
-        repo_picks = select(llm, topic_cfg, repos, interests, slots + 2, recent, must=True)
+    # Depo kutuları: her kutu kendi kaynak(lar)ından her gün ZORUNLU olarak 'slots' depo seçer.
+    # repo_boxes yoksa tek kutu ("genel") tüm depo adaylarını kullanır (eski davranış).
+    boxes = topic_cfg.get("repo_boxes") or [{"key": "genel", "slots": slots}]
+    chosen: set[str] = set()
+    box_of: dict[str, str] = {}
+    for box in boxes if repos else []:
+        srcs = box.get("sources")
+        bslots = int(box.get("slots", 1))
+        cand = [r for r in repos if (not srcs or r.source in srcs) and r.id not in chosen]
+        if not cand:
+            continue
+        bcfg = {**topic_cfg, "desc": box.get("focus", topic_cfg["desc"])}
+        repo_picks = [p for p in select(llm, bcfg, cand, interests, bslots + 2, recent, must=True)
+                      if p["id"] not in chosen]
         rtexts = fetch_texts([by_id[p["id"]] for p in repo_picks])
         texts.update(rtexts)
-        rgood = {i.id for i in keep_with_full_text([by_id[p["id"]] for p in repo_picks], rtexts, slots)}
-        # Her gün en az bir depo ZORUNLU: metni yeterli olanlar arasından en iyisi; hiçbiri yoksa listenin en üstteki deposu.
-        ok = [p for p in repo_picks if p["id"] in rgood][:slots]
+        rgood = {i.id for i in keep_with_full_text([by_id[p["id"]] for p in repo_picks], rtexts, bslots)}
+        # En az bir depo ZORUNLU: metni yeterli olanlar arasından en iyisi; hiçbiri yoksa listenin en üstteki deposu.
+        ok = [p for p in repo_picks if p["id"] in rgood][:bslots]
         if not ok:
-            ok = [{"id": repos[0].id, "score": 2,
+            ok = [{"id": cand[0].id, "score": 2,
                    "neden": "Haftalık Trending listesinin en üst sıradaki deposu."}]
+        for p in ok:
+            chosen.add(p["id"])
+            box_of[p["id"]] = box["key"]
         kept += ok
 
     tags = topic_cfg.get("tags")
@@ -230,4 +245,6 @@ def run_topic(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
             "published": it.published.isoformat() if it.published else None,
             "tags": _clean_tags(s.get("etiketler"), tags),
         })
+        if it.id in box_of:
+            out[-1]["box"] = box_of[it.id]
     return out

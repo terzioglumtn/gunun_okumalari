@@ -40,7 +40,22 @@ topics:
       - "Design, DevOps and Methodology"
       - Mobile and Game Development
       - Screencasts and Videos
-    repo_slots: 1   # GitHub Trending (haftalık) listesinden her gün 1 depo ZORUNLU seçilir (makale kontenjanına ek)
+    repo_slots: 1   # depo kutuları açık (makale kontenjanına ek); kutu başına adet repo_boxes'ta
+    # Her kutu her gün kendi kaynağından 1 depo ZORUNLU seçer; aynı depo iki kutuda çıkmaz.
+    repo_boxes:
+      - key: genel
+        sources: ["GitHub Trending"]
+        slots: 1
+        title: "Bugünün Deposu"
+        short: "Depo"
+        lede: "GitHub Trending (haftalık, tüm diller) listesinden günün seçimi."
+      - key: csharp                     # 20 Aralık: yalnızca C#; gerekirse C++/Rust ile genişletilecek
+        sources: ["GitHub Trending: C#"]
+        slots: 1
+        title: "C# Deposu"
+        short: "C# Deposu"
+        lede: "GitHub Trending C# (haftalık) listesinden, alanınıza en yakın seçim."
+        focus: "C#/.NET depoları. Öncelik: altyapı ve performans, ağ ve gerçek zamanlı sistemler, yazılım mimarisi, masaüstü UI (WPF, WinForms, Avalonia), .NET kütüphaneleri ve geliştirici verimliliği araçları. Yapay zekâ ajanı/skill/plugin depolarını yalnızca açıkça daha güçlü bir aday yoksa seç."
     desc: "Yazılım geliştirme: .NET, C#, WPF/WinForms, Avalonia, Visual Studio, web ve bulut, Python, mobil ve oyun, DevOps ve metodoloji, yazılım mimarisi, Git, geliştirici araçları ve yapay zekâ destekli geliştirme"
     max_items: 10
   teknoloji:
@@ -139,7 +154,8 @@ feeds:
   # GitHub Trending (haftalık liste): resmî RSS/API yok, sayfa HTML'i ayrıştırılır (günde 2 istek). Depo adayları "repo" türündedir.
   # Sayfa yapısı değişirse "trending sayfası ayrıştırılamadı" hatası görünür (sessiz kalmaz).
   - {name: "GitHub Trending", topic: dotnet, html: trending, kind: repo, cap: 12, seen_days: 30, url: "https://github.com/trending?since=weekly"}
-  - {name: "GitHub Trending: C#", topic: dotnet, enabled: false, html: trending, kind: repo, cap: 8, seen_days: 30, url: "https://github.com/trending/c%23?since=weekly"}
+  # C# Deposu kutusunun kaynağı (20 Aralık'ta yeniden açıldı, ayrı kutu). Liste küçük (~25): tükenirse C++/Rust eklenecek.
+  - {name: "GitHub Trending: C#", topic: dotnet, html: trending, kind: repo, cap: 25, seen_days: 30, url: "https://github.com/trending/c%23?since=weekly"}
   # Morning Dew'un en sık getirdiği asıl kaynaklar, doğrudan akış olarak (21 Aralık analizi). Amaç: Morning Dew'un
   # yayın yapmadığı günlerde Yazılım'ın boş kalmaması. Aynı URL iki yoldan gelirse tekilleştirilir (utm_ parametreleri atılır).
   # cap: şirket/haber bloglarının Yazılım'ı doldurmasını önler. Adresler web aramasıyla doğrulandı; ilk çalıştırma log'una bakın.

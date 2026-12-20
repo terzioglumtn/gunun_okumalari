@@ -48,7 +48,7 @@
 {% if v.groups %}
 <nav class="sections" aria-label="Bölümler">
   {% if v.top %}<a href="#once-bunlar">Önce Bunlar</a>{% endif %}
-  {% if v.repo %}<a href="#bugunun-deposu">Depo</a>{% endif %}
+  {% for b in v.repo_boxes %}<a href="#{{ b.anchor }}">{{ b.short }}</a>{% endfor %}
   {% for g in v.groups %}<a href="#a-{{ g.key }}" data-topic="{{ g.key }}" class="{{ '' if g.entries else 'is-empty' }}"><span class="dot" data-topic="{{ g.key }}"></span>{{ g.short }}<span class="n">{{ g.entries|length }}</span></a>{% endfor %}
 </nav>
 {% endif %}
@@ -60,12 +60,12 @@
 </section>
 {% endif %}
 
-{% if v.repo %}
-<section class="block repo" id="bugunun-deposu">
-  <div class="block-head"><h2>Bugünün Deposu</h2><p class="lede">GitHub Trending (haftalık) listesinden günün seçimi.</p></div>
-  {{ card(v.repo) }}
+{% for b in v.repo_boxes %}
+<section class="block repo" id="{{ b.anchor }}">
+  <div class="block-head"><h2>{{ b.title }}</h2><p class="lede">{{ b.lede }}</p></div>
+  {{ card(b.item) }}
 </section>
-{% endif %}
+{% endfor %}
 
 {% for g in v.groups %}
 <section class="block topic{{ ' is-empty' if not g.entries }}" id="a-{{ g.key }}" data-topic="{{ g.key }}">
@@ -78,7 +78,7 @@
 </section>
 {% endfor %}
 
-{% if not v.groups and not v.repo %}
+{% if not v.groups and not v.repo_boxes %}
 <p class="empty">Bugün seçilecek yeterince değerli madde bulunamadı.</p>
 {% endif %}
 
