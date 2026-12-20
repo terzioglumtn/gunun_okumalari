@@ -9,7 +9,7 @@ import sys
 import time
 from dataclasses import dataclass
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 import feedparser
 import requests
@@ -355,6 +355,8 @@ def fetch_feed(feed: dict) -> list[Item]:
             items += found
             continue
         link = e.get("link") or ""
+        if link.startswith("/"):            # göreli bağlantı (ör. TCMB akışları): akış adresine göre tamamla
+            link = urljoin(feed["url"], link)
         title = (e.get("title") or "").strip()
         if not title or not is_http_url(link):
             continue

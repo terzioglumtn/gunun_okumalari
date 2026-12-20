@@ -595,3 +595,14 @@ def test_render_shows_both_repo_boxes(tmp_path):
     assert 'id="bugunun-deposu"' in html and 'id="depo-csharp"' in html
     assert html.count("Başlık 1") == 1   # C# deposu Yazılım listesinde tekrar etmez
     assert html.index('id="bugunun-deposu"') < html.index('id="depo-csharp"')
+
+
+def test_relative_feed_links_are_resolved(monkeypatch):
+    from src import collect
+    xml = ('<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>'
+           '<item><title>Faiz Oranlarına İlişkin Basın Duyurusu</title>'
+           '<link>/wps/wcm/connect/TR/Duyurular/Basin/2026/DUY2026-45</link></item></channel></rss>').encode("utf-8")
+    monkeypatch.setattr(collect, "_read", lambda url: xml)
+    items = collect.fetch_feed({"name": "TCMB", "topic": "ekonomi",
+                                "url": "https://tcmb.gov.tr/wps/wcm/connect/TR/RSS/Basin+Duyurulari"})
+    assert [i.url for i in items] == ["https://tcmb.gov.tr/wps/wcm/connect/TR/Duyurular/Basin/2026/DUY2026-45"]

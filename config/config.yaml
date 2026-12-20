@@ -82,8 +82,8 @@ topics:
   ekonomi:
     title: "Ekonomi"
     short: "Ekonomi"          # menüdeki kısa ad
-    desc: "Makroekonomi, küresel ve Türkiye ekonomisi, veriye dayalı ekonomik analiz"
-    max_items: 2
+    desc: "Türkiye makroekonomisi (enflasyon, faiz, TCMB, bütçe); küresel makro (Fed, ECB, ticaret, emtia); savunma ve teknoloji ekonomisi (savunma bütçeleri, yarı iletken tedarik zinciri, yaptırımlar); piyasalar ve yatırım (fonlar, borsa, altın)"
+    max_items: 4    # 20 Aralık: 2 -> 4 (dört alt alan). Doldurma yok, taban 3.
 feeds:
   # --- Substack (RSS: <yayın>/feed). Haftalık yayınlar: 7 günlük pencere (lookback_hours: 168). Ücretli ağırlıklı olanlar kind: preview (ön izlemeye dayalı kısa özet) ---
   - {name: "ByteByteGo", lookback_hours: 168, topic: dotnet, url: "https://blog.bytebytego.com/feed"}
@@ -101,6 +101,17 @@ feeds:
   - {name: "Middle East Politics", lookback_hours: 168, topic: jeopolitik, url: "https://mideastpolitics.substack.com/feed"}
   - {name: "M. Serdar Kuzuloğlu Bülteni", lookback_hours: 168, topic: jeopolitik, url: "https://bulten.mserdark.com/feed"}
   - {name: "The Economist: Off the Charts", lookback_hours: 168, topic: ekonomi, kind: preview, url: "https://theeconomistoffthecharts.substack.com/feed"}
+  # --- Ekonomi kaynakları (20 Aralık): dört alt alan. Adresler web aramasıyla doğrulandı; ilk çalıştırma log'una bakın. ---
+  # Türkiye makro: TCMB resmi akışları (bağlantılar göreli; collect tamamlar). Düşük frekans -> 7 günlük pencere.
+  - {name: "TCMB: Basın Duyuruları", lookback_hours: 168, topic: ekonomi, cap: 5, url: "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Basin+Duyurulari"}
+  - {name: "TCMB: Yayınlar", lookback_hours: 168, topic: ekonomi, cap: 5, url: "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Yayinlar"}
+  # Türkiye ekonomi + piyasalar: Dünya Gazetesi (yüksek hacim, genel haber de içerir) -> aday sınırı.
+  - {name: "Dünya Gazetesi", topic: ekonomi, cap: 15, url: "https://www.dunya.com/rss"}
+  # Küresel makro + piyasalar: Economist Finance & economics (ücretli -> ön izleme), Fed basın duyuruları.
+  - {name: "The Economist: Finance and economics", topic: ekonomi, kind: preview, cap: 5, url: "https://www.economist.com/finance-and-economics/rss.xml"}
+  - {name: "Federal Reserve: Basın", topic: ekonomi, cap: 5, url: "https://www.federalreserve.gov/feeds/press_all.xml"}
+  # Savunma ekonomisi: Defense News Kongre/bütçe kategorisi.
+  - {name: "Defense News: Congress", topic: ekonomi, cap: 5, url: "https://www.defensenews.com/arc/outboundfeeds/rss/category/congress/?outputType=xml"}
   # Küme Vakfı: RSS yok, Substack pasif -> arşiv sayfası ayrıştırılır. Yayınlar başlık/türe göre alana dağıtılır.
   - name: "Küme Vakfı"
     topic: teknoloji
