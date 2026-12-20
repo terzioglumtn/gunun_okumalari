@@ -53,6 +53,9 @@ topics:
     short: "Savunma"          # menüdeki kısa ad
     desc: "İHA/SİHA, insansız sistemler, otonomi, İHA karşıtı sistemler, savunma sanayii programları ve ihracat gelişmeleri"
     max_items: 10
+    # DENEME (20 Aralık): taban 4. 33 günde tavan 32 gün doldu, maddelerin %54'ü skor 3'tü (~4,5 madde/gün beklenir).
+    # Bilgi kaybı artarsa geri al: bu satırı sil (taban 3'e döner). Gözden geçirme: ~27 Aralık.
+    min_score: 4
   jeopolitik:
     title: "Jeopolitik ve Strateji"
     short: "Jeopolitik"          # menüdeki kısa ad
