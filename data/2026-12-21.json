@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-21",
+ "issue_no": 34,
+ "generated_at": "2026-12-21T04:56:15.804231+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "dc955f0d",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "title_orig": "3FS: High Performance Distributed Filesystem",
+   "title_tr": "3FS: Yüksek Performanslı Dağıtık Dosya Sistemi",
+   "summary_tr": "Fire-Flyer File System (3FS), yapay zekâ eğitimi ve çıkarımı iş yükleri için tasarlanmış, modern SSD'ler ile RDMA ağlarını kullanan bir dağıtık dosya sistemidir. vnext dalı erasure coding (EC) desteği ve chunk API üzerinden doğrudan depolama servisine erişen özel bir KVCache istemcisi ekliyor. Metinde 240 düğümlü bir üretim kümesinin okuma/yazma bant genişliği ile LLM sunumunda KVCache için kullanılan 300 düğümlü bir örneğin ölçümleri, ayrıca derleme gereksinimleri ve Docker tabanlı derleme ortamı anlatılıyor.",
+   "why_tr": "Büyük ölçekli AI altyapısı kuran mühendisler için, üretimde ölçülmüş depolama bant genişliği ve KVCache kullanım verileri somut bir referans sunuyor.",
+   "published": "2026-12-20T18:22:56+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "afd57210",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "title_orig": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "title_tr": "EY Araştırması: Çalışanların %58'i AI ajanlarının çıktısını kontrol etmenin daha fazla çaba gerektirdiğini söylüyor",
+   "summary_tr": "EY'nin 70'ten fazla ülkede 21.500 çalışanla yaptığı 2026 Work Reimagined araştırmasına göre çalışanların %95'i işte AI kullanıyor, ancak yalnızca %35'i iş akışlarının AI ile birlikte yeniden tasarlandığını görmüş. Çalışanların %58'i AI ajanlarının işini kontrol etmenin işi kendisinin yapmasından daha çok çaba isteyeceğini düşünüyor, %69'u ise AI token veya maliyet sınırlamalarına tabi. Araştırma, kurumsal destek ve net kurallarla kendini AI konusunda güvende hisseden çalışanların kurum performansını çok daha yüksek bildirdiğini belirtiyor.",
+   "why_tr": "AI araçlarının benimsenmesinin otomatik olarak verimlilik getirmediğini, iş akışı tasarımı ve doğrulama maliyetinin belirleyici olduğunu gösteren bir anket verisi sunuyor.",
+   "published": "2026-12-21T01:58:31+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "9846d6d6",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "title_orig": "google-gemini/gemini-skills",
+   "title_tr": "google-gemini/gemini-skills: Gemini API için Ajan Becerileri",
+   "summary_tr": "Depo, Gemini API, SDK ve model etkileşimleri için hazırlanmış bir beceri (skill) kütüphanesi sunuyor. Amaç, dil modellerinin eğitim sonrası değişen kütüphane ve en iyi uygulamalar konusundaki bilgi açığını hafif bir bağlam ekleme yöntemiyle kapatmak. Projeye göre bu beceri, ajanın doğru API kodu üretme oranını Gemini 3 Flash ile %87'ye, Gemini 3.1 Pro ile %96'ya çıkarıyor; resmi olarak desteklenen bir Google ürünü değil.",
+   "why_tr": "Gemini API ile kod yazan ajanlar kullanıyorsanız, güncel API pratiklerini ajana taşımanın hazır bir yolunu gösteriyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ],
+   "box": "genel"
+  },
+  {
+   "id": "99d3f962",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending: C#",
+   "via": "",
+   "url": "https://github.com/AvaloniaUI/Avalonia",
+   "title_orig": "AvaloniaUI/Avalonia",
+   "title_tr": "Avalonia: .NET için Çapraz Platform UI Çerçevesi",
+   "summary_tr": "Avalonia, C# ve XAML ile Windows, macOS, Linux, iOS, Android ve WebAssembly üzerinde çalışan uygulamalar geliştirmeyi sağlayan, esnek stil sistemine sahip bir UI çerçevesidir. WPF'e benzer ama birebir kopyası değildir; WPF uygulamalarını macOS ve Linux'ta çalıştırmak için ticari Avalonia XPF ürünü de bulunuyor. Visual Studio ve VS Code eklentileri, NuGet paketleri, dokümantasyon ve MIT lisansı ile geliyor.",
+   "why_tr": "WPF/XAML deneyimi olan .NET geliştiricileri için masaüstü ve mobil uygulamaları tek kod tabanıyla çoklu platforma taşımanın olgun bir seçeneğini tanıtıyor.",
+   "published": null,
+   "tags": [
+    ".NET and Visual Studio",
+    "Mobile and Game Development"
+   ],
+   "box": "csharp"
+  },
+  {
+   "id": "96f50be3",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/grok-build-ile-artik-mac-sahibi-olmadan-iphone-uygulamasi-gelistirilebiliyor/",
+   "title_orig": "Grok Build ile artık Mac sahibi olmadan iPhone uygulaması geliştirilebiliyor",
+   "title_tr": "Grok Build bulut ajanları artık Mac olmadan iPhone ve Mac uygulaması geliştirebiliyor",
+   "summary_tr": "SpaceXSI tarafından geliştirilen Grok Build'in Cloud Agents özelliği, Xcode ve iOS Simülatörü içeren sanal macOS makineleri üzerinde iPhone ve Mac uygulamaları geliştirebiliyor. Beta aşamasındaki bu altyapıda ajanlar uygulamayı derleyip simülatörde test ediyor. Simülatör testleri için Apple hesabı veya uygulama imzalama gerekmiyor, ayrıca iPadOS ve watchOS de destekleniyor. Android tarafında ise Linux üzerindeki ajanlar donanım hızlandırmalı emülatör çalıştırarak uygulama derleyebiliyor, bildirilen hataları yeniden üretebiliyor ve düzeltmeleri kod incelemesine göndermeden önce test edebiliyor.",
+   "why_tr": "Mac donanımı olmayan ekipler için iOS ve Android geliştirme ile test adımlarının bulutta otomatikleştirilebileceğini gösteriyor, ancak özellik henüz beta aşamasında.",
+   "published": "2026-12-20T09:56:18+00:00",
+   "tags": []
+  },
+  {
+   "id": "e63296b6",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/20/serbia-asks-foreign-investigators-for-help-as-us-intelligence-points-to-russias-military-spies-over-the-tnt-plant-blasts/",
+   "title_orig": "Serbia asks foreign investigators for help as US intelligence points to Russia’s military spies over the TNT plant blasts",
+   "title_tr": "ABD istihbaratı Sırbistan'daki Prva Iskra patlamalarının arkasında Rus GRU'sunu gösteriyor",
+   "summary_tr": "NYT'nin 19 Aralık tarihli haberine göre ABD istihbaratı, 12 Aralık'ta Belgrad yakınlarındaki Barič'te bulunan Prva Iskra patlayıcı fabrikasında yaşanan ve 16 kişinin ölümüne yol açan patlamaların arkasında Rusya'nın askeri istihbarat servisi GRU'nun olduğunu değerlendiriyor. Bu ön bulgu Avrupalı müttefiklerle paylaşıldı, ancak dayanak olan kanıtlar kamuya açıklanmadı; Moskova iddiaları reddediyor. Sırbistan soruşturmayı uluslararasılaştırma kararı aldı ve Eurojust ilk ekibini 21 Aralık'ta göndermeye hazırlanıyor; savcılar ise nedenin prosedür ihlali mi yoksa kasıtlı sabotaj mı olduğunu henüz belirlemedi.",
+   "why_tr": "Silah ve savunma sanayisi tedarik zincirlerinde çalışan ya da bu alanlara yazılım sağlayan mühendisler için, Ukrayna'ya silah üreten şirketlere yönelik fiziksel sabotaj ve istihbarat faaliyeti tehdidinin Avrupa'da genişlediğine işaret ediyor.",
+   "published": "2026-12-20T11:26:51+00:00",
+   "tags": []
+  },
+  {
+   "id": "3db32954",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 5,
+   "source": "TCMB: Yayınlar",
+   "via": "",
+   "url": "http://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES",
+   "title_orig": "2027 Para Politikası",
+   "title_tr": "2027 Para Politikası",
+   "summary_tr": "Kaynak metin yetersiz: maddede yalnızca başlık var, içerik verilmemiş. Bu nedenle belgenin kapsamı veya kararları hakkında bir şey söylenemiyor.",
+   "why_tr": "İçerik olmadığı için önemi değerlendirilemiyor; ilgili mühendisler için TCMB'nin yayınlanan belgesine doğrudan bakmak gerekir.",
+   "published": null,
+   "tags": []
+  },
+  {
+   "id": "fd24c310",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 4,
+   "source": "TCMB: Yayınlar",
+   "via": "",
+   "url": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/yayinlar/raporlar/enflasyon+raporu/2026/enflasyon+raporu+2026+-+iv",
+   "title_orig": "Enflasyon Raporu (2026-IV)",
+   "title_tr": "Enflasyon Raporu (2026-IV)",
+   "summary_tr": "Kaynak metin yetersiz: yalnızca TCMB'nin 2026-IV Enflasyon Raporu başlığı mevcut, rapora dair herhangi bir bulgu veya veri verilmemiş. Raporun içeriği hakkında çıkarım yapılamıyor.",
+   "why_tr": "İçerik bulunmadığından önemi belirlenemiyor; ayrıntılar için raporun kendisine başvurmak gerekir.",
+   "published": null,
+   "tags": []
+  },
+  {
+   "id": "f02b27ff",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 4,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/gundem/2027-yili-merkezi-yonetim-butcesi-tbmmde-kabul-edildi-haberi-851671",
+   "title_orig": "2027 Yılı Merkezi Yönetim Bütçesi TBMM'de kabul edildi",
+   "title_tr": "2027 Merkezi Yönetim Bütçesi TBMM Genel Kurulunda kabul edildi",
+   "summary_tr": "TBMM Genel Kurulu, 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi'ni ve 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi'ni kabul etti. Kaynak metin yalnızca bu kabul bilgisini içeriyor, bütçe rakamları veya ayrıntılar yer almıyor.",
+   "why_tr": "Kamu mali çerçevesi belirginleştiği için kamu projeleri veya Türkiye ekonomisine duyarlı işler yapan ekipler açısından arka plan bilgisi sağlar.",
+   "published": "2026-12-20T21:32:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "95688e5b",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 4,
+   "source": "TCMB: Basın Duyuruları",
+   "via": "",
+   "url": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-52",
+   "title_orig": "Makroihtiyati Çerçeveye İlişkin Basın Duyurusu (2026-52)",
+   "title_tr": "TCMB, TL mevduat zorunlu karşılıklarına ödenen faiz oranını yükseltti",
+   "summary_tr": "TCMB, makrofinansal istikrarı ve parasal aktarım mekanizmasını desteklemek için Türk lirası mevduat zorunlu karşılıklarına uygulanan faiz veya telafi ödemesi oranını, ağırlıklı ortalama fonlama maliyetinin yüzde 86'sından yüzde 90'ına çıkardı. Duyuru makroihtiyati çerçeve kapsamında yapıldı.",
+   "why_tr": "Finansal sektör veya bankacılık sistemleri üzerinde çalışan mühendisler için zorunlu karşılık düzenlemelerindeki değişiklik, ürün ve maliyet hesaplarını etkileyebilecek bir gelişme olarak izlenmeye değer.",
+   "published": null,
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "3db32954",
+  "e63296b6",
+  "fd24c310"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "stats": {
+  "feeds": 59,
+  "feed_errors": [
+   "Anafikir: 403 (tarayıcı taklidiyle de 403) https://anafikir.substack.com/feed",
+   "Dünya Trendleri: 403 (tarayıcı taklidiyle de 403) https://dunyatrendleri.substack.com/feed",
+   "Cem Gürdeniz: 403 (tarayıcı taklidiyle de 403) https://cemgurdenz.substack.com/feed",
+   "Middle East Politics: 403 (tarayıcı taklidiyle de 403) https://mideastpolitics.substack.com/feed",
+   "The Economist: Off the Charts: 403 (tarayıcı taklidiyle de 403) https://theeconomistoffthecharts.substack.com/feed",
+   "UAS Weekly: akış okunamadı: <unknown>:2:119: not well-formed (invalid token)",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 65,
+   "teknoloji": 12,
+   "jeopolitik": 1,
+   "ekonomi": 24,
+   "liderlik": 0,
+   "savunma": 59
+  },
+  "selected": 10,
+  "sources": {
+   "Air & Space Forces Magazine": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 18,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Dünya Gazetesi": {
+    "candidates": 15,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "Euromaidan Press": {
+    "candidates": 15,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.2
+   },
+   "European Security & Defence": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 9,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.5
+   },
+   "GitHub Trending: C#": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Hardware Plus": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval News": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SemiAnalysis": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "TCMB: Basın Duyuruları": {
+    "candidates": 4,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "TCMB: Yayınlar": {
+    "candidates": 4,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 4.0
+   },
+   "The Economist: Finance and economics": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   },
+   "The War Zone": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
