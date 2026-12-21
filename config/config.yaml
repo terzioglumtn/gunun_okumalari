@@ -127,9 +127,9 @@ feeds:
 
   # --- İş ve liderlik (günde 1 madde) ---
   # Inc. Türkiye (abonelikli): RSS adresi sayfa kaynağından bulundu; ön izlemeye dayalı kısa özet (kind: preview).
-  # Akışta yayın tarihi yok, havuz küçük ve dönüyor: 7 günlük pencere makaleleri 8-10 gün sonra tekrar getirdi
-  # (3 makale 2-3 kez yayınlandı). Bu yüzden bu kaynakta tekrar engeli 90 gün.
-  - {name: "Inc. Türkiye", topic: liderlik, kind: preview, seen_days: 90, url: "https://incturkiye.com/story-feeds"}
+  # 21 Aralık: 90 günlük tekrar engeli geri alındı (havuz tükendi, Liderlik boş kaldı). Varsayılan 7 gün:
+  # makaleler 8-10 gün sonra tekrar çıkabilir (bilinen ve kabul edilen durum).
+  - {name: "Inc. Türkiye", topic: liderlik, kind: preview, url: "https://incturkiye.com/story-feeds"}
   - {name: "Harvard Business Review", topic: liderlik, enabled: false, url: "https://feeds.hbr.org/harvardbusiness"}
   - {name: "MIT Sloan Management Review", topic: liderlik, enabled: false, url: "https://sloanreview.mit.edu/feed/"}
   - {name: "Inc.", topic: liderlik, enabled: false, url: "https://www.inc.com/rss"}
