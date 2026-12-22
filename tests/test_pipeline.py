@@ -606,3 +606,18 @@ def test_relative_feed_links_are_resolved(monkeypatch):
     items = collect.fetch_feed({"name": "TCMB", "topic": "ekonomi",
                                 "url": "https://tcmb.gov.tr/wps/wcm/connect/TR/RSS/Basin+Duyurulari"})
     assert [i.url for i in items] == ["https://tcmb.gov.tr/wps/wcm/connect/TR/Duyurular/Basin/2026/DUY2026-45"]
+
+
+def test_min_items_tops_up_with_base_floor_only():
+    class L:
+        def json(self, stage, system, prompt):
+            return [{"id": f"a{k}", "score": sc, "neden": "n"}
+                    for k, sc in enumerate([4, 4, 3, 3, 3, 3, 3, 3, 2, 2])]
+    items = [pipeline.Item(id=f"a{k}", topic="savunma", source="S", kind="article", url=f"https://e.com/{k}",
+                           title="t", snippet="s", published=None) for k in range(10)]
+    base = {"title": "S", "desc": "D", "min_score": 4}
+    assert [o["score"] for o in pipeline.select(L(), base, items, "i", 13)] == [4, 4]
+    got = pipeline.select(L(), {**base, "min_items": 7}, items, "i", 13)
+    assert [o["score"] for o in got] == [4, 4, 3, 3, 3, 3, 3]        # 2'ler hiçbir zaman eklenmez
+    got = pipeline.select(L(), {**base, "min_items": 12}, items, "i", 13)
+    assert len(got) == 8 and min(o["score"] for o in got) == 3

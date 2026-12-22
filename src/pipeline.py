@@ -115,7 +115,13 @@ def select(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
         SCORED[o["id"]] = max(o["score"], SCORED.get(o["id"], 0))
     if not must:  # kalite tabanı: zayıf maddeler sayıyı doldurmak için alınmaz
         floor = int(topic_cfg.get("min_score", MIN_SCORE))
-        out = [o for o in out if o["score"] >= floor]
+        strong = [o for o in out if o["score"] >= floor]
+        # min_items: konu tabanı (ör. 4) yüzünden madde sayısı min_items'ın altına düşerse, boşluk genel tabanı
+        # (MIN_SCORE, 3) geçen en iyi maddelerle tamamlanır. Genel tabanın altına hiçbir zaman inilmez.
+        need = int(topic_cfg.get("min_items", 0)) - len(strong)
+        if need > 0:
+            strong += [o for o in out if MIN_SCORE <= o["score"] < floor][:need]
+        out = strong
     return out[:n]
 
 
