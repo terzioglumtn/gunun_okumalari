@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+from dataclasses import replace
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -28,6 +29,7 @@ MIN_SCORE = 3        # bu puanın altındaki maddeler (repo hariç) yayımlanmaz
 # Kaynak istatistiği için çalışma boyunca toplanan izler (run.py okur ve sıfırlar)
 SCORED: dict[str, int] = {}   # LLM'in puan verdiği aday id -> puan (taban uygulanmadan önce)
 SKIPPED: set[str] = set()     # metni yetersiz bulunup atlanan aday id'leri
+MOVED: dict[str, list] = {}   # hedef konu -> başka konunun seçiminde oraya yönlendirilen adaylar (Item)
 SPARE = 3            # metni yetersiz çıkan maddelerin yerini almak için seçimden ek adaylar
 MIN_TEXT = 500       # makale için yeterli sayfa metni (karakter)
 MIN_TEXT_SHORT = 200 # depo ve soru-cevap türü için
@@ -91,6 +93,9 @@ def select(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
            "3 ve üzeri puanı yalnızca okunmaya gerçekten değer maddelere ver.\n")
         + "Kurallar:\n"
         + (REPO_RULES if must else "")
+        + (f"- YÖNLENDİRME: {topic_cfg['redirect']['rule']} Böyle bir adayı bu konu için seçme; "
+           'listeye "tasi": true alanıyla ekle (score yine ver).\n'
+           if topic_cfg.get("redirect") and not must else "")
         + 
         "- Aynı olayı anlatan birden çok aday varsa yalnızca en birincil kaynağı seç.\n"
         "- 'Zaten yayımlanan haberler' listesindeki bir olayı, farklı bir sitede veya farklı "
@@ -103,12 +108,16 @@ def select(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
         f"## Adaylar\n{json.dumps(cands, ensure_ascii=False)}"
     )
     picks = llm.json("select", SYSTEM, prompt)
-    valid = {i.id for i in items}
+    valid = {i.id: i for i in items}
+    target = (topic_cfg.get("redirect") or {}).get("to") if not must else None
     out, seen = [], set()
     for p in picks if isinstance(picks, list) else []:
         pid = p.get("id")
         if pid in valid and pid not in seen:
             seen.add(pid)
+            if target and p.get("tasi"):   # başka konuya ait: o konunun aday havuzuna aktarılır
+                MOVED.setdefault(target, []).append(replace(valid[pid], topic=target))
+                continue
             out.append({"id": pid, "score": int(p.get("score", 3)),
                         "neden": str(p.get("neden", ""))})
     for o in out:

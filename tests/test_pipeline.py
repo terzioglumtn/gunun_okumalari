@@ -621,3 +621,35 @@ def test_min_items_tops_up_with_base_floor_only():
     assert [o["score"] for o in got] == [4, 4, 3, 3, 3, 3, 3]        # 2'ler hiçbir zaman eklenmez
     got = pipeline.select(L(), {**base, "min_items": 12}, items, "i", 13)
     assert len(got) == 8 and min(o["score"] for o in got) == 3
+
+
+def test_redirect_moves_flagged_picks_to_target_topic():
+    pipeline.MOVED.clear()
+
+    class L:
+        def json(self, stage, system, prompt):
+            assert "YÖNLENDİRME: YZ haberleri" in prompt
+            return [{"id": "a0", "score": 4, "neden": "n", "tasi": True},
+                    {"id": "a1", "score": 4, "neden": "n"}]
+    items = [pipeline.Item(id=f"a{k}", topic="dotnet", source="Morning Dew", kind="article",
+                           url=f"https://e.com/{k}", title="t", snippet="s", published=None) for k in range(2)]
+    cfg = {"title": "Y", "desc": "D", "redirect": {"to": "teknoloji", "rule": "YZ haberleri teknolojiye."}}
+    got = pipeline.select(L(), cfg, items, "i", 5)
+    assert [o["id"] for o in got] == ["a1"]
+    moved = pipeline.MOVED["teknoloji"]
+    assert [m.id for m in moved] == ["a0"] and moved[0].topic == "teknoloji"
+    pipeline.MOVED.clear()
+
+
+def test_redirect_ignored_for_repo_selection():
+    pipeline.MOVED.clear()
+
+    class L:
+        def json(self, stage, system, prompt):
+            assert "YÖNLENDİRME" not in prompt
+            return [{"id": "a0", "score": 3, "neden": "n", "tasi": True}]
+    items = [pipeline.Item(id="a0", topic="dotnet", source="GH", kind="repo", url="https://github.com/o/r",
+                           title="o/r", snippet="s", published=None)]
+    cfg = {"title": "Y", "desc": "D", "redirect": {"to": "teknoloji", "rule": "x"}}
+    assert [o["id"] for o in pipeline.select(L(), cfg, items, "i", 1, must=True)] == ["a0"]
+    assert not pipeline.MOVED

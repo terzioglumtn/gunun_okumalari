@@ -107,10 +107,13 @@ def main() -> int:
 
     pipeline.SCORED.clear()
     pipeline.SKIPPED.clear()
+    pipeline.MOVED.clear()
     recent = load_recent_titles(data_dir, today, run["seen_days"])
     items: list[dict] = []
     for key, tcfg in cfg["topics"].items():
-        items += run_topic(llm, tcfg, candidates.get(key, []), interests, run["max_qa"],
+        # Önceki konuların seçiminde bu konuya yönlendirilen adaylar (redirect) havuza eklenir.
+        pool = candidates.get(key, []) + pipeline.MOVED.pop(key, [])
+        items += run_topic(llm, tcfg, pool, interests, run["max_qa"],
                            recent.get(key, []), run.get("max_medium", 3))
 
     # Aynı haber iki konuda çıkarsa yalnızca en yüksek puanlı kopya kalır.

@@ -40,6 +40,10 @@ topics:
       - "Design, DevOps and Methodology"
       - Mobile and Game Development
       - Screencasts and Videos
+    # 23 Aralık: Yazılım'a düşen YZ model/ürün haberleri Teknoloji'nin aday havuzuna aktarılır (madde bazlı).
+    redirect:
+      to: teknoloji
+      rule: "Yapay zekâ modeli, ürün ya da şirket duyurusu (yeni model sürümü, fiyat, ortaklık, YZ sektör haberi) ve YZ güvenliği haberleri Teknoloji ve Yapay Zeka konusuna aittir. Yazılım'da yalnızca yazılım geliştirme pratiğini doğrudan değiştiren YZ içerikleri (kodlama ajanlarıyla çalışma yöntemi, test, mimari, araç kullanımı) kalır."
     repo_slots: 1   # depo kutuları açık (makale kontenjanına ek); kutu başına adet repo_boxes'ta
     # Her kutu her gün kendi kaynağından 1 depo ZORUNLU seçer; aynı depo iki kutuda çıkmaz.
     repo_boxes:
@@ -95,22 +99,35 @@ feeds:
   - {name: "LOG", topic: teknoloji, cap: 5, url: "https://www.log.com.tr/feed/"}
   - {name: "Hardware Plus", topic: teknoloji, cap: 5, url: "https://hwp.com.tr/feed"}
   - {name: "Webtekno", topic: teknoloji, cap: 5, url: "https://www.webtekno.com/rss.xml"}
-  - {name: "The Economist: Science and technology", topic: teknoloji, kind: preview, cap: 5, url: "https://www.economist.com/science-and-technology/rss.xml"}
+  # 23 Aralık: ücretli; RSS özeti kısa, metin her gün yetersiz -> kapalı.
+  - {name: "The Economist: Science and technology", enabled: false, topic: teknoloji, kind: preview, cap: 5, url: "https://www.economist.com/science-and-technology/rss.xml"}
   - {name: "Yapay Bülten", lookback_hours: 168, topic: teknoloji, url: "https://bulten.yapaybulten.com/feed"}
-  - {name: "Anafikir", lookback_hours: 168, topic: teknoloji, url: "https://anafikir.substack.com/feed"}
-  - {name: "Dünya Trendleri", lookback_hours: 168, topic: teknoloji, url: "https://dunyatrendleri.substack.com/feed"}
-  - {name: "Cem Gürdeniz", lookback_hours: 168, topic: jeopolitik, url: "https://cemgurdenz.substack.com/feed"}
-  - {name: "Middle East Politics", lookback_hours: 168, topic: jeopolitik, url: "https://mideastpolitics.substack.com/feed"}
+  # 23 Aralık: Substack 21 Kasım'dan beri her gün 403 (GitHub Actions IP'si engelli) -> kapalı.
+  - {name: "Anafikir", enabled: false, lookback_hours: 168, topic: teknoloji, url: "https://anafikir.substack.com/feed"}
+  # 23 Aralık: Substack 21 Kasım'dan beri her gün 403 (GitHub Actions IP'si engelli) -> kapalı.
+  - {name: "Dünya Trendleri", enabled: false, lookback_hours: 168, topic: teknoloji, url: "https://dunyatrendleri.substack.com/feed"}
+  # --- Jeopolitik (23 Aralık): Substack dışı kaynaklar. Adresler web aramasıyla doğrulandı. ---
+  - {name: "War on the Rocks", topic: jeopolitik, cap: 6, url: "https://warontherocks.com/feed/"}
+  - {name: "Foreign Policy", topic: jeopolitik, cap: 8, url: "https://foreignpolicy.com/feed/"}
+  - {name: "ANKASAM", topic: jeopolitik, cap: 8, url: "https://www.ankasam.org/feed/?lang=en"}
+  - {name: "POLITICO Europe: Foreign Affairs", topic: jeopolitik, cap: 6, url: "http://www.politico.eu/section/foreign-affairs/feed/"}
+  # 23 Aralık: Substack 21 Kasım'dan beri her gün 403 (GitHub Actions IP'si engelli) -> kapalı.
+  - {name: "Cem Gürdeniz", enabled: false, lookback_hours: 168, topic: jeopolitik, url: "https://cemgurdenz.substack.com/feed"}
+  # 23 Aralık: Substack 21 Kasım'dan beri her gün 403 (GitHub Actions IP'si engelli) -> kapalı.
+  - {name: "Middle East Politics", enabled: false, lookback_hours: 168, topic: jeopolitik, url: "https://mideastpolitics.substack.com/feed"}
   - {name: "M. Serdar Kuzuloğlu Bülteni", lookback_hours: 168, topic: jeopolitik, url: "https://bulten.mserdark.com/feed"}
-  - {name: "The Economist: Off the Charts", lookback_hours: 168, topic: ekonomi, kind: preview, url: "https://theeconomistoffthecharts.substack.com/feed"}
+  # 23 Aralık: Substack 21 Kasım'dan beri her gün 403 (GitHub Actions IP'si engelli) -> kapalı.
+  - {name: "The Economist: Off the Charts", enabled: false, lookback_hours: 168, topic: ekonomi, kind: preview, url: "https://theeconomistoffthecharts.substack.com/feed"}
   # --- Ekonomi kaynakları (20 Aralık): dört alt alan. Adresler web aramasıyla doğrulandı; ilk çalıştırma log'una bakın. ---
   # Türkiye makro: TCMB resmi akışları (bağlantılar göreli; collect tamamlar). Düşük frekans -> 7 günlük pencere.
   - {name: "TCMB: Basın Duyuruları", lookback_hours: 168, topic: ekonomi, cap: 5, url: "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Basin+Duyurulari"}
-  - {name: "TCMB: Yayınlar", lookback_hours: 168, topic: ekonomi, cap: 5, url: "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Yayinlar"}
+  # 23 Aralık: yayınlar PDF, sayfa metni okunamıyor -> kapalı.
+  - {name: "TCMB: Yayınlar", enabled: false, lookback_hours: 168, topic: ekonomi, cap: 5, url: "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Yayinlar"}
   # Türkiye ekonomi + piyasalar: Dünya Gazetesi (yüksek hacim, genel haber de içerir) -> aday sınırı.
   - {name: "Dünya Gazetesi", topic: ekonomi, cap: 15, url: "https://www.dunya.com/rss"}
   # Küresel makro + piyasalar: Economist Finance & economics (ücretli -> ön izleme), Fed basın duyuruları.
-  - {name: "The Economist: Finance and economics", topic: ekonomi, kind: preview, cap: 5, url: "https://www.economist.com/finance-and-economics/rss.xml"}
+  # 23 Aralık: ücretli; RSS özeti kısa, metin her gün yetersiz -> kapalı.
+  - {name: "The Economist: Finance and economics", enabled: false, topic: ekonomi, kind: preview, cap: 5, url: "https://www.economist.com/finance-and-economics/rss.xml"}
   - {name: "Federal Reserve: Basın", topic: ekonomi, cap: 5, url: "https://www.federalreserve.gov/feeds/press_all.xml"}
   # Savunma ekonomisi: Defense News Kongre/bütçe kategorisi.
   - {name: "Defense News: Congress", topic: ekonomi, cap: 5, url: "https://www.defensenews.com/arc/outboundfeeds/rss/category/congress/?outputType=xml"}
