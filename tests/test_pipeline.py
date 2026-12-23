@@ -653,3 +653,64 @@ def test_redirect_ignored_for_repo_selection():
     cfg = {"title": "Y", "desc": "D", "redirect": {"to": "teknoloji", "rule": "x"}}
     assert [o["id"] for o in pipeline.select(L(), cfg, items, "i", 1, must=True)] == ["a0"]
     assert not pipeline.MOVED
+
+
+MIA_HTML = """<html><body><div class="liste">
+<div class="kart"><h2>FÜZYON ENERJİSİ VE TÜRKİYE İÇİN STRATEJİK YOL HARİTASI</h2><p>Raporu</p>
+<p>Füzyon araştırmalarındaki gelişmeler ve Türkiye.</p>
+<a href="yayin-fzyon-enerjisi-ve-trkiye-icin-stratejik-yol-haritasi-66.html">devamı</a></div>
+<div class="kart"><h2>İsrail Yayılmacılığının Anatomisi</h2><p>Raporu</p>
+<a href="https://mia.edu.tr/yayin-israil-yayilmaciliginin-anatomisi-65.html">devamı</a></div>
+<div class="kart"><h2>Eski Rapor</h2><a href="/yayin-eski-rapor-12.html">devamı</a></div>
+<a href="yayinlar-analizler-2.html">Analizler</a>
+</div></body></html>"""
+
+
+def test_parse_mia_titles_ids_and_min_id():
+    from src.collect import parse_mia
+    items = parse_mia({"name": "MİA: Raporlar", "topic": "rapor", "label": "Rapor", "min_id": 60}, MIA_HTML)
+    assert [i.url for i in items] == [
+        "https://mia.edu.tr/yayin-fzyon-enerjisi-ve-trkiye-icin-stratejik-yol-haritasi-66.html",
+        "https://mia.edu.tr/yayin-israil-yayilmaciliginin-anatomisi-65.html"]
+    assert items[0].title == "FÜZYON ENERJİSİ VE TÜRKİYE İÇİN STRATEJİK YOL HARİTASI"
+    assert items[1].title == "İsrail Yayılmacılığının Anatomisi"
+    assert items[0].published is None and "Tür: Rapor." in items[0].snippet and "Füzyon araştırmalarındaki" in items[0].snippet
+
+
+def test_long_summary_style_in_prompt():
+    seen = {}
+
+    class L:
+        def json(self, stage, system, prompt):
+            seen["p"] = prompt
+            return []
+    it = pipeline.Item(id="r1", topic="rapor", source="MİA", kind="article", url="https://mia.edu.tr/yayin-x-70.html",
+                       title="t", snippet="s", published=None)
+    pipeline.summarize(L(), [it], None, {"r1": "metin"}, "long")
+    assert "5-7 cümle" in seen["p"] and "Türkiye açısından" in seen["p"]
+    pipeline.summarize(L(), [it], None, {"r1": "metin"})
+    assert "2-3 cümle" in seen["p"]
+
+
+def test_weekly_topic_carried_until_next_compile(tmp_path):
+    import yaml
+    from src.render import render_all, ROOT
+    cfg = yaml.safe_load((ROOT / "config" / "config.yaml").read_text(encoding="utf-8"))
+    d = tmp_path / "data"; d.mkdir()
+    mk = lambda i, topic: {"id": f"abcdef{i:02d}", "topic": topic, "kind": "article", "score": 4, "source": "S",
+                           "via": None, "url": f"https://e.com/{i}", "title_orig": "T", "title_tr": f"Başlık {i}",
+                           "summary_tr": "Ilk. Ikinci.", "why_tr": "n", "published": None, "tags": []}
+    def write(date, no, items, weekly=None):
+        doc = {"date": date, "issue_no": no, "generated_at": f"{date}T05:00:00+00:00", "top_ids": [],
+               "items": items, "topics": ["dotnet"], "stats": {}}
+        if weekly is not None:
+            doc["weekly"] = weekly
+        (d / f"{date}.json").write_text(json.dumps(doc), encoding="utf-8")
+    write("2026-12-20", 1, [mk(1, "dotnet")])                                   # özellikten önce
+    write("2026-12-28", 2, [mk(2, "dotnet"), mk(3, "rapor")], {"rapor": "2026-12-28"})   # Pazartesi
+    write("2026-12-29", 3, [mk(4, "dotnet")])                                   # Salı: taşınır
+    out = tmp_path / "site"; render_all(cfg, d, out)
+    tue = (out / "index.html").read_text(encoding="utf-8")
+    assert "Rapor ve Analiz" in tue and "Başlık 3" in tue and "sonraki güncelleme 4 Ocak 2027" in tue
+    old = next(p for p in (out / "arsiv").rglob("*.html") if "2026-12-20" in p.name or "2026-12-20" in str(p))
+    assert "Rapor ve Analiz" not in old.read_text(encoding="utf-8")

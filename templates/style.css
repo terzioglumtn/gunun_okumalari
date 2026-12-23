@@ -1,7 +1,7 @@
 :root{
   --bg:#f7f7f5;--surface:#fff;--ink:#15181c;--muted:#5f6670;--line:#e6e6e2;--panel:#efefec;--accent:#1f5fbf;
   --radius:14px;--shadow:0 1px 2px rgba(20,24,30,.05),0 4px 16px rgba(20,24,30,.04);
-  --c-dotnet:#2f6fdb;--c-teknoloji:#7c4ddb;--c-savunma:#2e8a5a;--c-jeopolitik:#c0662a;--c-liderlik:#c2417a;--c-ekonomi:#b38a12;
+  --c-dotnet:#2f6fdb;--c-teknoloji:#7c4ddb;--c-savunma:#2e8a5a;--c-jeopolitik:#c0662a;--c-liderlik:#c2417a;--c-ekonomi:#b38a12;--c-rapor:#4a5a6a;
   --serif:"Iowan Old Style","Charter","Georgia",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
   color-scheme:light;
@@ -10,12 +10,12 @@
 :root[data-theme="dark"]{
   --bg:#0e1013;--surface:#16191e;--ink:#eceef1;--muted:#9aa2ab;--line:#262b32;--panel:#1b1f25;--accent:#8ab4f2;
   --shadow:0 1px 2px rgba(0,0,0,.3);
-  --c-dotnet:#6d9cf0;--c-teknoloji:#a588ef;--c-savunma:#5fbf8b;--c-jeopolitik:#e69560;--c-liderlik:#e879a8;--c-ekonomi:#d9b545;
+  --c-dotnet:#6d9cf0;--c-teknoloji:#a588ef;--c-savunma:#5fbf8b;--c-jeopolitik:#e69560;--c-liderlik:#e879a8;--c-ekonomi:#d9b545;--c-rapor:#9aacbf;
   color-scheme:dark}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0e1013;--surface:#16191e;--ink:#eceef1;--muted:#9aa2ab;--line:#262b32;--panel:#1b1f25;--accent:#8ab4f2;
   --shadow:0 1px 2px rgba(0,0,0,.3);
-  --c-dotnet:#6d9cf0;--c-teknoloji:#a588ef;--c-savunma:#5fbf8b;--c-jeopolitik:#e69560;--c-liderlik:#e879a8;--c-ekonomi:#d9b545;
+  --c-dotnet:#6d9cf0;--c-teknoloji:#a588ef;--c-savunma:#5fbf8b;--c-jeopolitik:#e69560;--c-liderlik:#e879a8;--c-ekonomi:#d9b545;--c-rapor:#9aacbf;
   color-scheme:dark}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -25,7 +25,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--sans);
 a{color:var(--accent);text-underline-offset:3px}
 [data-topic="dotnet"]{--c:var(--c-dotnet)}[data-topic="teknoloji"]{--c:var(--c-teknoloji)}
 [data-topic="savunma"]{--c:var(--c-savunma)}[data-topic="jeopolitik"]{--c:var(--c-jeopolitik)}
-[data-topic="liderlik"]{--c:var(--c-liderlik)}[data-topic="ekonomi"]{--c:var(--c-ekonomi)}
+[data-topic="liderlik"]{--c:var(--c-liderlik)}[data-topic="ekonomi"]{--c:var(--c-ekonomi)}[data-topic="rapor"]{--c:var(--c-rapor)}
+.weekly-note{margin:-4px 0 10px;font-size:13px}
 
 /* Üst çubuk */
 header{padding-top:18px}

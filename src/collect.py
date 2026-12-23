@@ -299,6 +299,57 @@ def parse_kume(feed: dict, html: str) -> list[Item]:
     return out
 
 
+_MIA_LINK = re.compile(r"(?:^|/)yayin-[a-z0-9-]+-(\d+)\.html$")
+
+
+def parse_mia(feed: dict, html: str) -> list[Item]:
+    """mia.edu.tr yayın listesi sayfaları (RSS ve tarih yok). Her yayın bir başlık + "devamı" bağlantısıdır:
+    https://mia.edu.tr/yayin-<slug>-<ID>.html. ID yayın sırasını verir; min_id altındakiler (eski arşiv) alınmaz.
+    Tarih olmadığından published=None; tekrar, akışın seen_days değeriyle engellenir."""
+    base = feed.get("base", "https://mia.edu.tr")
+    label = feed.get("label", "")
+    min_id = int(feed.get("min_id", 0))
+    soup = BeautifulSoup(html, "html.parser")
+    out: list[Item] = []
+    seen: set[int] = set()
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        m = _MIA_LINK.search(href)
+        if not m:
+            continue
+        pid = int(m.group(1))
+        if pid in seen or pid < min_id:
+            continue
+        url = href if href.startswith("http") else base.rstrip("/") + "/" + href.lstrip("/")
+        text = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        heading = a.find_previous(["h1", "h2", "h3", "h4", "h5"])
+        title = text if text and text.lower() not in ("devamı", "devami", "devamını oku") else ""
+        if not title and heading:
+            title = re.sub(r"\s+", " ", heading.get_text(" ", strip=True))
+        if not title:
+            continue
+        # Kartın gövdesinden kısa bir özet (başlık ile bağlantı arasındaki metin)
+        excerpt = ""
+        if heading:
+            parts = []
+            for sib in heading.find_all_next(string=True, limit=40):
+                if sib.find_parent("a") is a:
+                    break
+                t = sib.strip()
+                if t and t != title:
+                    parts.append(t)
+            excerpt = re.sub(r"\s+", " ", " ".join(parts))[:300]
+        seen.add(pid)
+        snippet = " ".join(x for x in [f"Tür: {label}." if label else "", excerpt] if x)
+        out.append(Item(id=item_id(url), topic=feed["topic"], source=feed["name"], kind=feed.get("kind", "article"),
+                        url=url, title=title, snippet=snippet, published=None))
+    out.sort(key=lambda i: -int(_MIA_LINK.search(i.url).group(1)))
+    print(f'mia "{feed["name"]}": {len(out)} yayın (min_id {min_id})', file=sys.stderr)
+    if not out and feed.get("require_links", False):
+        raise ValueError(f"MİA sayfası ayrıştırılamadı (sayfa {len(html)} karakter)")
+    return out
+
+
 _XML_BAD = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]")
 _BARE_AMP = re.compile(r"&(?!(?:#\d+|#x[0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);)")
 _ITEM = re.compile(r"<item\b.*?</item>", re.S | re.I)
@@ -332,6 +383,8 @@ def parse_feed_bytes(raw: bytes):
 def fetch_feed(feed: dict) -> list[Item]:
     if feed.get("html") == "kume":
         return parse_kume(feed, _read(feed["url"]).decode("utf-8", errors="replace"))
+    if feed.get("html") == "mia":
+        return parse_mia(feed, _read(feed["url"]).decode("utf-8", errors="replace"))
     if feed.get("html") == "trending":
         return parse_trending(feed, _read(feed["url"]).decode("utf-8", errors="replace"))
     parsed = parse_feed_bytes(_read(feed["url"]))

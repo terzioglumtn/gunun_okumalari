@@ -95,6 +95,13 @@ def main() -> int:
     today = now.astimezone(ZoneInfo(cfg["site"]["timezone"])).date()
     run = cfg["run"]
 
+    # Haftalık konular (weekly: 0=Pazartesi … 6=Pazar) yalnızca kendi günlerinde derlenir; diğer günler
+    # sayfada son derlemeleri gösterilir (render). O gün çalışmayan konuların akışları hiç okunmaz.
+    weekly_off = {k for k, t in cfg["topics"].items()
+                  if t.get("weekly") is not None and int(t["weekly"]) != today.weekday()}
+    weekly_today = [k for k, t in cfg["topics"].items()
+                    if t.get("weekly") is not None and k not in weekly_off]
+    cfg = {**cfg, "feeds": [f for f in cfg["feeds"] if f["topic"] not in weekly_off]}
     candidates, errors, n_feeds = collect(cfg, now, load_seen(data_dir, today, run.get("seen_days_max", 30)))
     for e in errors:
         print(f"UYARI okunamayan akış: {e}", file=sys.stderr)
@@ -111,6 +118,8 @@ def main() -> int:
     recent = load_recent_titles(data_dir, today, run["seen_days"])
     items: list[dict] = []
     for key, tcfg in cfg["topics"].items():
+        if key in weekly_off:
+            continue
         # Önceki konuların seçiminde bu konuya yönlendirilen adaylar (redirect) havuza eklenir.
         pool = candidates.get(key, []) + pipeline.MOVED.pop(key, [])
         items += run_topic(llm, tcfg, pool, interests, run["max_qa"],
@@ -129,7 +138,9 @@ def main() -> int:
     issue = {
         "date": str(today), "issue_no": next_issue_no(data_dir, today),
         "generated_at": now.isoformat(), "backend": backend,
-        "items": items, "top_ids": top_ids, "topics": list(cfg["topics"]),
+        "items": items, "top_ids": top_ids,
+        "topics": [k for k in cfg["topics"] if k not in weekly_off],
+        "weekly": {k: str(today) for k in weekly_today},   # bu sayıda derlenen haftalık konular
         "stats": {"feeds": n_feeds, "feed_errors": errors,
                   "candidates": {k: len(v) for k, v in candidates.items()},
                   "selected": len(items),

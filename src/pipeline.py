@@ -135,7 +135,7 @@ def select(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
 
 
 def summarize(llm: LLM, items: list[Item], tags: list[str] | None = None,
-              texts: dict[str, str] | None = None) -> dict[str, dict]:
+              texts: dict[str, str] | None = None, style: str | None = None) -> dict[str, dict]:
     """Seçilen maddelerin sayfa metnini okuyup Türkçe özetletir."""
     if not items:
         return {}
@@ -161,7 +161,10 @@ def summarize(llm: LLM, items: list[Item], tags: list[str] | None = None,
         "- Metin yetersizse bunu özette açıkça belirt ('kaynak metin yetersiz').\n"
         "- Kendi cümlelerinle yaz; kaynak metni kopyalama, alıntı yapma.\n"
         "- baslik_tr: doğal Türkçe başlık. Teknik terimleri ve ürün adlarını çevirme.\n"
-        "- ozet_tr: 2-3 cümle, olgu odaklı.\n"
+        + ("- ozet_tr: 5-7 cümle, üç bölümlü düz metin: önce ana tez, sonra temel bulgular ve öneriler, "
+           "en sonda Türkiye açısından anlamı. Rapor/analiz uzun olsa da yalnızca metne dayan.\n"
+           if style == "long" else "- ozet_tr: 2-3 cümle, olgu odaklı.\n")
+        + 
         "- neden_onemli: bir mühendis için neden önemli, tek cümle; abartma.\n"
         f"{tag_rule}"
         'Çıktı biçimi: [{"id": "...", "baslik_tr": "...", "ozet_tr": "...", '
@@ -246,7 +249,7 @@ def run_topic(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
         kept += ok
 
     tags = topic_cfg.get("tags")
-    summaries = summarize(llm, [by_id[p["id"]] for p in kept], tags, texts)
+    summaries = summarize(llm, [by_id[p["id"]] for p in kept], tags, texts, topic_cfg.get("summary"))
     out = []
     for p in kept:
         it = by_id[p["id"]]

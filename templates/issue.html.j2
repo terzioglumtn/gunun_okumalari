@@ -80,7 +80,8 @@
     <h2><span class="bar" data-topic="{{ g.key }}"></span>{{ g.title }}</h2>
     <span class="count">{{ g.entries|length }}{% if g.max %}<small>/{{ g.max }}</small>{% endif %}</span>
   </div>
-  {% if not g.entries %}<p class="empty">Bugün bu alanda eşiği geçen yazı çıkmadı.</p>{% endif %}
+  {% if g.note %}<p class="lede weekly-note">Haftalık bölüm · {{ g.note }}</p>{% endif %}
+  {% if not g.entries %}<p class="empty">{{ g.empty or "Bugün bu alanda eşiği geçen yazı çıkmadı." }}</p>{% endif %}
   {% if g.entries %}<div class="grid-items">{% for it in g.entries %}{{ compact(it, it.id in v.top_ids) }}{% endfor %}</div>{% endif %}
 </section>
 {% endfor %}

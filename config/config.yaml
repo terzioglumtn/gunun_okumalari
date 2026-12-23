@@ -10,7 +10,7 @@ site:
 run:
   lookback_hours: 48        # kaçırılan bir gün olursa öğe kaybolmasın diye geniş tutulur
   seen_days: 7              # son 7 günde yayınlanan bağlantılar tekrar seçilmez (kaynak başına seen_days ile değiştirilebilir)
-  seen_days_max: 90         # geçmiş taraması: en uzun seen_days bunu aşamaz
+  seen_days_max: 400        # geçmiş taraması: en uzun seen_days bunu aşamaz
   per_feed_cap: 20          # bir akıştan en fazla bu kadar yeni öğe adaya girer
   candidates_per_topic: 160 # LLM'e giden aday üst sınırı (maliyeti sınırlar)
   top_n: 3                  # "Önce bunlar" bölümü (minimum sürüm)
@@ -90,6 +90,13 @@ topics:
     short: "Ekonomi"          # menüdeki kısa ad
     desc: "Türkiye makroekonomisi (enflasyon, faiz, TCMB, bütçe); küresel makro (Fed, ECB, ticaret, emtia); savunma ve teknoloji ekonomisi (savunma bütçeleri, yarı iletken tedarik zinciri, yaptırımlar); piyasalar ve yatırım (fonlar, borsa, altın)"
     max_items: 4    # 20 Aralık: 2 -> 4 (dört alt alan). Doldurma yok, taban 3.
+  rapor:
+    title: "Rapor ve Analiz"
+    short: "Rapor"
+    desc: "Düşünce kuruluşlarının stratejik rapor, analiz ve görüş yazıları: güvenlik ve istihbarat, jeopolitik, savunma ve teknoloji politikası, enerji; özellikle Türkiye açısından değerlendirmeler"
+    max_items: 5
+    weekly: 0          # 23 Aralık: haftalık bölüm. Pazartesi derlenir, hafta boyunca aynı içerik gösterilir.
+    summary: long      # ana tez + bulgular + Türkiye açısından anlamı (5-7 cümle)
 feeds:
   # --- Substack (RSS: <yayın>/feed). Haftalık yayınlar: 7 günlük pencere (lookback_hours: 168). Ücretli ağırlıklı olanlar kind: preview (ön izlemeye dayalı kısa özet) ---
   - {name: "ByteByteGo", lookback_hours: 168, topic: dotnet, url: "https://blog.bytebytego.com/feed"}
@@ -131,18 +138,26 @@ feeds:
   - {name: "Federal Reserve: Basın", topic: ekonomi, cap: 5, url: "https://www.federalreserve.gov/feeds/press_all.xml"}
   # Savunma ekonomisi: Defense News Kongre/bütçe kategorisi.
   - {name: "Defense News: Congress", topic: ekonomi, cap: 5, url: "https://www.defensenews.com/arc/outboundfeeds/rss/category/congress/?outputType=xml"}
-  # Küme Vakfı: RSS yok, Substack pasif -> arşiv sayfası ayrıştırılır. Yayınlar başlık/türe göre alana dağıtılır.
+  # --- Rapor ve Analiz (haftalık, Pazartesi). Tekrar engeli 365 gün; pencere 7 gün. ---
+  # Küme Vakfı: RSS yok -> arşiv sayfası ayrıştırılır. 23 Aralık: günlük Teknoloji/Jeopolitik'ten bu bölüme taşındı.
   - name: "Küme Vakfı"
-    topic: teknoloji
+    topic: rapor
     html: kume
     lookback_hours: 168
+    seen_days: 365
     url: "https://kumevakfi.org/yayinlar"
     cap: 6
     types: [Blog, Bülten, Rapor]   # Dosya, sanat, etkinlik, duyuru alınmaz
-    routes:                        # alan, kartın program etiketine göre
-      - {program: "Güvenlik ve Strateji", topic: jeopolitik}
-      - {program: "Teknoloji ve Yapay Zeka", topic: teknoloji}
+    routes:                        # program etiketine göre
+      - {program: "Güvenlik ve Strateji", topic: rapor}
+      - {program: "Teknoloji ve Yapay Zeka", topic: rapor}
       - {topic: null}              # diğer programlar (ODAK, ArtıKÜME vb.) alınmaz
+  # Milli İstihbarat Akademisi: RSS ve tarih yok; yayın kimliği (ID) sırayı verir. min_id: 23 Aralık'taki en yeni
+  # yayınların altındaki arşiv alınmaz (ilk derlemede yalnızca en yeni birkaç yayın, sonrasında yalnızca yeniler).
+  - {name: "MİA: Raporlar", topic: rapor, html: mia, label: Rapor, min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-raporlar-1.html"}
+  - {name: "MİA: Analizler", topic: rapor, html: mia, label: Analiz, min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-analizler-2.html"}
+  - {name: "MİA: Görüşler", topic: rapor, html: mia, label: Görüş, min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-gorusler-3.html"}
+  - {name: "MİA: İstihbarat Tarihi Neşirleri", topic: rapor, html: mia, label: "İstihbarat tarihi neşri", min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-istihbarat-tarihi-nesirleri-6.html"}
 
   # --- İş ve liderlik (günde 1 madde) ---
   # Inc. Türkiye (abonelikli): RSS adresi sayfa kaynağından bulundu; ön izlemeye dayalı kısa özet (kind: preview).

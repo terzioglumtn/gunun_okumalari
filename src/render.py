@@ -62,7 +62,15 @@ def _local(ts: str, tz: ZoneInfo) -> str:
     return f"{tr_date(d.date())}, {d:%H:%M}"
 
 
-def _view(issue: dict, cfg: dict, tz: ZoneInfo) -> dict:
+def _weekly_source(issue: dict, key: str, issues: list[dict]) -> dict | None:
+    """Haftalık konu için bu sayıda ya da daha önceki en yakın sayıda yapılan derleme (yoksa None)."""
+    for iss in issues:                       # issues: yeniden eskiye sıralı
+        if iss["date"] <= issue["date"] and key in iss.get("weekly", {}):
+            return iss
+    return None
+
+
+def _view(issue: dict, cfg: dict, tz: ZoneInfo, issues: list[dict] | None = None) -> dict:
     """Şablona verilecek, konulara göre gruplanmış görünüm."""
     date = dt.date.fromisoformat(issue["date"])
     by_id = {i["id"]: i for i in issue["items"]}
@@ -94,6 +102,18 @@ def _view(issue: dict, cfg: dict, tz: ZoneInfo) -> dict:
     top = [by_id[i] for i in top_ids]
     groups = []
     for key, tcfg in cfg["topics"].items():
+        if tcfg.get("weekly") is not None:
+            src = _weekly_source(issue, key, issues or [issue])
+            if not src:
+                continue   # bu özellikten önceki sayılar
+            items = sorted((i for i in src["items"] if i["topic"] == key), key=lambda i: -i["score"])
+            d = dt.date.fromisoformat(src["date"])
+            nxt = d + dt.timedelta(days=7)
+            groups.append({"key": key, "title": tcfg["title"], "short": tcfg.get("short", tcfg["title"]),
+                           "entries": items, "max": tcfg.get("max_items"), "weekly": True,
+                           "note": f"{tr_date(d)} {tr_weekday(d)} derlendi · sonraki güncelleme {tr_date(nxt)}",
+                           "empty": "Bu hafta yeni rapor veya analiz yayımlanmadı."})
+            continue
         items = sorted((i for i in issue["items"] if i["topic"] == key and i["id"] not in repo_ids),
                        key=lambda i: -i["score"])
         # O gün çalışan alanlar boş kalsa da başlığıyla görünür (eski sayılarda yalnızca dolu alanlar).
@@ -114,7 +134,7 @@ def render_all(cfg: dict, data_dir: Path, out_dir: Path) -> None:
     tz = ZoneInfo(cfg["site"]["timezone"])
     env = _env()
     issues = load_issues(data_dir)
-    views = [_view(i, cfg, tz) for i in issues]
+    views = [_view(i, cfg, tz, issues) for i in issues]
 
     if out_dir.exists():
         shutil.rmtree(out_dir)
