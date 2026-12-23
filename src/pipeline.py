@@ -265,4 +265,6 @@ def run_topic(llm: LLM, topic_cfg: dict, items: list[Item], interests: str,
         })
         if it.id in box_of:
             out[-1]["box"] = box_of[it.id]
+        if getattr(it, "backlog", False):
+            out[-1]["backlog"] = True
     return out

@@ -112,7 +112,7 @@ def _view(issue: dict, cfg: dict, tz: ZoneInfo, issues: list[dict] | None = None
             groups.append({"key": key, "title": tcfg["title"], "short": tcfg.get("short", tcfg["title"]),
                            "entries": items, "max": tcfg.get("max_items"), "weekly": True,
                            "note": f"{tr_date(d)} {tr_weekday(d)} derlendi · sonraki güncelleme {tr_date(nxt)}",
-                           "empty": "Bu hafta yeni rapor veya analiz yayımlanmadı."})
+                           "empty": "Yeni ya da daha önce önerilmemiş rapor ve analiz kalmadı."})
             continue
         items = sorted((i for i in issue["items"] if i["topic"] == key and i["id"] not in repo_ids),
                        key=lambda i: -i["score"])

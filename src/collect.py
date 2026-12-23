@@ -7,7 +7,7 @@ import difflib
 import re
 import sys
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
@@ -44,6 +44,7 @@ class Item:
     snippet: str
     published: dt.datetime | None
     via: str = ""   # derleme kaynağı (ör. "Morning Dew"); boşsa doğrudan kaynak
+    backlog: bool = False   # pencere dışı, daha önce önerilmemiş eski yayın (backlog: true akışlarında)
 
 
 def _text(html: str, limit: int) -> str:
@@ -299,16 +300,21 @@ def parse_kume(feed: dict, html: str) -> list[Item]:
     return out
 
 
+MIA_MAX_ID: dict[str, int] = {}   # akış adı -> sayfada görülen en büyük yayın ID'si (haftalık durum için)
+_OLD = dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc)
 _MIA_LINK = re.compile(r"(?:^|/)yayin-[a-z0-9-]+-(\d+)\.html$")
 
 
 def parse_mia(feed: dict, html: str) -> list[Item]:
     """mia.edu.tr yayın listesi sayfaları (RSS ve tarih yok). Her yayın bir başlık + "devamı" bağlantısıdır:
-    https://mia.edu.tr/yayin-<slug>-<ID>.html. ID yayın sırasını verir; min_id altındakiler (eski arşiv) alınmaz.
-    Tarih olmadığından published=None; tekrar, akışın seen_days değeriyle engellenir."""
+    https://mia.edu.tr/yayin-<slug>-<ID>.html. Tarih yok; ID yayın sırasını verir.
+    _new_above (önceki haftalık derlemede görülen en büyük ID; yoksa new_from_id - 1) üstündeki yayınlar
+    "yeni" sayılır (published=None). Diğerleri eski yayındır: published çok eski bir tarihe konur, böylece
+    pencere dışında kalır ve backlog akışlarında arşiv adayı olur. min_id altı hiç alınmaz."""
     base = feed.get("base", "https://mia.edu.tr")
     label = feed.get("label", "")
     min_id = int(feed.get("min_id", 0))
+    new_above = int(feed.get("_new_above", int(feed.get("new_from_id", 1)) - 1))
     soup = BeautifulSoup(html, "html.parser")
     out: list[Item] = []
     seen: set[int] = set()
@@ -342,9 +348,12 @@ def parse_mia(feed: dict, html: str) -> list[Item]:
         seen.add(pid)
         snippet = " ".join(x for x in [f"Tür: {label}." if label else "", excerpt] if x)
         out.append(Item(id=item_id(url), topic=feed["topic"], source=feed["name"], kind=feed.get("kind", "article"),
-                        url=url, title=title, snippet=snippet, published=None))
+                        url=url, title=title, snippet=snippet, published=None if pid > new_above else _OLD))
     out.sort(key=lambda i: -int(_MIA_LINK.search(i.url).group(1)))
-    print(f'mia "{feed["name"]}": {len(out)} yayın (min_id {min_id})', file=sys.stderr)
+    if seen:
+        MIA_MAX_ID[feed["name"]] = max(seen)
+    print(f'mia "{feed["name"]}": {len(out)} yayın, yeni (ID>{new_above}): '
+          f'{sum(1 for i in out if i.published is None)}', file=sys.stderr)
     if not out and feed.get("require_links", False):
         raise ValueError(f"MİA sayfası ayrıştırılamadı (sayfa {len(html)} karakter)")
     return out
@@ -444,16 +453,22 @@ def collect(cfg: dict, now: dt.datetime, seen_urls):
             errors.append(f'{feed["name"]}: {exc}')
             continue
         days = feed.get("seen_days", run["seen_days"])
-        fresh = [i for i in items
-                 if (i.published is None or i.published >= f_since)
-                 and not _is_seen(i.url, seen_urls, days)]
-        fresh.sort(key=lambda i: i.published or now, reverse=True)
+        unseen = [i for i in items if not _is_seen(i.url, seen_urls, days)]
+        fresh = [i for i in unseen if i.published is None or i.published >= f_since]
+        if feed.get("backlog"):
+            # Pencere dışı ama hiç önerilmemiş eski yayınlar: yeni yayınlar yetmezse kullanılmak üzere (en yeniden eskiye)
+            old = [replace(i, backlog=True) for i in unseen if i not in fresh]
+            old.sort(key=lambda i: i.published or _OLD, reverse=True)
+            fresh = fresh + old[:feed.get("backlog_cap", 10)]
+        fresh.sort(key=lambda i: (not i.backlog, i.published or now), reverse=True)
         if feed.get("roundup"):
             fresh = spread_by_section(fresh)
         cap = feed.get("cap", run["per_feed_cap"])  # derleme akışları için daha yüksek olabilir
         # Bir akış birden çok konuya dağıtabilir (routes); her konu kendi listesini alır.
         for topic in dict.fromkeys(i.topic for i in fresh) or [feed["topic"]]:
-            per_topic.setdefault(topic, []).append([i for i in fresh if i.topic == topic][:cap])
+            mine = [i for i in fresh if i.topic == topic]
+            per_topic.setdefault(topic, []).append([i for i in mine if not i.backlog][:cap]
+                                                   + [i for i in mine if i.backlog])
 
     candidates: dict[str, list[Item]] = {}
     for topic, lists in per_topic.items():

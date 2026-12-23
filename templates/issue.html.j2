@@ -23,6 +23,7 @@
 <details class="item{{ ' featured' if featured }}" id="m-{{ it.id }}" data-topic="{{ it.topic }}">
   <summary>
     {% if featured %}<span class="star">★ Önce Bunlar'da</span>{% endif %}
+    {% if it.backlog %}<span class="star archive">Arşivden</span>{% endif %}
     {{ meta(it) }}
     <span class="t">{{ it.title_tr }}</span>
     <span class="teaser">{{ it.summary_tr|teaser }}</span>

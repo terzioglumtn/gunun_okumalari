@@ -145,6 +145,8 @@ feeds:
     html: kume
     lookback_hours: 168
     seen_days: 365
+    backlog: true                  # yeni yayın yetmezse daha önce önerilmemiş eski yayınlar
+    backlog_cap: 10
     url: "https://kumevakfi.org/yayinlar"
     cap: 6
     types: [Blog, Bülten, Rapor]   # Dosya, sanat, etkinlik, duyuru alınmaz
@@ -152,12 +154,13 @@ feeds:
       - {program: "Güvenlik ve Strateji", topic: rapor}
       - {program: "Teknoloji ve Yapay Zeka", topic: rapor}
       - {topic: null}              # diğer programlar (ODAK, ArtıKÜME vb.) alınmaz
-  # Milli İstihbarat Akademisi: RSS ve tarih yok; yayın kimliği (ID) sırayı verir. min_id: 23 Aralık'taki en yeni
-  # yayınların altındaki arşiv alınmaz (ilk derlemede yalnızca en yeni birkaç yayın, sonrasında yalnızca yeniler).
-  - {name: "MİA: Raporlar", topic: rapor, html: mia, label: Rapor, min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-raporlar-1.html"}
-  - {name: "MİA: Analizler", topic: rapor, html: mia, label: Analiz, min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-analizler-2.html"}
-  - {name: "MİA: Görüşler", topic: rapor, html: mia, label: Görüş, min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-gorusler-3.html"}
-  - {name: "MİA: İstihbarat Tarihi Neşirleri", topic: rapor, html: mia, label: "İstihbarat tarihi neşri", min_id: 64, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-istihbarat-tarihi-nesirleri-6.html"}
+  # Milli İstihbarat Akademisi: RSS ve tarih yok; yayın kimliği (ID) sırayı verir. "Yeni" = önceki Pazartesi
+  # derlemesinde görülen en büyük ID'nin üstü (ilk derlemede new_from_id ve üstü). backlog: yeniler kontenjanı
+  # doldurmazsa boşluk daha önce önerilmemiş eski yayınlarla tamamlanır (kart üzerinde "Arşivden").
+  - {name: "MİA: Raporlar", topic: rapor, html: mia, label: Rapor, new_from_id: 64, backlog: true, backlog_cap: 10, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-raporlar-1.html"}
+  - {name: "MİA: Analizler", topic: rapor, html: mia, label: Analiz, new_from_id: 64, backlog: true, backlog_cap: 10, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-analizler-2.html"}
+  - {name: "MİA: Görüşler", topic: rapor, html: mia, label: Görüş, new_from_id: 64, backlog: true, backlog_cap: 10, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-gorusler-3.html"}
+  - {name: "MİA: İstihbarat Tarihi Neşirleri", topic: rapor, html: mia, label: "İstihbarat tarihi neşri", new_from_id: 64, backlog: true, backlog_cap: 10, seen_days: 365, cap: 5, url: "https://mia.edu.tr/yayinlar-istihbarat-tarihi-nesirleri-6.html"}
 
   # --- İş ve liderlik (günde 1 madde) ---
   # Inc. Türkiye (abonelikli): RSS adresi sayfa kaynağından bulundu; ön izlemeye dayalı kısa özet (kind: preview).

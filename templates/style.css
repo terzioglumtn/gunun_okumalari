@@ -26,6 +26,7 @@ a{color:var(--accent);text-underline-offset:3px}
 [data-topic="dotnet"]{--c:var(--c-dotnet)}[data-topic="teknoloji"]{--c:var(--c-teknoloji)}
 [data-topic="savunma"]{--c:var(--c-savunma)}[data-topic="jeopolitik"]{--c:var(--c-jeopolitik)}
 [data-topic="liderlik"]{--c:var(--c-liderlik)}[data-topic="ekonomi"]{--c:var(--c-ekonomi)}[data-topic="rapor"]{--c:var(--c-rapor)}
+.star.archive{color:var(--muted)}
 .weekly-note{margin:-4px 0 10px;font-size:13px}
 
 /* Üst çubuk */

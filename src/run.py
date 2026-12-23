@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
+from . import collect as collect_mod
 from .collect import collect
 from .llm import LLM
 from . import pipeline
@@ -101,7 +102,18 @@ def main() -> int:
                   if t.get("weekly") is not None and int(t["weekly"]) != today.weekday()}
     weekly_today = [k for k, t in cfg["topics"].items()
                     if t.get("weekly") is not None and k not in weekly_off]
-    cfg = {**cfg, "feeds": [f for f in cfg["feeds"] if f["topic"] not in weekly_off]}
+    # MİA'da tarih yok: "yeni" = önceki haftalık derlemede görülen en büyük ID'nin üstü.
+    prev_state = next((json.loads(p.read_text(encoding="utf-8")).get("weekly_state", {})
+                       for p in sorted(data_dir.glob("20??-??-??.json"), reverse=True)
+                       if p.stem < str(today) and "weekly_state" in json.loads(p.read_text(encoding="utf-8"))), {})
+    feeds = []
+    for f in cfg["feeds"]:
+        if f["topic"] in weekly_off:
+            continue
+        if f.get("html") == "mia" and f["name"] in prev_state.get("mia_max_id", {}):
+            f = {**f, "_new_above": prev_state["mia_max_id"][f["name"]]}
+        feeds.append(f)
+    cfg = {**cfg, "feeds": feeds}
     candidates, errors, n_feeds = collect(cfg, now, load_seen(data_dir, today, run.get("seen_days_max", 30)))
     for e in errors:
         print(f"UYARI okunamayan akış: {e}", file=sys.stderr)
@@ -122,8 +134,16 @@ def main() -> int:
             continue
         # Önceki konuların seçiminde bu konuya yönlendirilen adaylar (redirect) havuza eklenir.
         pool = candidates.get(key, []) + pipeline.MOVED.pop(key, [])
-        items += run_topic(llm, tcfg, pool, interests, run["max_qa"],
-                           recent.get(key, []), run.get("max_medium", 3))
+        fresh = [i for i in pool if not i.backlog]
+        got = run_topic(llm, tcfg, fresh, interests, run["max_qa"],
+                        recent.get(key, []), run.get("max_medium", 3))
+        # Yeni yayınlar kontenjanı doldurmadıysa boşluk, daha önce önerilmemiş eski yayınlarla tamamlanır.
+        room = tcfg["max_items"] - len(got)
+        old = [i for i in pool if i.backlog]
+        if room > 0 and old:
+            got += run_topic(llm, {**tcfg, "max_items": room}, old, interests, run["max_qa"],
+                             recent.get(key, []), run.get("max_medium", 3))
+        items += got
 
     # Aynı haber iki konuda çıkarsa yalnızca en yüksek puanlı kopya kalır.
     best: dict[str, dict] = {}
@@ -141,6 +161,8 @@ def main() -> int:
         "items": items, "top_ids": top_ids,
         "topics": [k for k in cfg["topics"] if k not in weekly_off],
         "weekly": {k: str(today) for k in weekly_today},   # bu sayıda derlenen haftalık konular
+        **({"weekly_state": {"mia_max_id": {**prev_state.get("mia_max_id", {}), **collect_mod.MIA_MAX_ID}}}
+           if weekly_today else {}),
         "stats": {"feeds": n_feeds, "feed_errors": errors,
                   "candidates": {k: len(v) for k, v in candidates.items()},
                   "selected": len(items),

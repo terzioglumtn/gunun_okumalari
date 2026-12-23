@@ -707,10 +707,49 @@ def test_weekly_topic_carried_until_next_compile(tmp_path):
             doc["weekly"] = weekly
         (d / f"{date}.json").write_text(json.dumps(doc), encoding="utf-8")
     write("2026-12-20", 1, [mk(1, "dotnet")])                                   # özellikten önce
-    write("2026-12-28", 2, [mk(2, "dotnet"), mk(3, "rapor")], {"rapor": "2026-12-28"})   # Pazartesi
+    write("2026-12-28", 2, [mk(2, "dotnet"), mk(3, "rapor"), {**mk(5, "rapor"), "backlog": True}],
+          {"rapor": "2026-12-28"})   # Pazartesi
     write("2026-12-29", 3, [mk(4, "dotnet")])                                   # Salı: taşınır
     out = tmp_path / "site"; render_all(cfg, d, out)
     tue = (out / "index.html").read_text(encoding="utf-8")
     assert "Rapor ve Analiz" in tue and "Başlık 3" in tue and "sonraki güncelleme 4 Ocak 2027" in tue
+    assert "Arşivden" in tue
     old = next(p for p in (out / "arsiv").rglob("*.html") if "2026-12-20" in p.name or "2026-12-20" in str(p))
     assert "Rapor ve Analiz" not in old.read_text(encoding="utf-8")
+
+
+def test_parse_mia_splits_new_and_old_by_id():
+    from src.collect import parse_mia, MIA_MAX_ID
+    items = parse_mia({"name": "MİA: Raporlar", "topic": "rapor", "_new_above": 65}, MIA_HTML)
+    by_id = {i.url.rsplit("-", 1)[1]: i for i in items}
+    assert by_id["66.html"].published is None                 # yeni
+    assert by_id["65.html"].published.year == 2000            # eski -> pencere dışı
+    assert MIA_MAX_ID["MİA: Raporlar"] == 66
+
+
+def test_collect_backlog_keeps_unseen_old_items_after_fresh(monkeypatch):
+    from src import collect as C
+    now = dt.datetime(2026, 12, 28, 5, tzinfo=dt.timezone.utc)
+    mk = lambda n, days, url=None: C.Item(id=f"k{n}", topic="rapor", source="Küme", kind="article",
+                                          url=url or f"https://kumevakfi.org/y{n}", title=f"t{n}", snippet="s",
+                                          published=now - dt.timedelta(days=days))
+    monkeypatch.setattr(C, "fetch_feed", lambda f: [mk(1, 2), mk(2, 30), mk(3, 60), mk(4, 90)])
+    cfg = {"run": {"lookback_hours": 48, "seen_days": 7, "per_feed_cap": 6, "candidates_per_topic": 40},
+           "feeds": [{"name": "Küme", "topic": "rapor", "url": "x", "lookback_hours": 168, "seen_days": 365,
+                      "backlog": True, "backlog_cap": 10}]}
+    seen = {C.canon_url("https://kumevakfi.org/y3"): 50}     # 50 gün önce önerilmiş
+    cands, errors, _ = C.collect(cfg, now, seen)
+    got = [(i.id, i.backlog) for i in cands["rapor"]]
+    assert got == [("k1", False), ("k2", True), ("k4", True)]
+
+
+def test_collect_without_backlog_drops_old_items(monkeypatch):
+    from src import collect as C
+    now = dt.datetime(2026, 12, 28, 5, tzinfo=dt.timezone.utc)
+    old = C.Item(id="o", topic="rapor", source="K", kind="article", url="https://e.com/o", title="t",
+                 snippet="s", published=now - dt.timedelta(days=30))
+    monkeypatch.setattr(C, "fetch_feed", lambda f: [old])
+    cfg = {"run": {"lookback_hours": 48, "seen_days": 7, "per_feed_cap": 6, "candidates_per_topic": 40},
+           "feeds": [{"name": "K", "topic": "rapor", "url": "x"}]}
+    cands, _, _ = C.collect(cfg, now, {})
+    assert cands.get("rapor", []) == []
