@@ -86,13 +86,14 @@ def source_stats(candidates: dict, items: list[dict], scored: dict, skipped: set
     return dict(sorted(rows.items()))
 
 
-def main() -> int:
-    cfg = yaml.safe_load((ROOT / "config" / "config.yaml").read_text(encoding="utf-8"))
-    interests = (ROOT / "config" / "interests.md").read_text(encoding="utf-8")
-    data_dir = ROOT / "data"
+def main(now: dt.datetime | None = None, root: Path | None = None) -> int:
+    root = root or ROOT
+    cfg = yaml.safe_load((root / "config" / "config.yaml").read_text(encoding="utf-8"))
+    interests = (root / "config" / "interests.md").read_text(encoding="utf-8")
+    data_dir = root / "data"
     data_dir.mkdir(exist_ok=True)
 
-    now = dt.datetime.now(dt.timezone.utc)
+    now = now or dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(ZoneInfo(cfg["site"]["timezone"])).date()
     run = cfg["run"]
 
@@ -106,6 +107,8 @@ def main() -> int:
     prev_state = next((json.loads(p.read_text(encoding="utf-8")).get("weekly_state", {})
                        for p in sorted(data_dir.glob("20??-??-??.json"), reverse=True)
                        if p.stem < str(today) and "weekly_state" in json.loads(p.read_text(encoding="utf-8"))), {})
+    prev_deferred = set(prev_state.get("deferred", []))
+    deferred_out: list[str] = []
     feeds = []
     for f in cfg["feeds"]:
         if f["topic"] in weekly_off:
@@ -138,11 +141,18 @@ def main() -> int:
         got = run_topic(llm, tcfg, fresh, interests, run["max_qa"],
                         recent.get(key, []), run.get("max_medium", 3))
         # Yeni yayınlar kontenjanı doldurmadıysa boşluk, daha önce önerilmemiş eski yayınlarla tamamlanır.
-        room = tcfg["max_items"] - len(got)
+        # Öncelik: önceki haftalarda yeni olarak aday olup seçilemeyenler (ertelenenler), sonra diğer arşiv.
         old = [i for i in pool if i.backlog]
-        if room > 0 and old:
-            got += run_topic(llm, {**tcfg, "max_items": room}, old, interests, run["max_qa"],
-                             recent.get(key, []), run.get("max_medium", 3))
+        for tier in ([i for i in old if canon_url(i.url) in prev_deferred],
+                     [i for i in old if canon_url(i.url) not in prev_deferred]):
+            room = tcfg["max_items"] - len(got)
+            if room > 0 and tier:
+                got += run_topic(llm, {**tcfg, "max_items": room}, tier, interests, run["max_qa"],
+                                 recent.get(key, []), run.get("max_medium", 3))
+        if key in weekly_today:   # bu hafta yeni olup seçilemeyenler bir sonraki haftanın önceliği olur
+            published = {canon_url(g["url"]) for g in got}
+            deferred_out.extend(u for u in dict.fromkeys(
+                [*prev_deferred, *(canon_url(i.url) for i in fresh)]) if u not in published)
         items += got
 
     # Aynı haber iki konuda çıkarsa yalnızca en yüksek puanlı kopya kalır.
@@ -161,7 +171,8 @@ def main() -> int:
         "items": items, "top_ids": top_ids,
         "topics": [k for k in cfg["topics"] if k not in weekly_off],
         "weekly": {k: str(today) for k in weekly_today},   # bu sayıda derlenen haftalık konular
-        **({"weekly_state": {"mia_max_id": {**prev_state.get("mia_max_id", {}), **collect_mod.MIA_MAX_ID}}}
+        **({"weekly_state": {"mia_max_id": {**prev_state.get("mia_max_id", {}), **collect_mod.MIA_MAX_ID},
+                             "deferred": list(dict.fromkeys(deferred_out))[-40:]}}
            if weekly_today else {}),
         "stats": {"feeds": n_feeds, "feed_errors": errors,
                   "candidates": {k: len(v) for k, v in candidates.items()},
@@ -170,7 +181,7 @@ def main() -> int:
     }
     (data_dir / f"{today}.json").write_text(
         json.dumps(issue, ensure_ascii=False, indent=1), encoding="utf-8")
-    render_all(cfg, data_dir, ROOT / "site")
+    render_all(cfg, data_dir, root / "site")
     print(f"Sayı {issue['issue_no']} ({today}): {len(items)} madde, "
           f"{len(errors)} akış hatası, backend={backend}")
     return 0

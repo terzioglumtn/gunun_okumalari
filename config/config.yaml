@@ -94,7 +94,7 @@ topics:
     title: "Rapor ve Analiz"
     short: "Rapor"
     desc: "Düşünce kuruluşlarının stratejik rapor, analiz ve görüş yazıları: güvenlik ve istihbarat, jeopolitik, savunma ve teknoloji politikası, enerji; özellikle Türkiye açısından değerlendirmeler"
-    max_items: 5
+    max_items: 3       # 23 Aralık: 5 -> 3 (uzun içerikler; haftada 1-2 tam okuma, 1-2 özet)
     weekly: 0          # 23 Aralık: haftalık bölüm. Pazartesi derlenir, hafta boyunca aynı içerik gösterilir.
     summary: long      # ana tez + bulgular + Türkiye açısından anlamı (5-7 cümle)
 feeds:

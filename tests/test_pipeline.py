@@ -753,3 +753,45 @@ def test_collect_without_backlog_drops_old_items(monkeypatch):
            "feeds": [{"name": "K", "topic": "rapor", "url": "x"}]}
     cands, _, _ = C.collect(cfg, now, {})
     assert cands.get("rapor", []) == []
+
+
+def test_weekly_run_prioritizes_deferred_then_other_archive(tmp_path, monkeypatch):
+    import yaml
+    from src import run as R
+    from src import collect as C
+    (tmp_path / "config").mkdir(); (tmp_path / "data").mkdir()
+    cfg = {"site": {"timezone": "Europe/Istanbul"}, "llm": {"backend": "x", "select_model": "a", "summarize_model": "b"},
+           "run": {"lookback_hours": 48, "seen_days": 7, "seen_days_max": 400, "max_feed_failure_ratio": 1.0,
+                   "max_qa": 3, "top_n": 3, "per_feed_cap": 6, "candidates_per_topic": 40},
+           "topics": {"rapor": {"title": "Rapor ve Analiz", "desc": "d", "max_items": 3, "weekly": 0}},
+           "feeds": [{"name": "Küme", "topic": "rapor", "url": "x", "backlog": True}]}
+    (tmp_path / "config" / "config.yaml").write_text(yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
+    (tmp_path / "config" / "interests.md").write_text("i", encoding="utf-8")
+    mk = lambda n, backlog: C.Item(id=f"k{n}", topic="rapor", source="Küme", kind="article",
+                                   url=f"https://kumevakfi.org/y{n}", title=f"t{n}", snippet="s",
+                                   published=None, backlog=backlog)
+    # Geçen Pazartesi: y2 yeni olarak aday olmuş ama seçilmemiş (ertelenmiş)
+    (tmp_path / "data" / "2026-12-21.json").write_text(json.dumps(
+        {"date": "2026-12-21", "issue_no": 1, "generated_at": "2026-12-21T05:00:00+00:00", "items": [], "top_ids": [],
+         "weekly": {"rapor": "2026-12-21"}, "weekly_state": {"mia_max_id": {}, "deferred": ["https://kumevakfi.org/y2"]}}),
+        encoding="utf-8")
+    pool = [mk(1, False), mk(3, True), mk(2, True), mk(4, True)]
+    monkeypatch.setattr(R, "collect", lambda cfg, now, seen: ({"rapor": pool}, [], 1))
+    monkeypatch.setattr(R, "LLM", lambda *a: None)
+    calls = []
+
+    def fake_run_topic(llm, tcfg, items, *a, **k):
+        calls.append([i.id for i in items])
+        return [{"id": i.id, "topic": "rapor", "url": i.url, "score": 3, "kind": "article", "source": "Küme",
+                 "via": None, "title_orig": i.title, "title_tr": i.title, "summary_tr": "Ö.", "why_tr": "n",
+                 "published": None, "tags": [], **({"backlog": True} if i.backlog else {})}
+                for i in items[:tcfg["max_items"]]]
+    monkeypatch.setattr(R, "run_topic", fake_run_topic)
+    monkeypatch.setattr(R, "source_stats", lambda *a, **k: {}, raising=False)
+    now = dt.datetime(2026, 12, 28, 5, tzinfo=dt.timezone.utc)   # Pazartesi
+    assert R.main(now=now, root=tmp_path) == 0
+    assert calls == [["k1"], ["k2"], ["k3", "k4"]]        # yeniler, ertelenen, diğer arşiv
+    issue = json.loads((tmp_path / "data" / "2026-12-28.json").read_text(encoding="utf-8"))
+    assert [i["id"] for i in issue["items"]] == ["k1", "k2", "k3"]
+    assert issue["weekly"] == {"rapor": "2026-12-28"}
+    assert "https://kumevakfi.org/y1" not in issue["weekly_state"]["deferred"]
