@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-27",
+ "issue_no": 40,
+ "generated_at": "2026-12-27T04:56:13.652700+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "a13ff710",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/israr-kundi/developer-id-certificate-1-february-2027-fix-it-4c3b",
+   "title_orig": "Developer ID certificate 1 February 2027: fix it",
+   "title_tr": "Developer ID sertifikası 1 Şubat 2027'de geçersiz oluyor: nasıl düzeltilir",
+   "summary_tr": "Apple, orijinal Developer ID Certification Authority'den verilen sertifikaların 1 Şubat 2027'de çalışmayı bırakacağını duyurdu. Bu sertifikayla imzalanmış .pkg dosyaları o tarihten sonra kurulmayacak ve eski sertifikayla yeni imzalama da yapılamayacak. Güvenli zaman damgasıyla imzalanıp notarize edilmiş mevcut yazılımlar çalışmaya devam edecek. Sertifikanın hangi otoriteden geldiği Keychain Access'te Issuer Name altındaki Organizational Unit alanından anlaşılıyor. Yenisi G2 Sub-CA seçilerek Account Holder tarafından oluşturulmalı. Yeni sertifikalar bir yıl geçerli olduğu için her yıl yenilenmeli, ayrıca hâlâ dağıttığınız .pkg dosyaları yeniden imzalanmalı.",
+   "why_tr": "Mac için Developer ID ile imzalı .pkg dağıtıyorsanız, süre dolmadan yeniden imzalamazsanız kullanıcılar kurulum yapamaz.",
+   "published": "2026-12-27T04:48:47+00:00",
+   "tags": [
+    "Mobile and Game Development",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "76bc2204",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/mlflow/mlflow",
+   "title_orig": "mlflow/mlflow",
+   "title_tr": "mlflow/mlflow: ajan, LLM ve ML modelleri için açık kaynak AI mühendisliği platformu",
+   "summary_tr": "MLflow, ajanlar, LLM'ler ve ML modelleri için hata ayıklama, değerlendirme, izleme ve optimizasyon sağlayan açık kaynaklı bir platform. Tracing, değerlendirme, prompt yönetimi ve AI Gateway gibi özellikleri sunuyor. Docker, Kubernetes veya herhangi bir bulutta kendi altyapınızda çalıştırılabiliyor. Python, TypeScript/JavaScript ve Java dahil birçok dili destekliyor, OpenTelemetry ve MCP ile entegre çalışıyor. 60'tan fazla framework için tek satırla otomatik tracing sunuyor.",
+   "why_tr": "Üretimdeki LLM uygulamalarını ve ajanları gözlemlemek ve değerlendirmek için satıcıdan bağımsız, kendi sunucunuzda çalıştırabileceğiniz bir seçenek sunuyor.",
+   "published": null,
+   "tags": [
+    "AI",
+    "Python"
+   ],
+   "box": "genel"
+  },
+  {
+   "id": "753d814f",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending: C#",
+   "via": "",
+   "url": "https://github.com/microsoft/microsoft-ui-reactor",
+   "title_orig": "microsoft/microsoft-ui-reactor",
+   "title_tr": "microsoft/microsoft-ui-reactor: WinUI için saf C# ile bildirimsel arayüz çerçevesi",
+   "summary_tr": "Reactor, WinUI için XAML, veri bağlama ve view model olmadan, arayüzü durumun bir fonksiyonu olarak C# ile tanımlamayı sağlayan deneysel bir çerçeve. Durum değiştiğinde yeni ve eski tanımı karşılaştırıp yalnızca değişen WinUI kontrollerini güncelliyor; ekrandaki her kontrol gerçek bir WinUI kontrolü. Windows 10 (1809) veya Windows 11, .NET 10 SDK ve Windows App Runtime 2.2 veya üstü gerekiyor. Tüm alanlar 1.0 öncesi aşamada ve API önizlemeler arasında değişebilir.",
+   "why_tr": "XAML'e alternatif bir WinUI yaklaşımını denemek isteyen Windows geliştiricileri için, henüz deneysel olsa da ilginç bir yön gösteriyor.",
+   "published": null,
+   "tags": [
+    "Windows Development",
+    ".NET and Visual Studio"
+   ],
+   "box": "csharp"
+  },
+  {
+   "id": "fba47626",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/",
+   "title_orig": "WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor",
+   "title_tr": "WhatsApp bire bir sohbetlerde hibrit kuantum sonrası şifrelemeyi devreye almaya başladı",
+   "summary_tr": "Meta, WhatsApp'ta bire bir sohbetlerin uçtan uca şifrelemesine mevcut yöntemlerle kuantum sonrası yöntemleri birleştiren hibrit bir koruma ekledi. Amaç, bugün kaydedilen mesajların ileride güçlü kuantum bilgisayarlarla çözülmesi riskini azaltmak. Özellik önce mobil uygulamalarda ve WhatsApp Web'deki bire bir sohbetlerde başladı; 2027'nin ilk yarısında diğer bölümlere genişletilmesi planlanıyor. Meta anahtar oluşturma için ML-KEM, dijital imzalar için ML-DSA kullanmayı planlıyor ve şirket genelindeki geçişi 2027 sonuna kadar tamamlamayı hedefliyor.",
+   "why_tr": "Büyük ölçekli bir ürünün ML-KEM ve ML-DSA ile hibrit kuantum sonrası şifrelemeye geçmesi, 'şimdi kaydet, sonra çöz' tehdidine karşı sektördeki uygulama yönünü gösteriyor.",
+   "published": "2026-12-25T11:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "911608fb",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 5,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/akinci-sahin-som-b1-ile-tam-isabetle-vurdu/",
+   "title_orig": "AKINCI, ŞAHİN-SOM-B1 ile Tam İsabetle Vurdu",
+   "title_tr": "AKINCI TİHA, ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi vurdu",
+   "summary_tr": "Bayraktar AKINCI, TÜBİTAK SAGE ve ROKETSAN'ın geliştirdiği ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu. Test uçuşu Çorlu'dan kalkıp Karapınar atış sahasına gidilerek yapıldı ve AKINCI sonrasında Çorlu'ya döndü. 250 kilometre menzilli füze, yerli KTJ-3200S turbojet motoru kullanıyor ve kızılötesi arayıcı başlıkla terminal safhada hassas angajman yapabiliyor.",
+   "why_tr": "Yeni bir yerli mühimmatın platforma entegrasyonunda kritik bir aşamanın geçildiğini gösteriyor, ancak seri entegrasyon ayrıntıları metinde yer almıyor.",
+   "published": "2026-12-26T12:01:45+00:00",
+   "tags": []
+  },
+  {
+   "id": "7c8d670d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Naval News",
+   "via": "",
+   "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+   "title_orig": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+   "title_tr": "Japonya, VLS'li denizaltı planlarını içeren rekor savunma bütçesi taslağını onayladı",
+   "summary_tr": "Japonya kabinesi, 2027 mali yılı için 13,39 trilyon yen tutarında rekor bir savunma bütçesi taslağını onayladı; taslak hâlâ parlamento onayı bekliyor. Bütçede, dikey fırlatma sistemli (VLS) denizaltılar için altyapı çalışmalarına, scramjet motorlu hipersonik füze geliştirmeye, Tomahawk yeteneği eklemeye ve insansız sistemlere kaynak ayrılıyor. Yeni FFM fırkateynleri ile Sakura sınıfı OPV'ler için inşa fonu ertelendi ve MQ-9B alımı talep edilen 17 yerine üç adetle sınırlandı.",
+   "why_tr": "Japonya'nın deniz gücü önceliklerinin insansız sistemler ve uzak mesafeli vuruş yeteneğine kaydığını gösteriyor; savunma teknolojisi alanında çalışan mühendisler için sektör eğilimini okumaya yarıyor.",
+   "published": "2026-12-25T10:36:14+00:00",
+   "tags": []
+  },
+  {
+   "id": "4261d9c6",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Soldier Systems Daily",
+   "via": "",
+   "url": "https://soldiersystems.net/2026/12/27/us-army-launches-autonomous-surface-vessel/?utm_source=rss&utm_medium=rss&utm_campaign=us-army-launches-autonomous-surface-vessel",
+   "title_orig": "US Army Launches Autonomous Surface Vessel",
+   "title_tr": "ABD Ordusu otonom yüzey aracıyla ilk operasyonel ikmal görevini başlattı",
+   "summary_tr": "ABD Ordusu Batı Yarımküre Komutanlığı, Charleston Limanı'ndan 90 günlük bir deniz ikmal görevi başlattı; bu, ordunun otonom bir yüzey aracını ilk kez operasyonel ikmalde kullanması. Araç altı sefer boyunca Honduras, Küba (Guantanamo) ve Panama'daki limanlara erzak, teçhizat ve yedek parça taşıyacak. Araçta dönüşümlü dört kişilik bir ekip bulunuyor ve karadaki bir merkez de seyri izliyor; görev boyunca maliyet, güvenilirlik ve verim verileri toplanacak.",
+   "why_tr": "Otonominin insanı tamamen devre dışı bırakmadan lojistikte nasıl işletildiğini ve ölçüldüğünü gösteren somut bir örnek sunuyor.",
+   "published": "2026-12-27T01:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "92cd424c",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/26/ugv-first-kill/",
+   "title_orig": "Was this the first clear kill by a Ukrainian gun-armed ground robot?",
+   "title_tr": "Ukraynalı silahlı kara robotunun ilk net etkisiz hale getirme vakası mı?",
+   "summary_tr": "Ukrayna'nın 152. Avcı Tugayı'na ait silahlı bir insansız kara aracı (UGV), Donetsk Oblastı'nda Serhiivka yakınlarında bir Rus askerini vurdu; termal görüntüler askerin yere düştüğünü gösteriyor. Yazıya göre Ukrayna'da UGV görev sayısı ocaktaki 7.500'den ekimde 31.000'e çıktı ve görevlerin çoğunu ikmal oluşturuyor. Haberleşme sorunlarının uydu ve mesh radyo ağlarıyla aşılmaya çalışıldığı, bir analistin 2027'nin UGV yılı olabileceğini öngördüğü aktarılıyor.",
+   "why_tr": "Kara robotlarının lojistikten doğrudan çatışmaya yayılışını ve haberleşme ile menzil gibi mühendislik kısıtlarının nasıl ele alındığını gösteriyor.",
+   "published": "2026-12-26T14:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "4acf0784",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/mkeden-atak-yuzde-5-bin-900-kapasite-artisi/",
+   "title_orig": "MKE’den Atak: Yüzde 5 Bin 900 Kapasite Artışı",
+   "title_tr": "MKE 2027'de patlayıcı üretim kapasitesini yüzde 5.900 artırmayı hedefliyor",
+   "summary_tr": "MKE Genel Müdürü İlhami Keleş, patlayıcı üretim kapasitesinde yüzde 5.900 artış sağlanacağını ve 2027'nin dördüncü çeyreğinde şirketin tam kapasiteye ulaşacağını açıkladı. Şirket, patlayıcı ve mühimmat alanına 1,5 milyar dolar yatırım yaptı; ayrıca DENİZHAN-76 deniz topunun seri üretimi sürüyor, 127 milimetrelik deniz topu geliştirme çalışmaları başladı ve TOLGA sistemine 76 milimetrelik top eklenmesi planlanıyor. MKE halen 10 ülkede 13 tesis kurdu ve 2027'de üç ülkede daha şirket kurmayı planlıyor.",
+   "why_tr": "Rakamlar şirketin kendi beyanına dayanıyor ve bağımsız doğrulama içermiyor; yine de Türkiye'deki mühimmat ve hava savunma üretim kapasitesinin yönünü gösteriyor.",
+   "published": "2026-12-26T12:38:14+00:00",
+   "tags": []
+  },
+  {
+   "id": "7571bba9",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/25/less-than-two-weeks-after-reportedly-signaling-no-new-patriots-trump-says-ukraine-will-get-some/",
+   "title_orig": "Less than two weeks after reportedly signaling no new Patriots, Trump says Ukraine will get some",
+   "title_tr": "Trump, Ukrayna'ya Patriot füzesi verileceğini söyledi; ancak ayrıntı yok",
+   "summary_tr": "Trump, 24 Aralık'ta Ukrayna'ya Avrupa üzerinden ve NATO'nun ödemesiyle bir miktar Patriot füzesi verileceğini söyledi; sayı ya da tarih vermedi. Eylül'den beri ABD'den füze gelmediği, 60 önleyicinin ise Savunma Bakanı Hegseth'in imzasını beklediği belirtiliyor. Avrupalı bir yetkiliye göre vaat edilen paket küçük; Ukrayna ise 36 balistik füzenin çoğunu önleyemedi.",
+   "why_tr": "Ukrayna'nın hava savunmasındaki önleyici açığını ve teslimatın finansmandan çok ABD onayına bağlı olduğunu gösteriyor.",
+   "published": "2026-12-25T10:09:28+00:00",
+   "tags": []
+  },
+  {
+   "id": "cde313df",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/26/windracers-ultra-fcc-conditional-approval-covered-list/",
+   "title_orig": "FCC Exempts Windracers' ULTRA Cargo Drones From Its Foreign Drone Ban",
+   "title_tr": "FCC, Windracers ULTRA kargo dronlarını yabancı dron yasağından muaf tuttu",
+   "summary_tr": "FCC, İngiliz yapımı Windracers ULTRA MK1 ve MK2 ağır kargo dronlarını 23 Aralık'ta Covered List kapsamından muaf tuttu; muafiyet, Savunma Bakanlığı'nın koşullu onayına ve Windracers'ın ABD'de üretime geçiş planına bağlı. Muafiyet süresiz ancak plana uyulmaması ya da başvuruda yanlış beyan halinde iptal edilebilir; bildirim planın içeriğini açıklamıyor. Muafiyet, FCC ekipman yetkilendirmesi veya FAA uçuş onayı yerine geçmiyor.",
+   "why_tr": "ABD pazarına yönelik dron geliştiren ya da tedarik eden ekipler için yabancı üretim kısıtlarının muafiyetlerle nasıl işlediğini ve planların şeffaf olmadığını gösteriyor.",
+   "published": "2026-12-26T10:45:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "9d44e247",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 4,
+   "source": "ANKASAM",
+   "via": "",
+   "url": "https://www.ankasam.org/the-end-of-an-eighty-year-pacifist-doctrine-why-and-how-is-japan-becoming-a-global-defence-power/?lang=en",
+   "title_orig": "The End of an Eighty-Year Pacifist Doctrine: Why and How Is Japan Becoming a Global Defence Power?",
+   "title_tr": "Japonya'nın Sekiz Yıllık Pasifist Doktrinden Ayrılışı: Küresel Bir Savunma Gücüne Dönüşüm",
+   "summary_tr": "Metne göre Japonya, ABD nükleer şemsiyesine dayalı güvenlik anlayışını bırakıp 2027–2031 Ulusal Güvenlik Stratejisi ve Aralık 2026'da onaylanan Savunma Güçlendirme Programı ile karşı saldırı kapasitesine yöneliyor. Program, bütçeyi 43 trilyon yenden 66.3 trilyon yene çıkarıyor ve 2031'e kadar GSYH'nin %3'üne ulaşan yıllık harcama hedefliyor. Üretim, otomotiv, gemi inşa, elektronik ve BT şirketlerindeki atıl savunma birimlerinin devlet teşvikiyle yeniden yapılandırıldığı çift kullanımlı teknoloji modeline dayanıyor. SIPRI'nin ilk 100 listesindeki Japon şirket sayısı beşten altıya, toplam gelirleri %23 artışla 17,7 milyar dolara çıkmış durumda. Metindeki bazı bölümlerin (etkiler, sütunlar, sonuçlar) listeleri eksik, bu yüzden bu kısımlar için kaynak metin yetersiz.",
+   "why_tr": "Savunma sanayisinde çift kullanımlı teknoloji ve sivil şirketlerin rolü arttığı için, bölgesel tedarik zincirlerini ve teknoloji pazarlarını izleyen mühendisler açısından bağlam sağlıyor.",
+   "published": "2026-12-25T14:44:46+00:00",
+   "tags": []
+  },
+  {
+   "id": "8764db7f",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "ANKASAM",
+   "via": "",
+   "url": "https://www.ankasam.org/agreement-reached-on-holding-next-two-33-meetings-in-azerbaijan-and-armenia-official-confirms/?lang=en",
+   "title_orig": "Agreement reached on holding next two 3+3 meetings in Azerbaijan and Armenia, official confirms",
+   "title_tr": "3+3 Formatının Sonraki İki Toplantısı Azerbaycan ve Ermenistan'da Yapılacak",
+   "summary_tr": "Ermenistan Dışişleri Bakanlığı, 3+3 formatındaki sonraki iki bakanlar toplantısının Azerbaycan ve Ermenistan'da düzenlenmesi konusunda anlaşmaya varıldığını Armenpress'e doğruladı. Azerbaycan Dışişleri Bakanı Bayramov, bir sonraki toplantının 2027 başında Azerbaycan'da yapılacağını ve Ermenistan'lı mevkidaşı Mirzoyan'a davet göndereceğini söyledi. Bayramov, Azerbaycan'daki toplantıdan sonraki toplantının mantıken Ermenistan'da olacağını belirterek oraya gidebileceğini de ifade etti. Ayrıntılar daha sonra paylaşılacak.",
+   "why_tr": "Doğrudan bir yazılım konusu değil; bölgesel diplomasiyi izleyen mühendisler için yalnızca genel bir bağlam sunuyor.",
+   "published": "2026-12-25T13:43:13+00:00",
+   "tags": []
+  },
+  {
+   "id": "7aea9890",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "ANKASAM",
+   "via": "",
+   "url": "https://www.ankasam.org/le-monde-nato-faces-a-severe-shortage-of-resources-on-its-northern-flank/?lang=en",
+   "title_orig": "Le Monde: NATO faces a severe shortage of resources on its northern flank",
+   "title_tr": "Le Monde: NATO'nun Kuzey Kanadında Ciddi Kaynak Sıkıntısı Var",
+   "summary_tr": "Le Monde'a göre NATO, Kuzey Avrupa, Kuzey Atlantik ve Arktik'te gözetleme için yeterli kaynağa sahip değil. Grönland, İzlanda ve Birleşik Krallık arasındaki GIUK koridoru için tek bir fırkateynin yeterli olmadığı, ittifakta buz kırıcı eksikliği de bulunduğu belirtiliyor. İttifak, gözetleme kapasitesini genişletmek için yüzey dronları, insansız su altı araçları ve deniz tabanına yerleştirilebilen sensörler gibi otonom sistemleri değerlendiriyor.",
+   "why_tr": "Otonom sistemler ve sensör ağlarına artan talep, bu alanlarda çalışan mühendisler için olası bir ihtiyaç alanına işaret ediyor.",
+   "published": "2026-12-26T09:31:25+00:00",
+   "tags": []
+  },
+  {
+   "id": "be69612a",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 3,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/enerji/avrupanin-dogal-gaz-depolarinda-tarihi-dipten-donus-kriz-riski-suruyor-haberi-852299",
+   "title_orig": "Avrupa'nın doğal gaz depolarında tarihi dipten dönüş! Kriz riski sürüyor",
+   "title_tr": "Avrupa'nın doğal gaz depolarında rekor düşükten toparlanma",
+   "summary_tr": "Kışa rekor düşük gaz stoklarıyla giren Avrupa'da ılıman hava ve artan LNG sevkiyatları, rezervlerdeki azalmayı yavaşlattı. Depo doluluk oranı 2021 seviyelerini geçmiş durumda. Almanya'daki kritik durum ve Rus gazına yönelik yeni kısıtlamalar endişeleri sürdürüyor; kaynak metin yetersiz olduğundan ayrıntılar belli değil.",
+   "why_tr": "Enerji arzındaki dalgalanmalar veri merkezi maliyetlerini ve altyapı planlamasını dolaylı olarak etkileyebilir.",
+   "published": "2026-12-26T17:45:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "911608fb",
+  "7c8d670d",
+  "4261d9c6"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "weekly": {},
+ "stats": {
+  "feeds": 54,
+  "feed_errors": [
+   "POLITICO Europe: Foreign Affairs: 403 (tarayıcı taklidiyle de 403) http://www.politico.eu/section/foreign-affairs/feed/",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 64,
+   "teknoloji": 20,
+   "jeopolitik": 13,
+   "ekonomi": 20,
+   "liderlik": 6,
+   "savunma": 65
+  },
+  "selected": 15,
+  "sources": {
+   "ANKASAM": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.33
+   },
+   "ByteByteGo": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 3,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Dünya Gazetesi": {
+    "candidates": 15,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 18,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.2
+   },
+   "Foreign Policy": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 11,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.33
+   },
+   "GitHub Trending: C#": {
+    "candidates": 18,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval News": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 4.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Stack Overflow Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "TCMB: Basın Duyuruları": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.25
+   },
+   "The War Zone": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "War on the Rocks": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.5
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
