@@ -1,0 +1,624 @@
+{
+ "date": "2026-12-30",
+ "issue_no": 43,
+ "generated_at": "2026-12-30T04:56:27.965277+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "42bc66dc",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/kushagra_tewari_30c77027f/apache-software-foundation-breach-how-a-public-syncope-demo-led-to-internal-access-2n4c",
+   "title_orig": "Apache Software Foundation Breach: How a Public Syncope Demo Led to Internal Access",
+   "title_tr": "Apache Vakfı ihlali: herkese açık Syncope demosu iç sistemlere nasıl kapı açtı",
+   "summary_tr": "ASF, 8 Aralık 2026'da iç altyapıya yetkisiz erişim tespit etti. Kök neden, yönetici kimlik bilgilerini açığa çıkaran herkese açık bir Apache Syncope demo örneğiydi. Saldırgan, varsayılan gelen bir bileşenle sunucuda komut çalıştırıp iç sistemlere ve yedeklere geçti. Proje kaynak kodu ve sürümler etkilenmedi, ancak iç kimlik bilgileri ve yedeklere erişildi. Sorun Syncope 4.1.5 ve 4.2.0'da yamalandı.",
+   "why_tr": "Gelişmiş bir açık değil, ağ yalıtımı eksikliği ve riskli varsayılanlar yüzünden oluşan bu zincir, kendi demo ve test ortamlarını gözden geçirmek için somut bir gerekçe sunuyor.",
+   "published": "2026-12-30T04:46:03+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "6fe5bffb",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/israr-kundi/slack-api-get-body-17-february-2027-fix-it-b3f",
+   "title_orig": "Slack API GET body 17 February 2027: fix it",
+   "title_tr": "Slack API'de GET isteklerinde gövde yasağı: 17 Şubat 2027 öncesi yapılacaklar",
+   "summary_tr": "Slack, 17 Şubat 2027'den itibaren Web API'de gövde içeren GET ve HEAD isteklerini reddedecek. Bu istekler HTTP 400 ile, kural CloudFront uç katmanında uygulandığında ise 403 ile hata verecek. Bazı HTTP kütüphaneleri GET isteğine boş bir {} gövdesi ekleyebiliyor. Çözüm, argümanları sorgu dizesine taşımak ve token'ı Authorization: Bearer başlığında göndermek. Slack CLI için v4.12.0 veya üstüne geçmek gerekiyor.",
+   "why_tr": "Gövde istemeden eklenebildiği için bugün çalışan okuma çağrıları, özellikle arka plan işleri ve yardımcı scriptler, tarih geldiğinde sessizce bozulabilir.",
+   "published": "2026-12-30T04:47:44+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "3d283e65",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 4,
+   "source": "Medium: Kodcular",
+   "via": "",
+   "url": "https://medium.com/kodcular/claude-md-dosyam%C4%B1-88-k%C4%B1salt%C4%B1p-denedim-ne-de%C4%9Fi%C5%9Fti-d69f1f6d393f?source=rss----ff2de8699413---4",
+   "title_orig": "CLAUDE.md Dosyamı %88 Kısaltıp Denedim: Ne Değişti?",
+   "title_tr": "CLAUDE.md dosyasını %88 kısaltma denemesi",
+   "summary_tr": "Yazar, Claude Code kurallarının ağustosta 326 bayttan aralık sonunda 16.152 bayta çıktığını, 13 Aralık'ta 4.559 bayta indirdiği dosyanın iki gün sonra yine iki katına çıktığını git geçmişinden aktarıyor. Kaynak metin yetersiz: kısaltmanın sonuçları ve ne değiştiği bu bölümde yer almıyor.",
+   "why_tr": "Ajan talimat dosyalarının zamanla şiştiğini gösteren bir veri noktası sunuyor, ancak sonuçlar için tam yazının okunması gerekir.",
+   "published": "2026-12-29T18:04:07+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "fe8fa118",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/geoapihub/postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-query-was-still-wrong-2e90",
+   "title_orig": "PostGIS Nearest Neighbour: 10 Seconds vs 0.3 ms, and Why the Fast Query Was Still Wrong",
+   "title_tr": "PostGIS en yakın komşu sorgusu: 10 saniyeye karşı 0,3 ms ve hızlı sorgunun neden yine de yanlış olduğu",
+   "summary_tr": "Tamil Nadu'daki yaklaşık 25 milyon bina ile hastaneler üzerinde yapılan denemede, GiST indeksi ve <-> operatörüyle en yakın komşu sorgusu 10 saniyeden 0,3 ms'ye iniyor. Ancak hastaneler yalnızca eyalet sınırı içinde yüklendiği için bir bina, sınırın ötesindeki daha yakın hastaneyi göremiyor ve sonuç yanlış çıkıyor. Yazar ayrıca metre cinsinden projeksiyon kullanmayı, sütunu fonksiyona sarmamayı ve sınır ötesi veriyi de yüklemeyi öneriyor.",
+   "why_tr": "Sorgu hızlı ve söz dizimi doğru olsa da veri kapsamı eksikse sonuç yanlış olabilir; bu, mekânsal analizlerde sınır etkisini kontrol etmeyi gerektiriyor.",
+   "published": "2026-12-30T04:46:25+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "275d61a9",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Stack Overflow Blog",
+   "via": "",
+   "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+   "title_orig": "The results of the 2026 Developer Survey are here!",
+   "title_tr": "2026 Developer Survey sonuçları açıklandı",
+   "summary_tr": "Stack Overflow'un 16. anketine yedi haftada 30.000'den fazla kişi katıldı. Yapay zeka asistanı kullananların %73'ü bunları her gün kullanıyor. Tüm katılımcıların %62'si yapay zekaya en azından biraz olumlu bakıyor, günlük kullanıcılarda bu oran %71. Anket ayrıca ofise her gün gidenlerin oranını %18 olarak, tek kişilik kuruluşlarda çalışanların oranının ise %4'ten %10'a çıktığını bildiriyor. Yazı, yılın en çok okunan yazılarından biri olarak yeniden yayımlanmış.",
+   "why_tr": "Ajan kullanımı, beceri öncelikleri ve maliyet kontrolü gibi alanlarda sektör genelindeki eğilimleri sayılarla görmeyi sağlıyor.",
+   "published": "2026-12-29T15:00:00+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "fff0eb48",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Trendyol Tech",
+   "via": "",
+   "url": "https://medium.com/trendyol-tech/how-we-solved-fine-grained-kubernetes-access-with-pinniped-and-opa-754f626684b1?source=rss----c659d22bee68---4",
+   "title_orig": "How We Solved Fine-Grained Kubernetes Access with Pinniped and OPA",
+   "title_tr": "Trendyol'da Pinniped ve OPA ile ayrıntılı Kubernetes erişim yönetimi",
+   "summary_tr": "Yazı, Trendyol'da küme ve ekip sayısı arttıkça Kubernetes erişimini yönetmenin zorlaştığını anlatarak başlıyor ve çözümde Pinniped ile OPA'yı kullandıklarını belirtiyor. Kaynak metin yetersiz: yaklaşımın ayrıntıları verilen bölümde yok.",
+   "why_tr": "Çok kümeli ortamlarda erişim yönetimi yaygın bir sorun, ancak çözümün değerlendirilmesi için tam yazı gerekir.",
+   "published": "2026-12-29T09:05:00+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "50f336f4",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The GitHub Blog",
+   "via": "",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "title_orig": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "title_tr": "Niels Provos ile söyleşi: bcrypt, honeypot'lar, yapay zeka ajanları ve işlerin nasıl ters gidebileceğini hayal etmek",
+   "summary_tr": "bcrypt'in ortak geliştiricisi Niels Provos, kariyerini, Google Safe Browsing çalışmalarını ve Stripe'taki güvenlik liderliğini anlatıyor. OpenBSD'de yıllarca fark edilmeyen bir açığın, kendi 1998 tarihli bir commit'inden çıktığını öğrenmesini aktarıyor. Ayrıca ABD'nin kriptografi ihracat kısıtları nedeniyle kriptografi kodunu Kanada'da yazmalarını, bcrypt'in zamanla yavaşlatılabilir tasarımını ve Google'daki arama solucanı vakasını anlatıyor. Metin yarıda kesildiği için yapay zeka ajanlarının güvenliğine dair bölümler bu kaynakta yer almıyor.",
+   "why_tr": "Güvenlik savunmasının tarihine ve eski kodun neden güvenli sayılmaması gerektiğine pratik bir bakış sunuyor.",
+   "published": "2026-12-29T16:00:00+00:00",
+   "tags": [
+    "Diğer"
+   ]
+  },
+  {
+   "id": "8cd0995e",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 4,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "title_orig": "anthropics/sandbox-runtime",
+   "title_tr": "anthropics/sandbox-runtime: Konteyner gerektirmeden süreçler için işletim sistemi düzeyinde sandbox",
+   "summary_tr": "srt, dosya sistemi ve ağ kısıtlarını macOS'ta sandbox-exec, Linux'ta bubblewrap ve proxy tabanlı ağ filtrelemesiyle işletim sistemi düzeyinde uyguluyor. Ajanlar, yerel MCP sunucuları ve rastgele süreçler için kullanılabiliyor. Varsayılan olarak ağ erişimi kapalı ve yalnızca izin verilen alan adlarına erişim açılabiliyor. Proje erken aşamada bir araştırma önizlemesi olup API ve yapılandırma biçimleri değişebilir.",
+   "why_tr": "MCP sunucuları ve ajan komutlarının yetkilerini konteyner kurmadan sınırlamak isteyenler için hafif bir seçenek sunuyor.",
+   "published": null,
+   "tags": [
+    "AI"
+   ],
+   "box": "genel"
+  },
+  {
+   "id": "dc54265c",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending: C#",
+   "via": "",
+   "url": "https://github.com/Flow-Launcher/Flow.Launcher",
+   "title_orig": "Flow-Launcher/Flow.Launcher",
+   "title_tr": "Flow-Launcher/Flow.Launcher: Windows için hızlı dosya arama ve uygulama başlatıcı",
+   "summary_tr": "Flow Launcher, uygulamalarda, dosyalarda ve yer imlerinde arama yapabilen, topluluk eklentileriyle genişletilebilen bir Windows başlatıcısı. Windows 10 ve üzeri için kurulumlu ve taşınabilir sürümleri var. Eklentiler Ayarlar'daki Plugin Store'dan veya pm komutuyla yüklenebiliyor. Proje .NET 9 hedefliyor, henüz Microsoft Store'da yayımlanmadı ve yalnızca resmi indirme kanallarına güvenilmesi öneriliyor.",
+   "why_tr": "Açık kaynaklı bir WPF/.NET masaüstü uygulamasına katkı vermek veya eklenti yazmak isteyenler için erişilebilir bir proje.",
+   "published": null,
+   "tags": [
+    "Windows Development",
+    ".NET and Visual Studio"
+   ],
+   "box": "csharp"
+  },
+  {
+   "id": "199293e8",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
+   "title_orig": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+   "title_tr": "Anthropic, Claude Desktop'taki cihaz denetleme modülünü kaldırdı",
+   "summary_tr": "Bağımsız geliştiricilerin tersine mühendislik incelemesi, Claude Desktop'a önceden duyurulmadan eklenen ve donanım, ağ ile güvenlik ayarları gibi bilgileri sorgulayabilen şifreli bir modülü ortaya çıkardı. Anthropic, 15-27 Aralık arasındaki testin Claude Desktop kullanan Free, Pro, Max ve Ultra hesaplarının yüzde 10'undan azını kapsadığını söyledi. Şirket sohbet, belge veya yazılan içeriklerin okunmadığını belirtti. Yine de kodun testin gerektirdiğinden daha geniş olduğunu kabul etti ve ilerideki testlerde daha şeffaf davranacağını açıkladı. Mobil uygulamalardaki benzer kodun da gelecek güncellemelerle kaldırılacağı bildirildi.",
+   "why_tr": "Yaygın kullanılan bir geliştirici aracının kullanıcıya haber verilmeden geniş kapsamlı cihaz verisi toplayabilecek kod barındırması, masaüstü uygulamalara duyulan güveni ve izin sınırlarını sorgulatıyor.",
+   "published": "2026-12-29T13:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "956b97b3",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/",
+   "title_orig": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede",
+   "title_tr": "OpenAI'ın 2027 halka arz planı finansal baskı altında",
+   "summary_tr": "Financial Times'a göre yatırımcılar, OpenAI'ın 1 trilyon doların üzerindeki değerlemeyle halka arz olabilmesi için maliyetleri düşürmesini ve gelirini artırmasını bekliyor. Yıllıklandırılmış gelir kasım sonunda 50 milyar dolarda kaldı ve bu rakam son çeyrek beklentisinin yaklaşık yüzde 20 altında. Son çeyrekte net nakit tüketimi 13,5 milyar dolara ulaştı. Şirket, kullanıcı sayısı yerine gelir artışına öncelik vermeye, reklam gelirini büyütmeye ve Jalapeño çipinden faydalanmaya yönelik adımlar atıyor.",
+   "why_tr": "Yapay zeka sağlayıcılarının maliyet ve gelir baskısı, fiyatlandırma ve ürün stratejilerini etkileyebileceği için bu platformlara bağımlı mühendisleri dolaylı olarak ilgilendiriyor.",
+   "published": "2026-12-29T11:45:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "5286bbf1",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Hardware Plus",
+   "via": "",
+   "url": "https://hwp.com.tr/tayfun-blok-3-tsk-envanterine-girdi-336081",
+   "title_orig": "TAYFUN Blok-3 Türk Silahlı Kuvvetleri Envanterine Girdi!",
+   "title_tr": "TAYFUN Blok-3 atışlı kabul testlerini tamamlayıp TSK envanterine girdi",
+   "summary_tr": "ROKETSAN, TAYFUN Blok-3'ün atışlı kabul testlerini tamamlayarak Türk Silahlı Kuvvetleri envanterine girdiğini duyurdu. Yeni sürümde kara ve denizdeki hareketli hedefleri takip edebilen arayıcı başlık ile delici harp başlığı öne çıkıyor. Seri üretimdeki Blok-2 için iki füzenin art arda ateşlendiği test de başarıyla tamamlandı, hipersonik Blok-4'ün geliştirmesi ise sürüyor. Blok-3 için yeni bir menzil değeri, teslimat adedi ya da Blok-4 için takvim paylaşılmadı.",
+   "why_tr": "Doğrudan yazılım gündemiyle ilgisi sınırlı olsa da savunma sanayisindeki üretim, kabul ve geliştirme süreçlerinin eş zamanlı yürütüldüğünü gösteren bir örnek sunuyor.",
+   "published": "2026-12-29T16:05:44+00:00",
+   "tags": []
+  },
+  {
+   "id": "0a23ec30",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/29/idf-robotics-branch-one-million-drones-2028/",
+   "title_orig": "IDF Sets a 1 Million Drone Goal, 8 Months After Seeking 12,000",
+   "title_tr": "IDF, 2028 sonuna kadar 1 milyon dron hedefiyle yeni robotik ve otonom sistemler kuvveti kurdu",
+   "summary_tr": "İsrail ordusu 28 Aralık'ta robot ve dronlara odaklanan yeni bir kuvvet kurdu ve 2028 sonuna kadar yaklaşık 1 milyon dron, 10.000 kara robotu ve 1.000 otonom deniz aracı hedefi koydu. Hedef bir sipariş değil. Metinde bildirilen mevcut dron alımları çok daha küçük (örneğin 5.000 ve 12.000 adetlik), hedef bütçe ve parça tedariki açısından belirsizlik taşıyor ve sanayiye tam alım listesinin Şubat'ta duyurulması bekleniyor. Yazar, kaç adedin gerçekten sipariş edildiğinin belli olmadığını, asıl ölçütün aylık üretim olacağını vurguluyor.",
+   "why_tr": "Büyük ölçekli dron ve otonom sistem alımının üretim, tedarik zinciri ve insan denetimi seviyeleri gibi mühendislik ve politika sorularını nasıl gündeme getirdiğini gösteriyor.",
+   "published": "2026-12-29T17:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "8e8aeab0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/29/ukraines-drones-killed-or-wounded-over-401000-russian-troops-in-2026-defense-ministry-says/",
+   "title_orig": "Ukraine’s drones killed or wounded over 401,000 Russian troops in 2026, Defense Ministry says",
+   "title_tr": "Ukrayna: Dronlar 2026'da 401 binden fazla Rus askerini vurdu, ancak ölü-yaralı ayrımı belirsiz",
+   "summary_tr": "Ukrayna Savunma Bakanlığı'na göre 27 Aralık itibarıyla 2026'da dronlarla vurulan (ölü veya yaralı) Rus askeri sayısı 401 binin üzerine çıktı; Ekim ve Kasım yılın en yüksek iki ayı oldu ve Kasım'da 51.011 kayıp bildirildi. Her vaka filme alınıp Delta sistemine kaydediliyor ve Brave1 tarafından doğrulanıyor. Ancak rakamlar ölü ve yaralıyı birlikte saydığı için aylık 50.000 ölü hedefinin tutturulup tutturulmadığı net değil ve veriler bağımsız olarak doğrulanmış değil.",
+   "why_tr": "Savaş alanı verisinin nasıl toplandığını ve kullanılan metriklerin (ölü+yaralı birlikte) nasıl yanlış yorumlanabileceğini görmek açısından, resmi iddiaları okurken dikkat gerektiren bir örnek.",
+   "published": "2026-12-29T12:45:34+00:00",
+   "tags": []
+  },
+  {
+   "id": "2dc0f840",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/29/ukrainian-ground-robots-ran-over-203000-missions-in-11-months-and-russian-drones-hunt-them-harder-than-ever-now-kyiv-wants-none-to-reach-front-without-shield/",
+   "title_orig": "Ukrainian ground robots ran over 203,000 missions in 11 months, and Russian drones hunt them harder than ever. Now Kyiv wants none to reach front without shield",
+   "title_tr": "Ukrayna kara robotları için aktif koruma sistemleri geliştiriyor",
+   "summary_tr": "Ukrayna Savunma Bakanlığı, Brave1 ve 7. Hızlı Müdahale Kolordusu, aktif koruma sistemi üreticilerini, büyük kara robotu üreticilerini ve muharip birlikleri bir araya getiriyor. Kara robotları 2026'nın ilk 11 ayında 203 binden fazla görev yaptı ve Kasım'daki yaklaşık 32 bin görev aylık rekor oldu. Rusya'nın özellikle FPV dronlarla robotları daha yoğun hedef alması nedeniyle Kiev, cepheye korumasız araç gönderilmemesini hedefliyor ve Brave1 yaz aylarında bu alanda özel bir hibe programı açtı.",
+   "why_tr": "Otonom platformlarda donanım tabanlı aktif koruma ihtiyacının ve bu pazarın henüz şekillenme aşamasında olduğunun görülmesi açısından savunma teknolojisi mühendisleri için ilgi çekici.",
+   "published": "2026-12-29T21:08:48+00:00",
+   "tags": []
+  },
+  {
+   "id": "697b3459",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/imzalar-atildi-t129-atak-helikopteri-banglades-yolcusu/",
+   "title_orig": "İmzalar Atıldı: T129 ATAK Helikopteri Bangladeş Yolcusu",
+   "title_tr": "Türkiye ile Bangladeş arasında 6 adet T129 ATAK helikopteri için G2G anlaşması imzalandı",
+   "summary_tr": "TUSAŞ'ın geliştirdiği 6 adet T129 ATAK taarruz ve taktik keşif helikopteri için Bangladeş ile hükümetler arası sözleşme Dakka'da imzalandı. Bangladeş Hava Kuvvetleri ilk kez özel olarak taarruz helikopteri kabiliyeti kazanacak. Teslimatların gelecek yıl başlaması bekleniyor; anlaşmanın mali değeri ve konfigürasyon ayrıntıları açıklanmadı. Helikopter daha önce Filipinler ve Nijerya'ya da altışar adet teslim edildi.",
+   "why_tr": "Türk savunma sanayiinin ihracat gelişimini ve T129 platformunun uluslararası kullanıcı tabanının genişlediğini gösteriyor, ancak finansal ayrıntılar belirsiz.",
+   "published": "2026-12-29T07:51:22+00:00",
+   "tags": []
+  },
+  {
+   "id": "2b4af9e0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/29/japan-plan-swaps-30-fighters-80-combat-drones-cca/",
+   "title_orig": "Japan's Plan Swaps 30 Future Fighters for 80 Unnamed Combat Drones",
+   "title_tr": "Japonya, planlanan yaklaşık 30 insanlı savaş uçağı yerine 80 muharip drona yöneliyor",
+   "summary_tr": "18 Aralık'ta onaylanan beş yıllık Savunma Geliştirme Programı, yaklaşık 30 planlanan insanlı savaş uçağını sıfırlıyor ve yerine 80 Collaborative Combat Aircraft (CCA) öngörüyor; bunun maliyeti 0,6 trilyon yen. Program üretici belirtmiyor ve CCA'ların yerli üretim mi ithalat mı olacağı belirsiz; 2027 taslak bütçesinde de CCA alımı yer almıyor. Yazar, fikri doğru bulsa da yeni bir sistemi kısa sürede seçip eğitip satın almanın takvim riski taşıdığını düşünüyor.",
+   "why_tr": "İnsanlı ve insansız platformlar arasındaki dengenin nüfus ve maliyet baskısıyla nasıl yeniden kurgulandığını ve olgunlaşmamış bir teknolojide takvim riskini gösteriyor.",
+   "published": "2026-12-29T16:10:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "bc9ed2af",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Foreign Policy",
+   "via": "",
+   "url": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/",
+   "title_orig": "How the Iran War Upended the World",
+   "title_tr": "İran Savaşı Dünyayı Nasıl Altüst Etti",
+   "summary_tr": "Foreign Policy'nin yıl sonu değerlendirmesine göre 2026, ABD öncülüğündeki İran savaşıyla şekillendi. İran, rejimin varlığını korumak ve caydırıcılığı yeniden kurmak için savaşı Körfez bölgesine yaydı. Bu durum enerji fiyatlarını fırlattı, Hürmüz Boğazı'nı çatışmanın merkezine taşıdı ve enerji ithalatçısı ülkelerde geçim maliyeti kaygısını artırdı. Metin kesik olduğu için serinin beş yazısının tamamı özetlenemiyor; kaynak metin kısmen yetersiz.",
+   "why_tr": "Enerji fiyatları ve Hürmüz üzerindeki deniz taşımacılığı riskleri, bölgeyle bağlantılı altyapı ve maliyet planlamasını dolaylı olarak etkileyebilir.",
+   "published": "2026-12-29T11:00:33+00:00",
+   "tags": []
+  },
+  {
+   "id": "9d448bac",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "War on the Rocks",
+   "via": "",
+   "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+   "title_orig": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+   "title_tr": "Tabudan Tartışma Konusuna: Kuzey Avrupa'da Nükleer Tartışma",
+   "summary_tr": "Johannes Kibsgaard, 2026 başında Kuzey Avrupa ülkelerinin NATO ile bütünleşik ortak bir nükleer caydırıcılık oluşturmayı düşünmesi gerektiğini savunan bir yazı yazmıştır. Bu metin, bir yıl sonra tartışmanın nasıl ilerlediğini soran bir röportajın yalnızca girişini içeriyor. Kaynak metin yetersiz olduğundan tartışmanın bugünkü durumu hakkında bilgi verilemiyor.",
+   "why_tr": "Doğrudan mühendislik konusu değil; metin de çok kısa olduğundan yalnızca bölgesel güvenlik gündemi hakkında genel bir fikir veriyor.",
+   "published": "2026-12-29T18:30:15+00:00",
+   "tags": []
+  },
+  {
+   "id": "cb6a733e",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "Foreign Policy",
+   "via": "",
+   "url": "https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/",
+   "title_orig": "Trump’s Imperial Overstretch Could Be the Last Straw for NATO",
+   "title_tr": "Trump'ın Emperyal Aşırı Genişlemesi NATO İçin Son Damla Olabilir",
+   "summary_tr": "Yazı, ABD'nin Küba'ya saldırısının ve İran savaşının müttefiklerle ilişkileri zayıflattığını, NATO içindeki ayrışmayı derinleştirdiğini savunuyor. Kanada, Almanya ve Fransa saldırıya uluslararası hukuk temelinde itiraz etmiş; Pentagon ise Avrupalı müttefiklerin kendi konvansiyonel savunmasını üstlenmesini beklediğini ve \"NATO 3.0\" adlı bir gözden geçirme yürüttüğünü açıklamıştır. Yazıda ayrıca ABD'nin Ukrayna desteğini asgariye indirdiği ve bazı asker konuşlandırmalarını iptal ettiği belirtiliyor; metin kesik olduğundan bölümün devamı eksik.",
+   "why_tr": "NATO'nun geleceği ve ABD-Avrupa ilişkileri, savunma ve teknoloji tedarik zincirlerini etkileyebilecek jeopolitik bir arka plan sunuyor.",
+   "published": "2026-12-29T13:44:18+00:00",
+   "tags": []
+  },
+  {
+   "id": "3f1d4e5d",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/calisanlar-isi-nasil-sahiplenir-johnson-johnson-ceosunun-bir-stratejisi-var",
+   "title_orig": "Çalışanlar İşi Nasıl Sahiplenir? Johnson & Johnson CEO'sunun Bir Stratejisi Var",
+   "title_tr": "Johnson & Johnson CEO'su Duato'nun 'İşini Sahiplen' Yaklaşımı: Öğrenmeyi Performansa Bağlamak",
+   "summary_tr": "J&J CEO'su Joaquin Duato, çalışanlarını \"kendi işinizin CEO'su sizsiniz\" diyerek teşvik ediyor. Bunu 2022'de kullanıma sunulan yapay zekâ destekli bir kariyer gelişim platformuyla destekliyor: 140 bin çalışan kendi öğrenme planını çıkarıyor ve bu planlar performans değerlendirmesine dahil ediliyor. Metin ayrıca Gartner ve Gallup verileriyle kariyer gelişiminin çalışanı elde tutmadaki rolünü ve küçük şirketler için tek sayfalık basit öğrenme planı önerisini aktarıyor.",
+   "why_tr": "Ekip lideri ya da yöneticiyseniz, öğrenme hedeflerini performans görüşmelerine bağlamanın ve bunu kendi planınızı paylaşarak göstermenin pratik bir örneğini sunuyor.",
+   "published": "2026-12-28T10:59:44+00:00",
+   "tags": []
+  },
+  {
+   "id": "ca6c6804",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 3,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/sektorler/vergi-indirimi-kagit-ustunde-kalmasin-haberi-852575",
+   "title_orig": "Vergi indirimi, kağıt üstünde kalmasın",
+   "title_tr": "İmalatçılar için kurumlar vergisi indirimi: belgelendirme şartı",
+   "summary_tr": "2027'den itibaren imalatçıların üretim kazançlarında kurumlar vergisi yarı yarıya düşecek. Sanayi sicil belgeli işletmelerin yüzde 12,5'lik indirimden tam yararlanabilmesi için gelirlerini belgelemesi gerekiyor. Uzmanlar, üretim kazancını ayrıştırıp belgeleyemeyen imalatçıların bu avantajı kaçırabileceği uyarısında bulunuyor; kaynak metin yetersiz, kesilmiş olduğundan ayrıntılar belirsiz.",
+   "why_tr": "Bu alanda yazılım veya bilişim hizmeti sunan bir mühendis için doğrudan teknik bir sonuç taşımasa da, imalat sektörüne çalışanlar ya da bu sektörde çalışanlar açısından muhasebe ve belgelendirme gereksinimlerini etkileyebilir.",
+   "published": "2026-12-29T21:00:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "42bc66dc",
+  "6fe5bffb",
+  "3d283e65"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "weekly": {},
+ "stats": {
+  "feeds": 54,
+  "feed_errors": [
+   "POLITICO Europe: Foreign Affairs: 403 (tarayıcı taklidiyle de 403) http://www.politico.eu/section/foreign-affairs/feed/",
+   "Naval News: 503 Server Error: Service Unavailable for url: https://www.navalnews.com/feed/",
+   "European Security & Defence: 520 Server Error: <none> for url: https://euro-sd.com/feed/",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 73,
+   "teknoloji": 21,
+   "jeopolitik": 18,
+   "ekonomi": 22,
+   "liderlik": 8,
+   "savunma": 93
+  },
+  "selected": 22,
+  "sources": {
+   "ANKASAM": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Air & Space Forces Magazine": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 2,
+    "published": 0,
+    "avg_score": 3.67
+   },
+   "Defense News": {
+    "candidates": 9,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defense News: Congress": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneLife": {
+    "candidates": 7,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Dünya Gazetesi": {
+    "candidates": 15,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.33
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.4
+   },
+   "Federal Reserve: Basın": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Foreign Policy": {
+    "candidates": 8,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "GitHub Trending: C#": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.5
+   },
+   "Inc. Türkiye": {
+    "candidates": 8,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Kodcular": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 1,
+    "skipped_text": 1,
+    "published": 0,
+    "avg_score": 4.0
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 2,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "SavunmaSanayiST": {
+    "candidates": 4,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow Blog": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "TCMB: Basın Duyuruları": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The GitHub Blog": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.67
+   },
+   "The War Zone": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "War on the Rocks": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
