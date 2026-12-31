@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-31",
+ "issue_no": 44,
+ "generated_at": "2026-12-31T04:56:11.111451+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "edee93f3",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The GitHub Blog",
+   "via": "",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "title_orig": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "title_tr": "GitHub Blog'un 2026'nın en çok okunan yazıları: kodlama ajanları, otomasyon ve Git mimarisi",
+   "summary_tr": "Yazı, GitHub Blog okurlarının 2026'da en çok ilgi gösterdiği içerikleri derliyor. Başlıklar arasında GitHub Copilot SDK, GitHub Agentic Workflows, Copilot için ajan hafıza sistemi, Copilot Fusion ve Rubber Duck ile birden fazla modelin birlikte çalıştırılması, Copilot runtime'ının Rust'a taşınması ve GitHub'ın yeni Git depolama mimarisi yer alıyor. Octoverse 2026 raporuna göre son 12 ayda 17,9 milyar push ve 34,3 milyar commit yapıldı, ajan destekli işlerde de belirgin artış görüldü.",
+   "why_tr": "Ajan tabanlı geliştirme araçlarında yılın öne çıkan konularını ve kaynaklarını tek yerden görmek için pratik bir başlangıç noktası.",
+   "published": "2026-12-30T16:00:00+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "b758da33",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Stack Overflow Blog",
+   "via": "",
+   "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+   "title_orig": "Building shared coding guidelines for AI (and people too)",
+   "title_tr": "Yapay zekâ ajanları (ve insanlar) için ortak kodlama yönergeleri oluşturmak",
+   "summary_tr": "Yazı, kodu giderek daha çok ajanların yazdığı bir ortamda kurumsal kod tabanına uyum için kodlama yönergelerinin nasıl hazırlanması gerektiğini anlatıyor. Ajanlar kod tabanının bağlamından yoksun olduğu için yönergelerin açık, tutarlı, basit ve örnek odaklı olması, teknoloji yığınını ve ekibin yöntemlerini açıkça belirtmesi öneriliyor. Ayrıca yazara göre mühendislik yükü tasarım, mimari ve kod incelemesine kayıyor. Kaynak metin ortada kesildiği için içerik eksik.",
+   "why_tr": "Ajanların ürettiği kodu ekip standartlarına uydurmak isteyen mühendisler için yönergelerin nasıl yazılacağına dair pratik bir çerçeve sunuyor.",
+   "published": "2026-12-30T15:00:00+00:00",
+   "tags": [
+    "AI",
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "05758caf",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 4,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "title_orig": "NVIDIA/NOCA",
+   "title_tr": "NVIDIA/NOCA: Güvenli bilgisayar kullanan yapay zekâ ajanları için deneysel araç seti",
+   "summary_tr": "NOCA, yapay zekâ ajanlarının masaüstü uygulamaları, tarayıcılar ve terminallerde güvenli biçimde bilgisayar kullanımını inceleyen araştırmacılar için deneysel bir araç seti. Görevler yalıtılmış bir hedef makinede çalıştırılıyor; ajan, NVIDIA OpenShell sandbox'ı içinde koşuyor ve araç onayları ile kaydedilen eylemler incelenebiliyor. Ajan, Pydantic AI üzerine kurulu bir Python paketi olarak geliyor ve Apache License 2.0 ile lisanslanmış.",
+   "why_tr": "Bilgisayar kullanan ajanları sandbox içinde tekrarlanabilir şekilde denemek ve değerlendirmek isteyenler için bir referans sunuyor.",
+   "published": null,
+   "tags": [
+    "AI",
+    "Python"
+   ],
+   "box": "genel"
+  },
+  {
+   "id": "4bb927f6",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending: C#",
+   "via": "",
+   "url": "https://github.com/dotnet/aspnetcore",
+   "title_orig": "dotnet/aspnetcore",
+   "title_tr": "dotnet/aspnetcore: ASP.NET Core açık kaynak web çatısı",
+   "summary_tr": "ASP.NET Core, web uygulamaları, IoT uygulamaları ve mobil backend'ler gibi bulut tabanlı uygulamalar için geliştirilmiş açık kaynaklı, platformlar arası bir çatı. .NET üzerinde çalışıyor, modüler bileşenlerden oluşuyor ve Windows, Mac ile Linux'ta geliştirilip çalıştırılabiliyor. Depo; katkı yolları, güvenlik açığı bildirimi ve en güncel derlemelerin indirme bağlantıları hakkında bilgi veriyor.",
+   "why_tr": "ASP.NET Core ile geliştirme yapan mühendisler için çatının resmi kaynak deposu ve katkı ile güvenlik bildirimi süreçlerinin başlangıç noktası.",
+   "published": null,
+   "tags": [
+    ".NET and Visual Studio",
+    "Web and Cloud Development"
+   ],
+   "box": "csharp"
+  },
+  {
+   "id": "5fd15ac3",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/30/altman-musk-ve-zuckerberg-dahil-bes-teknoloji-ceosu-yapay-zeka-guvenligi-icin-abd-kongresinde-ifade-verecek/",
+   "title_orig": "Altman, Musk ve Zuckerberg dahil beş teknoloji CEO'su yapay zeka güvenliği için ABD Kongresi'nde ifade verecek",
+   "title_tr": "Beş teknoloji CEO'su yapay zeka güvenliği için ABD Kongresi'nde ifade verecek",
+   "summary_tr": "ABD Temsilciler Meclisi Enerji ve Ticaret Komitesi Başkanı Frank Pallone, OpenAI, Anthropic, Google/Alphabet, Meta ve SpaceX yöneticilerinin 9 Şubat 2027'de Kongre'de ifade vereceğini duyurdu. Oturumda model güvenliği, şirketlerin pazar hakimiyeti ve yeni yasal düzenlemeler ele alınacak. Demokratlar bağlayıcı federal kurallar getirmeyi hedefliyor; Trump yönetimi ise şimdiye dek gönüllü önlemlere ve sektörün kendi kendini denetlemesine ağırlık vermişti.",
+   "why_tr": "Olası bağlayıcı yapay zeka düzenlemeleri, olay bildirimi gibi yükümlülükler yoluyla bu modelleri kullanan ve geliştiren ekipleri ileride etkileyebilir.",
+   "published": "2026-12-30T08:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "5058cdc0",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "LOG",
+   "via": "",
+   "url": "https://www.log.com.tr/ticaret-bakanligi-turkiye-ab-ticaretinde-gumruk-islemleri-hizlanacak-maliyetler-azalacak/",
+   "title_orig": "Ticaret Bakanlığı: “Türkiye-AB ticaretinde gümrük işlemleri hızlanacak, maliyetler azalacak”",
+   "title_tr": "Türkiye-AB arasında Yetkilendirilmiş Yükümlü Statüsü'nün karşılıklı tanınması 1 Ocak 2027'de yürürlüğe giriyor",
+   "summary_tr": "Ticaret Bakanlığı, Türkiye ve AB'nin YYS programlarını karşılıklı tanıyan Gümrük İşbirliği Komitesi Kararı'nın 1 Ocak 2027'de yürürlüğe gireceğini açıkladı. Fiilen uygulama, iki tarafın teknik ekiplerinin elektronik veri paylaşımı çalışmalarını bitirmesinin ardından başlayacak. YYS sahibi Türk firmaları AB'de daha az kontrol, öncelikli kontrol ve daha kısa bekleme süresi gibi kolaylıklardan yararlanacak.",
+   "why_tr": "İhracat ve lojistik yazılımları geliştiren mühendisler için, gümrük süreçlerindeki bu değişiklik ileride elektronik veri paylaşımı gereksinimlerini etkileyebilir; ancak kaynak metin teknik ayrıntı vermiyor.",
+   "published": "2026-12-30T14:02:03+00:00",
+   "tags": []
+  },
+  {
+   "id": "b3951d42",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/30/oracle-openaiin-yapay-zeka-cipleri-icin-157-milyar-dolara-kadar-borclanacak/",
+   "title_orig": "Oracle, OpenAI'ın yapay zeka çipleri için 15,7 milyar dolara kadar borçlanacak",
+   "title_tr": "Oracle, OpenAI'ın Jalapeño çipleri için Broadcom'dan 15,7 milyar dolara kadar borçlanacak",
+   "summary_tr": "The Information'a göre Oracle, OpenAI'ın Jalapeño yapay zeka çiplerini almak için Broadcom'dan 15,7 milyar dolara kadar kredi alacak ve çiplerin mülkiyetini elinde tutup OpenAI'a kiralayabilir. Çip, büyük dil modellerinin çıkarım süreçleri için tasarlandı ve OpenAI'ın donanım maliyetlerini düşürmeyi ve Nvidia'ya bağımlılığı azaltmayı hedefliyor. Oracle, Broadcom ve OpenAI haberle ilgili Reuters'ın yorum taleplerine henüz yanıt vermedi.",
+   "why_tr": "Özel çip geliştirme ve kiralama temelli finansman, yapay zeka altyapısında Nvidia dışındaki donanım seçeneklerinin ve maliyet yapısının nasıl şekillenebileceğine dair bir ipucu veriyor.",
+   "published": "2026-12-30T13:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "61f56f67",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/msb-acikladi-s-400ler-artik-turkiyede-degil/",
+   "title_orig": "MSB Açıkladı: S-400’ler Artık Türkiye’de Değil",
+   "title_tr": "MSB: S-400'ler Türkiye'den ayrıldı",
+   "summary_tr": "Millî Savunma Bakanlığı, Rusya'dan alınan S-400 sistemlerinin ülkeden ayrıldığını ve konuyla ilgili mektubun Bakan Yaşar Güler tarafından ABD Savaş Bakanı Pete Hegseth'e gönderildiğini duyurdu. Metne göre bu gelişmenin Türkiye'nin F-35 programına dönüşündeki önemli engellerden birini kaldırması bekleniyor. Ankara'nın ilk etapta 40 F-35 almayı planladığı belirtiliyor.",
+   "why_tr": "Savunma tedarik zincirini ve Türkiye-ABD ilişkilerini izleyen bir mühendis için F-35 programına dönüş ihtimali önemli bir gelişme, ancak metinde ayrıntılı teknik veya resmî bir takvim yok.",
+   "published": "2026-12-30T07:50:42+00:00",
+   "tags": []
+  },
+  {
+   "id": "f5850870",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/30/finland-to-buy-about-85-million-in-drone-detection-radars-after-a-year-of-airspace-breaches-dutch-maker-honed-its-technology-in-ukraine/",
+   "title_orig": "Finland to buy about $85 million in drone-detection radars after a year of airspace breaches. Dutch maker honed its technology in Ukraine",
+   "title_tr": "Finlandiya, Robin Radar'dan yaklaşık 85 milyon dolarlık drone tespit radarı alıyor",
+   "summary_tr": "Finlandiya Savunma Bakanı Häkkänen, Hollandalı Robin Radar Systems'ten vergi öncesi yaklaşık 80 milyon euroluk radar alımına onay verdi. Alım, bu yıl ülke hava sahasına yönelik ihlallerin (Ukrayna'ya ait dört drone ve 23 Aralık'ta düşürülen Rus seyir füzesi) ardından geldi. Model, adet ve teslimat tarihleri açıklanmadı. Robin Radar'ın Iris modelinin drone ile kuşu ayırt ettiği ve Ukrayna'daki geri bildirimlerle menzil ayarı eklendiği belirtiliyor.",
+   "why_tr": "Düşük irtifa hava savunmasında radarın cephede kazanılan deneyimle nasıl şekillendiğini gösteriyor; ancak alımın teknik ayrıntıları henüz belli değil.",
+   "published": "2026-12-30T09:52:35+00:00",
+   "tags": []
+  },
+  {
+   "id": "06c4985d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/ukraine-will-spend-e1-billion-of-its-eu-defence-loan-on-drones-missiles-and-air-defence-production/",
+   "title_orig": "Ukraine will spend €1 billion of its EU defence loan on drones, missiles and air defence production",
+   "title_tr": "Ukrayna, AB kredisinden 1 milyar euroyu drone, füze ve hava savunması üretimine ayıracak",
+   "summary_tr": "Ukrayna Bakanlar Kurulu, AB Ukrayna Destek Kredisi kapsamındaki gelecek yıl payından 1 milyar euroluk kaynağı hava ve füze savunması, füze-mühimmat ile drone üretimine ayırmak için Avrupa Komisyonu'yla taslak anlaşmayı onayladı. Fon, EDIP içindeki Ukrayna Destek Aracı'na gidecek. Metne göre bu yıl kredi kapsamında toplam 28,3 milyar euro alındı ve harcamaların %59,3'ü dronelara gitti.",
+   "why_tr": "Savunma sanayisinde hangi alanlara (özellikle drone ve hava savunması) kaynak aktarıldığını ve Ukrayna-AB üretim ortaklığının yönünü gösteriyor.",
+   "published": "2026-12-30T10:58:20+00:00",
+   "tags": []
+  },
+  {
+   "id": "a637ac03",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+   "title_orig": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+   "title_tr": "Neros'un Bandit önleyici dronu SOCOM ve Deniz Piyadeleri'ne teslim ediliyor",
+   "summary_tr": "Neros, Shahed tipi saldırı dronlarını hedef alan Bandit önleyici dronunun Ukrayna, SOCOM ve ABD Deniz Piyadeleri'ne sevkiyatına başladığını duyurdu. Şirket daha önce hızın 300 km/s'ye, angajman menzilinin 15 km'ye ulaşacağını söylemişti. Metin, teslim edilen adedi ve sözleşme yöntemini belirtmiyor; ucuz tek kullanımlık önleyiciler ile çok amaçlı sistemler arasındaki tartışmayı da aktarıyor.",
+   "why_tr": "Düşük maliyetli önleyici dronların sahaya inmesi, drone karşıtı savunma tasarımında maliyet ve esneklik dengesi tartışmasını somutlaştırıyor.",
+   "published": "2026-12-30T19:36:07+00:00",
+   "tags": []
+  },
+  {
+   "id": "a667d5e4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/30/russia-280-jet-shaheds-ukraine-new-year-truce/",
+   "title_orig": "Russia Sent 280 Jet Shaheds at Ukraine Hours Before the New Year Truce",
+   "title_tr": "Rusya yeni yıl ateşkesinden saatler önce 280 jet Shahed gönderdi",
+   "summary_tr": "Ukrayna Hava Kuvvetleri'ne göre Rusya 29-30 Aralık arasında 350 saldırı dronu, 15 balistik ve 40 seyir füzesi fırlattı; dronların 280'i jet motorlu Shahed tipiydi. Dronların 310'unun, seyir füzelerinin 38'inin ve balistik füzelerin 2'sinin düşürüldüğü veya bozulduğu bildirildi. Yazar, drone savunmasının büyük ölçüde yetiştiğini, balistik savunmanın ise Patriot önleyici stokuna bağlı kaldığını yorumluyor.",
+   "why_tr": "Jet Shahed'lere karşı savunmanın büyük ölçekte işlediğini, balistik tehditte ise önleyici tedarikinin darboğaz olduğunu gösteriyor; sonuç çıkarımları yazarın yorumudur.",
+   "published": "2026-12-30T17:20:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "ad304c9f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/piste-ihtiyaci-kalmadi-baykar-mizrak-booster-ile-havalandi/",
+   "title_orig": "Piste İhtiyacı Kalmadı: BAYKAR MIZRAK Booster ile Havalandı",
+   "title_tr": "BAYKAR MIZRAK roket destekli kalkış testini tamamladı",
+   "summary_tr": "BAYKAR'ın MIZRAK akıllı dolanan mühimmatı, hazırlıksız arazideki seyyar platformdan booster ile kalkış testini tamamladı; booster ayrıldı, mühimmat seyir uçuşu yapıp piste döndü. Roket destekli kalkış sistemi MKE tarafından geliştirildi. Metne göre MIZRAK'ın menzili 1.000 km'yi, havada kalış süresi 7 saati aşıyor ve yapay zeka destekli otopilot ile anti-jamming özellikleri bulunuyor.",
+   "why_tr": "Pist gereksinimini kaldıran kalkış seçeneği, konuşlandırma esnekliği açısından otonom mühimmat sistemlerinde dikkate değer bir kabiliyet.",
+   "published": "2026-12-30T13:30:41+00:00",
+   "tags": []
+  },
+  {
+   "id": "2a98926f",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/pentagon-launches-two-air-defense-projects-to-counter-drones-and-low-cost-cruise-missiles/",
+   "title_orig": "Pentagon launches two air defense projects to counter drones and low-cost cruise missiles",
+   "title_tr": "Pentagon, drone ve ucuz seyir füzelerine karşı iki yeni hava savunma projesi başlattı",
+   "summary_tr": "ABD Savaş Bakanlığı, seri üretilebilir düşük maliyetli önleyici füzeler için Gauntlet-1 yarışmasını ve paraşütle atılabilen hafif bir Army sistemi olan M-SHORAD Inc 4 için tedarik sürecini başlattı. Yarışmada 500 km/s ve üzeri hızlı hedefler, aylık en az 100 üretim ve 2027 Nisan'ında test atışları öngörülüyor; teklifler 22 Ocak 2027'ye kadar alınıyor. M-SHORAD Inc 4 ise Group 1-3 dronlar ile alçak uçan hava araçlarına karşı modüler bir sistem olarak tasarlanıyor.",
+   "why_tr": "Hızlı jet motorlu saldırı dronlarına karşı hangi gereksinimlerin (soğuk fırlatma, otonom güdüm, GPS kaybında çalışma) öne çıktığını gösteren somut bir şartname özeti sunuyor.",
+   "published": "2026-12-30T13:52:06+00:00",
+   "tags": []
+  },
+  {
+   "id": "976fc3e1",
+   "topic": "liderlik",
+   "kind": "preview",
+   "score": 3,
+   "source": "Inc. Türkiye",
+   "via": "",
+   "url": "https://incturkiye.com/makaleler/anthropic-modelleri-gelistirdikce-claude-daha-az-ise-yariyor",
+   "title_orig": "Anthropic Modelleri Geliştirdikçe Claude Daha Az İşe Yarıyor",
+   "title_tr": "Anthropic Modelleri Geliştirdikçe Claude Daha Az İşe Yarıyor",
+   "summary_tr": "Yazar, aylardır Claude'a yaptırdığı bir işi (yayımlanan yazılarının metnini Notion veritabanına eklemek) Claude'un telif hakkı gerekçesiyle artık yapmadığını, yalnızca başlık, link ve meta verileri eklediğini anlatıyor. Anthropic geçen haftaki duyurusunda güvenlik önlemlerinin temkinli bir düzeyde olduğunu ve bazı kullanıcıların değerli işler yapmasını engelleyebileceğini kabul etmiş. Yazar, aynı rutini ChatGPT'ye yaklaşık dört dakikada kurdurduğunu belirtiyor.",
+   "why_tr": "Yapay zekâ ajanlarına otomasyon için güvenen mühendisler, model veya güvenlik politikası güncellemeleriyle önceden çalışan iş akışlarının sessizce bozulabileceğini hesaba katmalı.",
+   "published": "2026-12-29T05:53:12+00:00",
+   "tags": []
+  },
+  {
+   "id": "86555411",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 4,
+   "source": "Federal Reserve: Basın",
+   "via": "",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "title_orig": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "title_tr": "Federal Reserve, 8-9 Aralık 2026 FOMC toplantı tutanaklarını yayımladı",
+   "summary_tr": "Federal Reserve, Federal Open Market Committee'nin 8-9 Aralık 2026 tarihli toplantısına ait tutanakları yayımladı. Tutanaklar genellikle faiz kararından yaklaşık üç hafta sonra açıklanıyor ve içerdiği ekonomik ve finansal koşul değerlendirmeleri yalnızca toplantı sırasında Komite'nin elindeki bilgilere dayanıyor. Kaynak metin yetersiz: tutanakların içeriğine, alınan karara veya tartışılan konulara dair bilgi yok, yalnızca yayın duyurusu var.",
+   "why_tr": "Metin yalnızca yayın duyurusu olduğundan doğrudan bir mühendislik çıkarımı sunmuyor; ancak tutanakların içeriği için asıl belgeye bakmak gerekir.",
+   "published": "2026-12-30T19:00:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "05758caf",
+  "61f56f67",
+  "f5850870"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "weekly": {},
+ "stats": {
+  "feeds": 54,
+  "feed_errors": [
+   "POLITICO Europe: Foreign Affairs: 403 (tarayıcı taklidiyle de 403) http://www.politico.eu/section/foreign-affairs/feed/",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 74,
+   "teknoloji": 21,
+   "jeopolitik": 16,
+   "ekonomi": 22,
+   "liderlik": 8,
+   "savunma": 101
+  },
+  "selected": 16,
+  "sources": {
+   "ANKASAM": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Air & Space Forces Magazine": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Breaking Defense": {
+    "candidates": 9,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Defense News": {
+    "candidates": 9,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "DefenseScoop": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneLife": {
+    "candidates": 8,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Dünya Gazetesi": {
+    "candidates": 15,
+    "scored": 2,
+    "skipped_text": 2,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "Federal Reserve: Basın": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Foreign Policy": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 11,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "GitHub Trending: C#": {
+    "candidates": 15,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 8,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Kodcular": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Trendyol Tech": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval News": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 8,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow Blog": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "TCMB: Basın Duyuruları": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The GitHub Blog": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The War Zone": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "War on the Rocks": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 2.0
+   }
+  }
+ }
+}
