@@ -1,0 +1,557 @@
+{
+ "date": "2027-01-01",
+ "issue_no": 45,
+ "generated_at": "2027-01-01T04:56:06.469229+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "e89fbbe8",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/israr-kundi/github-redirect-uri-1-february-2027-fix-sign-in-829",
+   "title_orig": "GitHub redirect URI 1 February 2027: fix sign-in",
+   "title_tr": "GitHub, URL fragment içeren redirect URI'leri 1 Şubat 2027'de reddedecek",
+   "summary_tr": "GitHub, 1 Şubat 2027'den itibaren içinde # ile başlayan fragment bulunan redirect URI'lere sahip OAuth yetkilendirme isteklerini reddedecek. Değişiklik github.com üzerindeki OAuth app ve GitHub App'leri kapsıyor, GitHub Enterprise Server'ı kapsamıyor. Yazı; üretim, staging ve eski uygulamalardaki callback URL'lerini ve kod içindeki redirect_uri değerlerini tarayıp fragment'i kaldırmayı, ardından giriş akışını baştan sona test etmeyi öneriyor.",
+   "why_tr": "Bugün çalışan GitHub ile giriş akışı, sizin hiçbir değişiklik yapmadığınız halde son tarihte bozulabilir.",
+   "published": "2027-01-01T04:47:49+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "ce54e882",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/aiengfoundry/show-dev-an-open-source-text-to-sql-agent-in-c-that-measures-every-version-1205",
+   "title_orig": "Show DEV: An Open-Source Text-to-SQL Agent in C# That Measures Every Version",
+   "title_tr": "Her sürümü ölçen açık kaynak C# Text-to-SQL ajanı: AI Database Agent",
+   "summary_tr": "AI Database Agent, SQL Server veritabanı hakkındaki İngilizce soruları şema farkındalıklı SQL'e çevirip doğrular, güvenli biçimde çalıştırır ve cevabı döndürür. Proje, basit bir Text-to-SQL prototipinden (V1) güvenlik katmanlı, bilgi tabanıyla desteklenmiş ve araç çağıran bir ajana (V5) evrildi. V4 bir iş sözlüğü ve doğrulanmış örnekleri Qdrant üzerinden hibrit aramayla kullanıyor. Geliştirme setinde %100, bilgi tabanı dondurulduktan sonra yazılan held-out sette %75 başarı almış.",
+   "why_tr": "Geliştirme seti ile held-out set arasındaki farkı açıkça raporlaması, Text-to-SQL sistemlerini değerlendirirken kendi kendini yanıltmamak için somut bir örnek sunuyor.",
+   "published": "2027-01-01T04:49:16+00:00",
+   "tags": [
+    "AI",
+    ".NET and Visual Studio"
+   ]
+  },
+  {
+   "id": "2c91b34d",
+   "topic": "dotnet",
+   "kind": "medium",
+   "score": 3,
+   "source": "Medium: Level Up Coding",
+   "via": "",
+   "url": "https://levelup.gitconnected.com/subresource-integrity-third-party-scripts-sri-guide-b0335f790bed?source=rss----5517fd7b58a6---4",
+   "title_orig": "How to Use Subresource Integrity to Lock Down Third-Party Scripts",
+   "title_tr": "Üçüncü taraf script'leri Subresource Integrity ile kilitlemek",
+   "summary_tr": "Sayfalar CDN'den veya bir sağlayıcıdan aldığı dosyalarla, o kaynağa kendi origin'i içinde kod çalıştırma yetkisi veriyor. CDN hesabı ele geçirilirse ya da paket sürümü değiştirilirse ziyaretçiler yeni dosyayı fark edilmeden çalıştırır. Subresource Integrity, incelediğiniz dosyanın hash'ini etikete yazdırıp eşleşmeyen içeriği tarayıcıya reddettirerek bu riski azaltıyor. Kaynak metin yetersiz olduğundan uygulama ayrıntıları bu özette yok.",
+   "why_tr": "Harici script ve stil dosyaları kullanan her web uygulaması için tedarik zinciri riskini azaltan basit bir savunma katmanı.",
+   "published": "2026-12-30T21:40:19+00:00",
+   "tags": [
+    "Web and Cloud Development"
+   ]
+  },
+  {
+   "id": "7c38bcc0",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 4,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "title_orig": "anhao/ai-pose-gallery-zh",
+   "title_tr": "anhao/ai-pose-gallery-zh: AI çizim için poz, kıyafet ve portre referans galerisi",
+   "summary_tr": "Depo; karakter kartları, poz, kıyafet ve portre kütüphanelerini tek çatıda toplayan, Çince, İngilizce, Tayca ve Korece arayüzlü bir AI karakter referans çalışma alanı. Herkese açık ve API anahtarı gerektirmeyen bir Remote MCP servisi, yerel ComfyUI için özel node'lar ve Cloudflare Workers/Pages dağıtım desteği sunuyor. Ayrıca AI ajanlarının referans araması yapabilmesi için SKILL.md biçiminde 9 ajan becerisi içeriyor.",
+   "why_tr": "AI görsel üretim iş akışları kuranlar için hazır bir MCP uç noktası ve ComfyUI entegrasyonu sunan, incelemeye değer bir örnek.",
+   "published": null,
+   "tags": [
+    "AI"
+   ],
+   "box": "genel"
+  },
+  {
+   "id": "4cc9e7f9",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending: C#",
+   "via": "",
+   "url": "https://github.com/microsoft/semantic-kernel",
+   "title_orig": "microsoft/semantic-kernel",
+   "title_tr": "Semantic Kernel artık Microsoft Agent Framework",
+   "summary_tr": "Microsoft, Semantic Kernel'in halefi olarak Microsoft Agent Framework'ü (MAF) duyurdu ve 1.0 sürümünün üretime hazır olduğunu belirtti. Sürümde kararlı API'ler, uzun vadeli destek taahhüdü, çoklu ajan orkestrasyonu, çok sağlayıcılı model desteği ve A2A ile MCP üzerinden çalışma zamanları arası birlikte çalışabilirlik var. Depoda ayrıca bir geçiş rehberine bağlantı veriliyor.",
+   "why_tr": "Semantic Kernel kullanan ekiplerin, projenin yönünün Agent Framework'e kaydığını bilip geçiş rehberine bakması gerekebilir.",
+   "published": null,
+   "tags": [
+    "AI",
+    ".NET and Visual Studio"
+   ],
+   "box": "csharp"
+  },
+  {
+   "id": "f834b93f",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/31/anthropic-de-google-gibi-siber-saldirilarin-hedefi-oldu/",
+   "title_orig": "Anthropic de Google gibi siber saldırıların hedefi oldu",
+   "title_tr": "Anthropic de siber saldırı girişimlerinin hedefi oldu",
+   "summary_tr": "Reuters'a göre Anthropic, sistemlerine yönelik saldırı girişimlerini engelledi. Şirket, kaynak kodların, müşteri ve çalışan verilerinin, modellerin ve model ağırlıklarının etkilenmediğini açıkladı. Bu girişimler, Google'ın Gemini 4 Hydrogen ve Gemini 4 Carbon'a ait yazılım kodlarının çalındığını duyurmasının ardından geldi. Mistral da test ortamlarını etkileyen bir olay bildirdi. Saldırıların aynı kişi veya grup tarafından yapılıp yapılmadığı bilinmiyor. CEO Dario Amodei güvenlik yatırımlarının artırılması gerektiğini söyledi ve gerekirse model geliştirmenin yavaşlatılabileceğini savundu.",
+   "why_tr": "Yapay zeka modelleri ve model ağırlıkları saldırganlar için değerli hedefler hâline geldiği için bu alanda çalışan ekiplerin tehdit modelini yeniden gözden geçirmesi gerekebilir.",
+   "published": "2026-12-31T08:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "9c229d32",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/31/spacexin-groku-egitmek-icin-gizlice-claudeu-kullandigi-ortaya-cikti/",
+   "title_orig": "SpaceX'in Grok'u eğitmek için gizlice Claude'u kullandığı ortaya çıktı",
+   "title_tr": "SpaceX'in Grok'u eğitmek için gizlice Claude'dan yararlandığı iddia edildi",
+   "summary_tr": "The New York Times'a göre SpaceX mühendisleri bir yılı aşkın süre boyunca, kişisel hesaplar ve üçüncü taraf hizmetler üzerinden Claude'u kullanıp distilasyon yöntemiyle Grok'u geliştirmeye çalıştı. Bir projede 1 milyon kodlama örneği toplanması hedeflenmiş, yaklaşık 100 bin örnekten sonra proje durdurulmuş. Anthropic'in şikayeti sonrası Grok eğitim projeleri sonlandırıldı, Grok ekibinin erişimi kalıcı olarak kapatıldı. Musk erişimi kendisinin kestiğini, Anthropic'ten alınan örneklerin Grok'un yaklaşık 130 trilyon tokenlik eğitimi yanında önemsiz kaldığını söyledi, ancak iddiayı açıkça reddetmedi.",
+   "why_tr": "Distilasyonun kullanım koşullarıyla çakışması ve rakip şirketlerin aynı anda hem müşteri hem rakip olabilmesi, model çıktılarının nasıl kullanılabileceği konusunda sözleşme ve erişim denetimi risklerini gösteriyor.",
+   "published": "2026-12-31T09:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "77acc3ff",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/31/alibaba-ayni-gorsel-uzerinde-100den-fazla-duzenleme-yapabilen-yapay-zeka-modeli-qwen-image-35i-tanitti/",
+   "title_orig": "Alibaba, aynı görsel üzerinde 100'den fazla düzenleme yapabilen yapay zeka modeli Qwen-Image-3.5'ı tanıttı",
+   "title_tr": "Alibaba, Qwen-Image-3.5 ile aynı görselde 100'den fazla düzenleme vaat ediyor",
+   "summary_tr": "Alibaba'nın görsel üretim ve düzenleme modeli Qwen-Image-3.5, art arda yapılan düzenlemelerdeki kalite kaybını azaltmayı hedefliyor. Şirket, önceki modellerde 3-5 düzenlemeden sonra bozulma görüldüğünü, yeni modelde bu sayının 100'ün üzerine çıktığını söylüyor. Ancak art arda düzenlemelerde ne kadar değişiklik olduğunu gösteren bir test sonucu paylaşılmadı. Model 1K çözünürlükte görsel başına 0,012 dolardan fiyatlanıyor, ağırlıkları açık değil ve yalnızca Alibaba'nın bulutundan kullanılabiliyor. Düzenleme dışındaki alanları koruyan özellik API'da varsayılan olarak kapalı.",
+   "why_tr": "Görsel düzenleme API'larını ürüne entegre edecek mühendisler için, iddia edilen dayanıklılığın bağımsız ölçümle doğrulanmadığını ve kritik korumanın varsayılan olarak kapalı geldiğini bilmek önemli.",
+   "published": "2026-12-31T10:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "cb228b87",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webrazzi",
+   "via": "",
+   "url": "https://webrazzi.com/2026/12/30/google-2027-de-yapay-zeka-cipi-uretiminde-nvidia-yi-yakalamayi-hedefliyor/",
+   "title_orig": "Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor",
+   "title_tr": "Nvidia'nın yapay zeka çipi pazarındaki hakimiyeti müşteri arayışlarıyla zorlanıyor",
+   "summary_tr": "Reuters'a göre Nvidia'nın müşterileri rakip çiplere daha açık. Google kendi çiplerinin üretimini artırıp gelecek yıl TSMC gibi üreticilerdeki hacmini Nvidia'nın seviyesine yaklaştırmayı planlıyor. Meta'nın, Crux AI'ın 2027 için ayırdığı TPU kapasitesinin büyük kısmını kiralamayı kabul ettiği belirtiliyor. Microsoft tek tedarikçiye bağımlı kalmak istemiyor, yapay zeka destekli yeni yazılımlar da CUDA bağımlılığını azaltıyor. Bazı distribütörler daha fazla sipariş iptali yaşıyor, ancak Nvidia gelecek mali yılda gelirini yüzde 75 artırarak 700 milyar doların üzerine çıkarmayı bekliyor.",
+   "why_tr": "Donanım tedarikinde çeşitlenme ve CUDA'ya bağımlılığın azalması, altyapı ve model dağıtım kararlarında taşınabilirliğin önem kazanabileceğine işaret ediyor.",
+   "published": "2026-12-30T11:30:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "7e3f5c80",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 3,
+   "source": "Webtekno",
+   "via": "",
+   "url": "https://www.webtekno.com/chatgpt-mac-olmadan-iphone-uygulamasi-olusturma-onizleme-h231643.html",
+   "title_orig": "ChatGPT ile Mac Olmadan iPhone Uygulamaları Geliştirip Önizleme Dönemi Başladı",
+   "title_tr": "ChatGPT üzerinden Mac olmadan iPhone uygulaması prototipleme önizlemesi başladı",
+   "summary_tr": "OpenAI, 28 Aralık'ta duyurduğu özellikle iPhone ve iPad uygulamalarını ChatGPT mobil uygulamasındaki Codex bölümünden, bulut ortamında şekillendirmeye izin veriyor. Kullanıcı yalnızca kendi hesabıyla açılan bir tarayıcı bağlantısında canlı önizleme yapıp aynı sohbetten değişiklik isteyebiliyor. Özellik, Codex Cloud erişimi olan Plus, Pro ve Business abonelerine açıldı. Önizleme uygulamayı cihaza kurmuyor. Yerel derleme, imzalama, cihaza yükleme ve App Store'a gönderme için hâlâ Xcode yüklü bir Mac gerekiyor. Kaynak metnin sonunda konuyla ilgisiz bir süpürge tanıtımı yer alıyor.",
+   "why_tr": "Fikir doğrulama ve prototipleme aşaması Mac'siz hızlanabilir, ancak yayın ve cihaz testi hattı Xcode'a bağlı kalmaya devam ediyor.",
+   "published": "2026-12-31T13:31:32+00:00",
+   "tags": []
+  },
+  {
+   "id": "fca2e06a",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/31/pentagon-swarm-forge-one-operator-drone-test-200000-drones/",
+   "title_orig": "Pentagon's Swarm Forge Will Test How Many Drones One Soldier Can Fly",
+   "title_tr": "Pentagon'un Swarm Forge testi: Tek operatör kaç saldırı dronu yönetebilir?",
+   "summary_tr": "Pentagon, Drone Dominance Programı'nın Gauntlet III aşamasında, Defense Innovation Unit'in (DIU) Swarm Forge ödül yarışmasıyla tek bir operatörün aynı anda kaç tek yönlü saldırı dronu yönetebileceğini test edecek. Yazılımlar bozulmuş haberleşme koşullarında, dronların üzerinde çalışan koordinasyonla en az beş, tercihen on dronu yönetebilmeli. Hedefe kadar elle uçuşa ve bulut işlemeye izin verilmiyor. Yazara göre DIU'nun kuralları gerçekçi, ancak yazılım firmaları için ödül ve satın alma sinyali zayıf.",
+   "why_tr": "Darboğazın dron sayısından çok eğitimli pilot sayısına kayabildiğini ve operatör başına dron oranının otonomi yazılımlarında belirleyici ölçüt olabileceğini gösteriyor.",
+   "published": "2026-12-31T16:20:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "7d38cb8d",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "SavunmaSanayiST",
+   "via": "",
+   "url": "https://www.savunmasanayist.com/bayraktar-tb3-hedefini-tolun-f-ile-tam-isabetle-vurdu/",
+   "title_orig": "Bayraktar TB3, hedefini TOLUN-F ile Tam İsabetle Vurdu",
+   "title_tr": "Bayraktar TB3, TOLUN-F mühimmatıyla ilk entegrasyon atışında hedefi vurdu",
+   "summary_tr": "ASELSAN'ın parçacık tesirli harp başlıklı TOLUN F akıllı mühimmatı, Bayraktar TB3 SİHA'dan yapılan ilk entegrasyon atışında hedefini vurdu. 250 libre sınıfındaki mühimmat 119 kg ağırlığında ve ANS/KKS güdümlü. Menzili SİHA'lardan atıldığında 52 km'ye, savaş uçaklarından atıldığında 87 km'ye çıkıyor. Karıştırma ve GPS aldatmasına dayanıklı anten ile yazılım barındırıyor ve hava savunma radarları gibi stratejik hedeflere karşı geliştirildi.",
+   "why_tr": "Aynı mühimmatın farklı platformlara entegre edilmesi, karıştırmaya dayanıklı güdüm ve platform esnekliği açısından savunma sistemleri mühendisliğinde izlenmeye değer bir örnek.",
+   "published": "2026-12-31T07:55:39+00:00",
+   "tags": []
+  },
+  {
+   "id": "ff7ad4e2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Defense News",
+   "via": "",
+   "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
+   "title_orig": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+   "title_tr": "Avrupa savunma sanayisinin 2026 kazananları ve FCAS'ın çöküşü",
+   "summary_tr": "Rekor yeniden silahlanma harcamalarından BAE Systems, Leonardo, Saab, TKMS, Kongsberg, MBDA ve ICEYE gibi şirketler yararlandı. Saab'ın sipariş defteri eylül sonunda %80 arttı. BAE Systems siparişlerini 33 milyar sterline çıkardı. Fransa ile Almanya'nın ortak FCAS savaş uçağı projesi, Airbus ile Dassault arasındaki anlaşmazlıklar yüzünden dağıldı. Ortak ana muharebe tankı projesinin de benzer akıbete uğraması bekleniyor. Kaynak metin Damen Naval bölümünde kesildiği için özet eksik.",
+   "why_tr": "Hava savunması, insansız sistemler ve uzay tabanlı istihbaratta talebin nereye aktığını gösteriyor. Büyük ortak programların kırılganlığını da ortaya koyuyor.",
+   "published": "2026-12-30T13:12:17+00:00",
+   "tags": []
+  },
+  {
+   "id": "684759b0",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape/",
+   "title_orig": "Lockheed Martin says $58.6 billion deal will triple PAC-3 MSE production capacity as new variants take shape",
+   "title_tr": "Lockheed Martin, 58,6 milyar dolarlık anlaşmayla PAC-3 MSE üretim kapasitesini üçe katlıyor",
+   "summary_tr": "Lockheed Martin ile ABD Savunma Bakanlığı arasında yedi yıllık bir çerçeve anlaşması imzalandı. Anlaşma kapsamındaki sözleşmelerin toplamı 58,62 milyar dolara ulaştı. Şirket yıllık PAC-3 MSE kapasitesini yaklaşık 600'den 2.000 civarına çıkarmayı hedefliyor. Ayrıca füzeyi ABD Donanması'nın Aegis sistemine uyarlıyor, Avrupa'da bakım merkezi kuruyor ve GM Defense gibi ticari üreticilerle çalışıyor. Metin, iki yeni varyanttan söz etse de ayrıntı vermiyor.",
+   "why_tr": "Uzun vadeli alım taahhüdünün üretim altyapısını ve tedarik zincirini nasıl ölçeklendirdiğini gösteren somut bir örnek.",
+   "published": "2026-12-30T16:57:22+00:00",
+   "tags": []
+  },
+  {
+   "id": "8637cbf2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2026/12/30/russia-fortifies-its-highway-to-crimea-against-drones-ukraines-unmanned-forces-commander-says-enough-of-the-right-drones-at-up-to-4500-each-would-let-him-stop-it/",
+   "title_orig": "Russia fortifies its highway to Crimea against drones. Ukraine’s unmanned forces commander says enough of the right drones at up to $4,500 each would let him stop it",
+   "title_tr": "Rusya, Kırım yolunu dronlara karşı güçlendiriyor; Ukrayna komutanı yeterli dron talep ediyor",
+   "summary_tr": "ISW, Rusya'nın Ukrayna'nın orta menzilli dron saldırılarına karşı yavaş yavaş önlem geliştirdiğini değerlendiriyor. Ukrayna İnsansız Sistemler Kuvvetleri komutanı Brovdi'ye göre temmuzdaki operasyon karayolundaki trafiği bir haftada %89 düşürdü, ancak trafik kısmen toparlandı. Rusya sabit ateş noktaları, ağlar ve mobil ekipler kullanıyor. Brovdi, finansman gecikmesi yüzünden dron sayısının azaldığını söylüyor. Yolu durdurmak için 90-150 km uçan, 5-10 kg taşıyan ve en fazla 4.500 dolara mal olan dronlar istiyor.",
+   "why_tr": "Hat üzerindeki baskının dron sayısına doğrudan bağlı olması, karşı önlemlerle maliyet ve tedarik arasındaki dengenin sahada belirleyici olduğunu gösteriyor.",
+   "published": "2026-12-30T11:15:49+00:00",
+   "tags": []
+  },
+  {
+   "id": "6b1a4a65",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2026/12/31/nnsa-lasers-microwaves-stop-drones-nuclear-sites/",
+   "title_orig": "NNSA Tests Lasers and Microwaves to Stop Drones at Nuclear Sites",
+   "title_tr": "NNSA, nükleer tesisleri dronlardan korumak için lazer ve yüksek güçlü mikrodalga test ediyor",
+   "summary_tr": "Wall Street Journal'a dayandırılan haberlere göre NNSA, nükleer silah tesislerinde lazer ve yüksek güçlü mikrodalga sistemlerini deniyor. Ajans ayrıca nükleer malzeme taşıyan kamyonlara lazer takmak istiyor. AARO'nun raporuna göre nükleer altyapı yakınındaki dron bildirimleri 18'den 50'ye çıktı. DroneXL, WSJ makalesine erişemediğini ve başka kaynakların aktarımlarına dayandığını belirtiyor. Yazar, karayolundaki lazerin ıskalama ve hava aracı riskleri konusunda açıklama yapılması gerektiğini savunuyor.",
+   "why_tr": "Karşı-dron sistemlerinin kritik tesislerden kamuya açık alanlara taşınmasının güvenlik ve yönetişim sorularını gündeme getirdiğini gösteriyor.",
+   "published": "2026-12-31T15:20:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "85da8010",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/israel-says-upgraded-iron-dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test/",
+   "title_orig": "Israel says upgraded Iron Dome system proved itself against rockets, cruise missiles and drones in new test",
+   "title_tr": "İsrail: Yükseltilmiş Iron Dome yeni testte roketlere, seyir füzelerine ve dronlara karşı başarılı oldu",
+   "summary_tr": "İsrail Savunma Bakanlığı'na bağlı IMDO ile Rafael, Iron Dome'un roket, seyir füzesi ve İHA senaryolarını içeren yeni bir testini tamamladı. Test, savaştan çıkarılan derslere dayanan yeni yetenekleri ve teknolojileri de kapsadı. Bakanlık testin zamanını, yerini ve teknolojilerin ayrıntısını açıklamadı. Haziranda yapılan önceki test serisinde yüksek atış hızı ve Iron Beam lazer sistemiyle ortak senaryolar denenmişti.",
+   "why_tr": "Çok katmanlı hava savunmasında sahadan gelen geri bildirimin hızla yazılım ve sistem yeteneğine dönüştürülmesinin örneği. Ancak test ayrıntıları açıklanmadığı için teknik değerlendirme sınırlı.",
+   "published": "2026-12-31T11:33:32+00:00",
+   "tags": []
+  },
+  {
+   "id": "3e9a091e",
+   "topic": "jeopolitik",
+   "kind": "article",
+   "score": 3,
+   "source": "ANKASAM",
+   "via": "",
+   "url": "https://www.ankasam.org/n-koreas-kim-calls-japan-grave-security-threat/?lang=en",
+   "title_orig": "N Korea’s Kim calls Japan grave ‘security threat’",
+   "title_tr": "Kuzey Kore lideri Kim, Japonya'yı bölgedeki en ciddi güvenlik tehdidi olarak tanımladı",
+   "summary_tr": "Kim Jong Un, Yüksek Halk Meclisi'ndeki konuşmasında Japonya'yı bölgesel güvenliğin en ciddi tehdidi olarak niteledi. ABD ile diyaloğun, Washington'un düşmanca politikasından ve nükleer silahsızlanma taleplerinden vazgeçmesine bağlı olduğunu yineledi. Japonya'nın güvenlik belgelerini revize etmesi ve Hokkaido'ya uzun menzilli süpersonik füzeler konuşlandırması üzerine Pyongyang ek güç konuşlandırdığını ve askeri duruşunu güçlendirmeyi sürdüreceğini açıkladı. Kim ayrıca Başkan Trump ile iyi ilişkiler sürdürmenin kötü olmadığını söyledi.",
+   "why_tr": "Doğu Asya'da artan silahlanma ve diplomatik gerilim, bölgedeki teknoloji tedarik zincirleri ve siber risk değerlendirmeleri açısından takip edilmesi gereken bir arka plan sunuyor.",
+   "published": "2026-12-31T09:00:19+00:00",
+   "tags": []
+  },
+  {
+   "id": "5bb59d14",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 3,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/ekonomi/kaandan-kritik-test-basarisi-inis-takimlarini-ilk-kez-topladi-haberi-852807",
+   "title_orig": "KAAN'dan kritik test başarısı: İniş takımlarını ilk kez topladı",
+   "title_tr": "KAAN'ın P1 prototipi ilk kez iniş takımlarını topladı",
+   "summary_tr": "Milli Muharip Uçak KAAN'ın P1 prototipi ikinci test uçuşunu gerçekleştirdi. Uçak 15 bin feet irtifaya ve 295 knot hıza ulaştı, 34 dakika havada kaldı. Bu uçuşta iniş takımları ilk kez gövde içine alındı.",
+   "why_tr": "Havacılık sistemleri geliştiren mühendisler için iniş takımı toplama, bir prototipin uçuş testi sürecinde önemli bir aşamayı temsil ediyor.",
+   "published": "2026-12-31T21:09:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "93b19cd1",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 3,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/ekonomi/savunma-kuresel-tedarikte-derinlesecek-haberi-852780",
+   "title_orig": "Savunma küresel tedarikte derinleşecek",
+   "title_tr": "Türk savunma sanayii küresel tedarik zincirlerindeki yerini güçlendirmeyi hedefliyor",
+   "summary_tr": "SASAD Yönetim Kurulu Başkanı Osman Okyay, Türk savunma ve havacılık sanayiinin artık yalnızca ihracat rakamlarıyla değil, küresel tedarik zincirlerindeki konumuyla da değerlendirildiğini belirtti. Sektör ihracatının 2025 yılında ilk kez 10 milyar doları aştığı ifade ediliyor ancak kaynak metin yetersiz; metin yarıda kesildiği için devamındaki ayrıntılar bilinmiyor.",
+   "why_tr": "Savunma ve havacılık sektöründe çalışan ya da bu alana tedarik sağlayan mühendisler için sektörün tedarik zinciri odaklı büyümesi iş fırsatlarına işaret edebilir.",
+   "published": "2026-12-31T21:00:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "e89fbbe8",
+  "7c38bcc0",
+  "f834b93f"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "weekly": {},
+ "stats": {
+  "feeds": 54,
+  "feed_errors": [
+   "POLITICO Europe: Foreign Affairs: 403 (tarayıcı taklidiyle de 403) http://www.politico.eu/section/foreign-affairs/feed/",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 70,
+   "teknoloji": 21,
+   "jeopolitik": 17,
+   "ekonomi": 20,
+   "liderlik": 4,
+   "savunma": 93
+  },
+  "selected": 20,
+  "sources": {
+   "ANKASAM": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Breaking Defense": {
+    "candidates": 9,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "ByteByteGo": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 7,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "DefenseScoop": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.25
+   },
+   "Dünya Gazetesi": {
+    "candidates": 15,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Euromaidan Press": {
+    "candidates": 20,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Foreign Policy": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 12,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "GitHub Trending: C#": {
+    "candidates": 13,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.33
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Hardware Plus": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Inc. Türkiye": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Medium: Level Up Coding": {
+    "candidates": 10,
+    "scored": 3,
+    "skipped_text": 2,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Naval News": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 7,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.5
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow Blog": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "TCMB: Basın Duyuruları": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "The War Zone": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "War on the Rocks": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 6,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 4,
+    "avg_score": 3.25
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   }
+  }
+ }
+}
