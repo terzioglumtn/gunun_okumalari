@@ -1,0 +1,522 @@
+{
+ "date": "2027-01-02",
+ "issue_no": 46,
+ "generated_at": "2027-01-02T04:56:14.300880+00:00",
+ "backend": "claude_cli",
+ "items": [
+  {
+   "id": "cf0de158",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 4,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "title_orig": "Tell HN: Travis CI shutting down by July 2027",
+   "title_tr": "Travis CI 30 Haziran 2027'de kapanıyor",
+   "summary_tr": "Travis CI ekibi, çevrimiçi CI/CD platformunu kapatma kararı aldığını duyurdu. Platform 30 Haziran 2027'den sonra kullanılamayacak ve o tarihe kadar hizmet normal şekilde sürecek. Yorumlarda kendi Jenkins kurulumunu yapmanın bugün eskisinden kolay olduğu ve çekirdek yetkinliklerin dışarıya yaptırılması tartışılıyor. Metin kırpılmış ve tekrarlar içeriyor, bu yüzden kaynak metin kısmen yetersiz.",
+   "why_tr": "Travis CI kullanan ekiplerin, kapanış tarihinden önce CI/CD hattını başka bir çözüme taşımayı planlaması gerekiyor.",
+   "published": "2027-01-01T18:48:35+00:00",
+   "tags": [
+    "Design, DevOps and Methodology"
+   ]
+  },
+  {
+   "id": "ca07ed9e",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Hacker News",
+   "via": "",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "title_orig": "2026 in LLMs: The year of tools in a loop",
+   "title_tr": "2026'da LLM'ler: Döngü içinde çalışan araçların yılı",
+   "summary_tr": "Yazar, 2026'yı LLM'ler açısından olağanüstü bir yıl olarak değerlendiriyor ve ajanları, hedef doğrultusunda araçları döngü içinde çalıştıran sistemler olarak tanımlıyor. Modelleri agent-class, goal-class ve imagination-class olarak üç kategoriye ayırıyor. Yazara göre son kategori, az tanımlı isteklerden bile kendi hedeflerini çıkarabiliyor. Metin yarıda kesildiği için kaynak metin yetersiz, yılın geri kalan trendleri görülemiyor.",
+   "why_tr": "Kodlama ajanlarının yazılım geliştirme pratiğini nasıl değiştirdiğine dair bir uygulayıcının yıllık bakışını sunuyor, ancak tamamı kişisel yorum.",
+   "published": "2027-01-02T01:14:47+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "cd0331a3",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "Stack Overflow Blog",
+   "via": "",
+   "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+   "title_orig": "Engineering coffee orders over GraphQL",
+   "title_tr": "GraphQL ile kahve siparişi mühendisliği",
+   "summary_tr": "Podcast bölümünde Starbucks'ın yeni nesil satış noktası ürününün baş mühendisi konuşuyor. Global ve çok kanallı karmaşıklığı yönetmek için GraphQL ve MCP'nin yeniden kullanılabilir orkestrasyon katmanları olarak kullanılması ele alınıyor. Sıkı araç sınırlarının AI ajanlarının yetkisini aşmasını önlediği ve insan odaklı AI'ın teknolojiden değil problemden başlaması gerektiği vurgulanıyor.",
+   "why_tr": "GraphQL ve MCP'nin büyük ölçekli bir perakende sisteminde nasıl bir arada kullanıldığına dair pratik bir bakış sunuyor.",
+   "published": "2027-01-01T05:40:00+00:00",
+   "tags": [
+    "Web and Cloud Development",
+    "AI"
+   ]
+  },
+  {
+   "id": "44b5c8d8",
+   "topic": "dotnet",
+   "kind": "article",
+   "score": 3,
+   "source": "ByteByteGo",
+   "via": "",
+   "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+   "title_orig": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+   "title_tr": "DoorDash, hangi mağazaların önce görüneceğine Transformer ile karar veriyor",
+   "summary_tr": "DoorDash, ana sayfadaki mağaza sıralaması için ilk Transformer modelini geliştirdi. Amaç, müşterinin tercihlerinin ziyaretten ziyarede nasıl değiştiğini, örneğin hafta içi akşam taco ve cumartesi sabahı kahve gibi zamana bağlı kalıpları yakalamak. Yazı, beş aşamalı öneri hattını, store ranker'ın tıklama ve sipariş tahminlerini, DCN ve MMoE bileşenlerini ve modelin üretime uygun hale getirilmesini anlatıyor. Metin iş etkisi bölümüne gelmeden kesildiği için sonuçlar hakkında kaynak metin yetersiz.",
+   "why_tr": "Davranış dizilerini kullanan bir öneri modelinin, düşük gecikme gereksinimi olan üretim sisteminde nasıl konumlandırıldığını gösteriyor.",
+   "published": "2026-12-30T16:31:00+00:00",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ab15f474",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending",
+   "via": "",
+   "url": "https://github.com/bytedance/deer-flow",
+   "title_orig": "bytedance/deer-flow",
+   "title_tr": "bytedance/deer-flow: Açık kaynak süper ajan altyapısı",
+   "summary_tr": "DeerFlow, alt ajanları, hafızayı ve sandbox'ları genişletilebilir yeteneklerle yöneten açık kaynaklı bir ajan altyapısı. 2.0 sürümü sıfırdan yeniden yazıldı, v1 ile kod paylaşmıyor, LangGraph ve LangChain üzerine kurulu ve OpenAI uyumlu API sunan her LLM ile çalışıyor. Komut çalıştırıp dosya okuyup yazabildiği için güvenilir yerel ortam için tasarlanmış, araç onayı varsayılan olarak kapalı ve ağa açmadan önce güvenlik notunun okunması öneriliyor.",
+   "why_tr": "Ajan tabanlı iş akışları kuran mühendisler için hazır bir altyapı sunuyor, ancak güvenlik varsayımları dikkatle incelenmeli.",
+   "published": null,
+   "tags": [
+    "AI"
+   ],
+   "box": "genel"
+  },
+  {
+   "id": "3e7a4e2f",
+   "topic": "dotnet",
+   "kind": "repo",
+   "score": 3,
+   "source": "GitHub Trending: C#",
+   "via": "",
+   "url": "https://github.com/MUnique/OpenMU",
+   "title_orig": "MUnique/OpenMU",
+   "title_tr": "MUnique/OpenMU: MU Online için açık kaynak sunucu",
+   "summary_tr": "OpenMU, MMORPG MU Online için kolay kullanılabilir, genişletilebilir ve özelleştirilebilir bir sunucu oluşturmayı hedefliyor. Ana odak Season 6 Episode 3 sürümü ve İngilizce protokol. Kod sıfırdan yazılmış, MIT lisanslı ve henüz yayımlanmış bir sürümü yok, ancak Docker imajıyla denenebiliyor. Dokümantasyon Docusaurus ile üretiliyor ve proje üçüncü taraf özel sunucularla bağlantılı değil.",
+   "why_tr": "C# ile yazılmış, oyun sunucusu geliştirmeye ilgi duyanlar için incelenebilecek büyük bir açık kaynak örnek sunuyor.",
+   "published": null,
+   "tags": [
+    "Mobile and Game Development",
+    ".NET and Visual Studio"
+   ],
+   "box": "csharp"
+  },
+  {
+   "id": "7f5860f1",
+   "topic": "teknoloji",
+   "kind": "article",
+   "score": 4,
+   "source": "The Practical Developer",
+   "via": "",
+   "url": "https://dev.to/shamuddin/claude-code-21354-makes-opus-56-default-what-changes-4mb8",
+   "title_orig": "Claude Code 2.1.354 Makes Opus 5.6 Default: What Changes",
+   "title_tr": "Claude Code 2.1.354: Opus 5.6 Varsayılan Model Oluyor",
+   "summary_tr": "Claude Code 2.1.354, çoğu plan ve sağlayıcıda Opus 5.6'yı varsayılan Opus, Sonnet 5.6'yı varsayılan Sonnet modeli yapıyor. Kayıtlı 5.5 seçimleri otomatik olarak 5.6'ya taşınıyor, ancak ayar dosyalarındaki sabit model kimlikleri değişmiyor. Effort seviyesi ve auto-compact penceresi sıfırlanıyor, sonnet alias'ı değişiyor. Enterprise, sıfır veri saklama onayı olmayan kurumlar ve bazı Bedrock bölgeleri için 5.5'te kalmak öneriliyor.",
+   "why_tr": "Güncelleme sonrası effort seviyesi sessizce medium'a döndüğü ve veri saklama şartı getirildiği için, ekip ayarlarını ve uyumluluk durumunu yükseltmeden önce gözden geçirmek gerekiyor.",
+   "published": "2027-01-02T04:43:03+00:00",
+   "tags": []
+  },
+  {
+   "id": "e0c00f20",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Air & Space Forces Magazine",
+   "via": "",
+   "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/",
+   "title_orig": "US, Israel Launch Large-Scale Airstrikes Against Iran; Massive ‘Mother of All Bombs’ Dropped",
+   "title_tr": "ABD ve İsrail İran'a geniş çaplı hava saldırısı başlattı; MOAB kullanıldı",
+   "summary_tr": "ABD ve İsrail, Nisan'dan beri süren kırılgan ateşkesin ardından 1 Ocak'ta İran genelinde büyük çaplı saldırıları yeniden başlattı. CENTCOM, Devrim Muhafızları'nın kullandığı bir ada tesisine GBU-43 (MOAB) bombası atıldığını ve operasyonun geçen yılki Epic Fury kampanyasının yeniden başlaması olduğunu açıkladı. İsrail ordusu hedefleri komutanlar, füze üsleri ve nükleer program olarak tanımladı, İran ise karşılık vereceğini söyledi. Kaynak metin sonunda kesilmiş durumda, bu yüzden siyasi tepkilere dair ayrıntılar eksik.",
+   "why_tr": "Bölgedeki gerilimin yeniden tırmanması enerji ve deniz taşımacılığı üzerinden geniş bir etki yaratabileceği için gelişmeyi izlemekte fayda var.",
+   "published": "2027-01-02T01:27:02+00:00",
+   "tags": []
+  },
+  {
+   "id": "27510e44",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2027/01/02/four-black-sea-navies-to-meet-in-istanbul-as-russian-drone-strikes-hit-merchant-ships/",
+   "title_orig": "Four Black Sea navies to meet in Istanbul as Russian drone strikes hit merchant ships",
+   "title_tr": "Dört Karadeniz donanması İstanbul'da toplanıyor",
+   "summary_tr": "Ukrayna, Türkiye, Romanya ve Bulgaristan deniz kuvvetleri komutanları 7 Ocak'ta İstanbul'da Karadeniz güvenliği için koordinasyon toplantısı yapacak. Toplantı, Rus insansız hava araçlarının Romanya ve Bulgaristan açıklarında ticari gemilere saldırdığı bir döneme denk geliyor. IMO'ya göre Temmuz'dan bu yana Karadeniz ve Azak Denizi'ndeki saldırılarda en az 53 denizci öldü.",
+   "why_tr": "Karadeniz'deki deniz ve ticaret güvenliği, bölgeyle bağlantılı tedarik zinciri ve lojistik riskleri açısından takip edilmesi gereken bir başlık.",
+   "published": "2027-01-01T23:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "eaa48b23",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2027/01/01/ukraine-downed-over-102000-aerial-targets-in-2026-air-force-says/",
+   "title_orig": "Ukraine downed over 102,000 aerial targets in 2026, Air Force says",
+   "title_tr": "Ukrayna 2026'da 102 binden fazla hava hedefi düşürdüğünü açıkladı",
+   "summary_tr": "Ukrayna Hava Kuvvetleri'nin yıl sonu verilerine göre 2026'da 102 binin üzerinde Rus hava hedefi imha edildi. Bunların büyük bölümü Shahed tipi saldırı İHA'ları ve yem araçlardı: 69.827 adet Shahed-131/136, Gerbera ve taklit İHA ile 13.085 jet motorlu Shahed-238. Füze türlerinin sayısı çok daha düşük kaldı. Rakamlar Ukrayna'nın kendi hesabına dayanıyor ve bağımsız olarak doğrulanamıyor.",
+   "why_tr": "Ucuz ve seri üretilen İHA'ların pahalı füzelere kıyasla ağırlık kazanması, hava savunmasında maliyet ve ölçek sorununu gösteriyor.",
+   "published": "2027-01-01T15:00:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "26f3f13b",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "Euromaidan Press",
+   "via": "",
+   "url": "https://euromaidanpress.com/2027/01/02/chinese-engines-power-most-of-russias-new-jet-drones-experts-say-telefly-maker-of-some-is-on-none-of-the-four-sanctions-lists/",
+   "title_orig": "Chinese engines power most of Russia’s new jet drones, experts say. Telefly, maker of some, is on none of the four sanctions lists",
+   "title_tr": "Rusya'nın yeni jet İHA'larındaki motorlar çoğunlukla Çin'den geliyor",
+   "summary_tr": "The Guardian'ın soruşturmasına göre Rusya'nın yeni jet motorlu saldırı İHA'larının motorları büyük ölçüde Çinli üreticilerden geliyor. Telefly ve Swiwin adlı Çinli üreticiler ABD, AB, Birleşik Krallık ve Ukrayna yaptırım listelerinin hiçbirinde yer almıyor. Çin, 18 Kasım'dan itibaren 400 newton üzeri itkiye sahip İHA jet motorları için ihracat lisansı şartı getirdi. Rusya yerli motor üretmeye çalışıyor ama kritik girdilerde Çin'e bağımlı kalması bekleniyor.",
+   "why_tr": "Çift kullanımlı bileşenlerin tedarik zincirinde yaptırım listelerinin nasıl aşılabildiğini gösteren somut bir örnek.",
+   "published": "2027-01-01T22:29:04+00:00",
+   "tags": []
+  },
+  {
+   "id": "9225a5a2",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 4,
+   "source": "DroneXL",
+   "via": "",
+   "url": "https://dronexl.co/2027/01/01/shield-ai-hivemind-yfq-44a-fury-aim-120-live-target-drone/",
+   "title_orig": "Shield AI Says Hivemind Fired Fury's AIM-120, Not Whether It Hit",
+   "title_tr": "Shield AI: Fury'den AIM-120'yi Hivemind ateşledi, ancak hedefin vurulduğu belirtilmedi",
+   "summary_tr": "Shield AI, 9 Aralık'taki Emerald Flag testinde Anduril'in YFQ-44A Fury'sinden AIM-120 füzesinin atışını pilotun değil Hivemind yazılımının planlayıp gerçekleştirdiğini söylüyor. Şirketin açıklaması atışı başarılı olarak niteliyor ama füzenin hedef İHA'yı vurduğunu belirtmiyor. Hedefin İHA olduğu bilgisi de Hava Kuvvetleri'nden değil, yalnızca yazılım satıcısından geliyor. Yazılım, hava aracının kendi sistemlerinden ayrışan devlet referans mimarisi A-GRA üzerinden çalışıyor.",
+   "why_tr": "Uçak gövdesi ile görev otonomi yazılımının farklı tedarikçilerden alınabilmesi, modüler mimari ve satıcı bağımlılığı tartışmaları için somut bir örnek sunuyor.",
+   "published": "2027-01-01T20:19:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "06a0dbb4",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/ukraine-says-drone-contracting-more-than-doubled-in-2026-with-interceptor-numbers-up-fivefold/",
+   "title_orig": "Ukraine says drone contracting more than doubled in 2026, with interceptor numbers up fivefold",
+   "title_tr": "Ukrayna'nın 2026 İHA alımları iki katından fazla arttı, önleyici İHA'lar beş katına çıktı",
+   "summary_tr": "Ukrayna Savunma Bakanlığı, 2026'da bir önceki yıla göre iki kattan fazla İHA sözleşmesi yaptığını, önleyici İHA sayısının ise beş katına çıktığını açıkladı. Bakanlık, 2026'da denemeye başladığı performans şartnamesine dayalı ihale yöntemini 2027'de daha fazla sistem türüne yaymayı planlıyor. Bu yöntemde ihtiyaçları cepheden askerlerle birlikte hazırlanan şartnameler belirliyor, üreticiler ise bu hedeflere nasıl ulaşacaklarını öneriyor.",
+   "why_tr": "Hazır ürün seçmek yerine görev ve performans gereksinimi tanımlayıp çözümü sahaya bırakan bu tedarik modeli, gereksinim odaklı sistem geliştirme açısından ilgi çekici.",
+   "published": "2027-01-01T10:47:46+00:00",
+   "tags": []
+  },
+  {
+   "id": "eb28f640",
+   "topic": "savunma",
+   "kind": "article",
+   "score": 3,
+   "source": "Defence Industry Europe",
+   "via": "",
+   "url": "https://defence-industry.eu/moog-says-its-mr-sled-mobile-air-defense-system-went-from-final-design-to-firing-range-in-under-four-months/",
+   "title_orig": "Moog says its MR SLED mobile air defense system went from final design to firing range in under four months",
+   "title_tr": "Moog, MR SLED hava savunma sisteminin ilk canlı atış testini tamamladı",
+   "summary_tr": "Moog, ABD Ordusu için geliştirdiği modüler MR SLED sisteminin ilk canlı atış testini Aralık'ta özel bir poligonda yaptı. Tek sistem M240, M2 ve XM914 30 mm top olmak üzere üç farklı silahla yapılandırıldı, Infantry Squad Vehicle üzerinde ve yere kurulu hâlde denendi, aktif ve pasif radarlarla birlikte gösterildi. Tasarım Ağustos'ta kesinleşti ve test dört aydan kısa sürede hazır oldu. Baharda füze testlerini ve birden fazla aracın ağ üzerinden birlikte çalışmasını içeren ikinci bir atış planlanıyor.",
+   "why_tr": "Kanıtlanmış bileşenler üzerine kurulan modüler tasarımın, geliştirme süresini nasıl kısalttığını gösteren bir örnek.",
+   "published": "2027-01-01T00:41:21+00:00",
+   "tags": []
+  },
+  {
+   "id": "e01a1549",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 4,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889",
+   "title_orig": "Orta Doğu'da savaş yeniden şiddetlendi: ABD ve İsrail İran'a saldırdı",
+   "title_tr": "Orta Doğu'da savaş yeniden şiddetlendi: ABD ve İsrail İran'a saldırdı",
+   "summary_tr": "ABD ve İsrail, İran'a yönelik geniş çaplı yeni hava saldırıları başlattı. Trump operasyonların hedeflere ulaşana kadar süreceğini söylerken İran da İsrail'e ve bölgedeki ABD üslerine karşı saldırılar düzenlediğini duyurdu. Kaynak metin yetersiz: Hürmüz Boğazı'na dair bölüm yarıda kesilmiş, ayrıntılar bilinmiyor.",
+   "why_tr": "Bölgesel gerginlik enerji ve altyapı tedarik zincirlerini dolaylı etkileyebileceği için hizmet sürekliliği planlayan ekipler gelişmeleri izleyebilir.",
+   "published": "2027-01-02T04:49:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "cdddbb9a",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 3,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/dunya/abdde-siber-saldiri-alarmi-5-eyalette-ohal-ilan-edildi-haberi-852877",
+   "title_orig": "ABD'de siber saldırı alarmı: 5 eyalette OHAL ilan edildi",
+   "title_tr": "ABD'de siber saldırı alarmı: 5 eyalette OHAL ilan edildi",
+   "summary_tr": "ABD'de kamu kurumlarını hedef alan siber saldırılar nedeniyle 5 eyalette olağanüstü hal ilan edildi. Saldırılar arasında işsizlik sigortası sistemleri de var; bazı eyaletlerde Ulusal Muhafızlar devreye girdi. Virginia'nın siber tehditlerle mücadele için 12 milyon dolar ayırdığı belirtiliyor, ancak metin yarıda kesildiği için kaynak metin yetersiz.",
+   "why_tr": "Kamu hizmeti sistemlerinin saldırı altında olması, kritik altyapıda siber dayanıklılık ve olay müdahale hazırlığının önemini gösteriyor.",
+   "published": "2027-01-01T17:29:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "6d287da6",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 3,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/dunya/abd-istihbaratindan-kongreye-kuba-uyarisi-iha-programi-hizla-ilerliyor-haberi-852888",
+   "title_orig": "ABD istihbaratından Kongre'ye Küba uyarısı: İHA programı hızla ilerliyor",
+   "title_tr": "ABD istihbaratından Kongre'ye Küba uyarısı: İHA programı hızla ilerliyor",
+   "summary_tr": "ABD'li üst düzey istihbarat yetkilileri Kongre'ye gönderdikleri mektupta Küba'nın insansız hava aracı faaliyetlerine dikkat çekti. İddiaya göre Havana yönetimi askeri kapasitesini artırmak için Çin, Rusya, İran ve Nikaragua ile işbirliği yapıyor. Metin kısa olduğundan teknik ayrıntı yok (kaynak metin yetersiz).",
+   "why_tr": "Doğrudan mühendislik içeriği taşımıyor; yalnızca jeopolitik ve savunma teknolojisi gündemini takip edenler için genel bağlam sunuyor.",
+   "published": "2027-01-01T21:43:00+00:00",
+   "tags": []
+  },
+  {
+   "id": "2c7c972d",
+   "topic": "ekonomi",
+   "kind": "article",
+   "score": 3,
+   "source": "Dünya Gazetesi",
+   "via": "",
+   "url": "https://www.dunya.com/dunya/lubnanda-yarim-asirlik-donem-sona-eriyor-bm-baris-gucu-cekilmeye-basladi-haberi-852861",
+   "title_orig": "Lübnan'da yarım asırlık dönem sona eriyor! BM Barış Gücü çekilmeye başladı",
+   "title_tr": "Lübnan'da yarım asırlık dönem sona eriyor: BM Barış Gücü çekilmeye başladı",
+   "summary_tr": "Yaklaşık elli yıldır Lübnan'da görev yapan BM Lübnan Geçici Barış Gücü UNIFIL, görev süresinin bitmesiyle bölgeden çekilmeye başladı. Çekilmenin yıl sonuna kadar tamamlanması planlanıyor ve UNIFIL bazı görevlerini sürdürecek. Metin İsrail ve Lübnan'la ilgili bölümde kesildiği için kaynak metin yetersiz.",
+   "why_tr": "Yazılım mühendisliğiyle doğrudan ilgisi sınırlı; yalnızca bölgede operasyonu veya ekibi olanlar için bilgilendirici olabilir.",
+   "published": "2027-01-01T13:46:00+00:00",
+   "tags": []
+  }
+ ],
+ "top_ids": [
+  "cf0de158",
+  "7f5860f1",
+  "e0c00f20"
+ ],
+ "topics": [
+  "dotnet",
+  "teknoloji",
+  "savunma",
+  "jeopolitik",
+  "liderlik",
+  "ekonomi"
+ ],
+ "weekly": {},
+ "stats": {
+  "feeds": 54,
+  "feed_errors": [
+   "POLITICO Europe: Foreign Affairs: 403 (tarayıcı taklidiyle de 403) http://www.politico.eu/section/foreign-affairs/feed/",
+   "Naval Today: 429 Client Error: Too Many Requests for url: https://www.navaltoday.com/feed/"
+  ],
+  "candidates": {
+   "dotnet": 61,
+   "teknoloji": 11,
+   "jeopolitik": 15,
+   "ekonomi": 20,
+   "liderlik": 1,
+   "savunma": 74
+  },
+  "selected": 18,
+  "sources": {
+   "ANKASAM": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Air & Space Forces Magazine": {
+    "candidates": 1,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 4.0
+   },
+   "Breaking Defense": {
+    "candidates": 4,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "ByteByteGo": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "Defence Industry Europe": {
+    "candidates": 10,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.0
+   },
+   "Defense News": {
+    "candidates": 4,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DefenseScoop": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneLife": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "DroneXL": {
+    "candidates": 20,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.33
+   },
+   "Dünya Gazetesi": {
+    "candidates": 15,
+    "scored": 5,
+    "skipped_text": 0,
+    "published": 4,
+    "avg_score": 3.2
+   },
+   "Euromaidan Press": {
+    "candidates": 17,
+    "scored": 4,
+    "skipped_text": 0,
+    "published": 3,
+    "avg_score": 3.75
+   },
+   "Foreign Policy": {
+    "candidates": 8,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "GitHub Trending": {
+    "candidates": 11,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "GitHub Trending: C#": {
+    "candidates": 14,
+    "scored": 3,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 2.67
+   },
+   "Hacker News": {
+    "candidates": 20,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 2,
+    "avg_score": 3.5
+   },
+   "Inc. Türkiye": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "LOG": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "M. Serdar Kuzuloğlu Bülteni": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Naval News": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "SavunmaSanayiST": {
+    "candidates": 3,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": 3.0
+   },
+   "Soldier Systems Daily": {
+    "candidates": 6,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Stack Overflow Blog": {
+    "candidates": 2,
+    "scored": 1,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "TCMB: Basın Duyuruları": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "The Practical Developer": {
+    "candidates": 12,
+    "scored": 2,
+    "skipped_text": 0,
+    "published": 1,
+    "avg_score": 3.0
+   },
+   "The War Zone": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "War on the Rocks": {
+    "candidates": 2,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webrazzi": {
+    "candidates": 1,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   },
+   "Webtekno": {
+    "candidates": 5,
+    "scored": 0,
+    "skipped_text": 0,
+    "published": 0,
+    "avg_score": null
+   }
+  }
+ }
+}
